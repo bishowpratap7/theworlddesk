@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-11-28T14:25:25.101510+00:00",
+ "generated_at": "2026-11-28T14:55:28.839946+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T14:25:25.101481+00:00",
+   "fetched_at": "2026-11-28T14:55:28.839917+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Albania police, protesters clash as thousands rally against the government",
+     "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T14:50:01+00:00",
+     "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
+     "image": ""
+    },
+    {
+     "title": "Taipei's Kuomintang mayor\u00a0Chiang\u00a0Wan-an re-elected in tight election race",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "source": "France 24",
+     "published": "2026-11-28T14:35:57+00:00",
+     "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
+     "image": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg"
+    },
+    {
+     "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+     "source": "France 24",
+     "published": "2026-11-28T14:31:26+00:00",
+     "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"",
+     "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg"
+    },
+    {
+     "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
+     "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
+     "source": "The Guardian",
+     "published": "2026-11-28T14:22:04+00:00",
+     "summary": "Exclusive: Inmate from HMP Manchester now back in custody after 13 hours on the runA prisoner from one of England and Wales\u2019s most dysfunctional high-security jails is believed to ",
+     "image": "https://i.guim.co.uk/img/media/2c85d9947f76a75500e3598151cd19ae87eda3c1/311_0_6707_5368/master/6707.jpg?width=140&quality=85&auto=format&fit=max&s=72bdd976406801d5661c1afbfdde8f7f"
+    },
     {
      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
@@ -84,45 +116,21 @@
      "published": "2026-11-28T13:24:24+00:00",
      "summary": "An international tribunal refuses Buenos Aires&#039;s application, giving the green light to the project off the disputed region.",
      "image": ""
-    },
-    {
-     "title": "Argentina fails to block oil drilling off Falkland Islands",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:22:10+00:00",
-     "summary": "UK government calls on Buenos Aires to end \u2018economic pressure\u2019 on islands after international tribunal\u2019s rulingThe UK has called on Argentina to stop its economic warfare on the Fa",
-     "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1"
-    },
-    {
-     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-     "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:12:56+00:00",
-     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-     "image": ""
-    },
-    {
-     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:06:42+00:00",
-     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surgeVictoria election live results",
-     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef"
-    },
-    {
-     "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-     "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:00:40+00:00",
-     "summary": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white BritonsA newly qualified black barrister who took part in a group photo that",
-     "image": "https://i.guim.co.uk/img/media/af42e39c8f8a57455f945e49972147e7db725e9b/364_341_1213_970/master/1213.jpg?width=140&quality=85&auto=format&fit=max&s=7c6d98589eb50d16a1348a8f90680c31"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T14:25:25.101495+00:00",
+   "fetched_at": "2026-11-28T14:55:28.839930+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+     "source": "France 24",
+     "published": "2026-11-28T14:31:26+00:00",
+     "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"",
+     "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg"
+    },
     {
      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
@@ -188,6 +196,14 @@
      "image": "https://s.france24.com/media/display/e20b4c64-eb28-11f1-9523-81bc2b1dcd65/w:1024/p:16x9/AP26332352952177.jpg"
     },
     {
+     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-28T13:25:26+00:00",
+     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
      "title": "Argentina fails to block oil drilling off Falkland Islands",
      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
      "source": "The Guardian",
@@ -202,29 +218,69 @@
      "published": "2026-11-28T13:19:17+00:00",
      "summary": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'&nbsp;&nbsp;Fox News",
      "image": ""
-    },
-    {
-     "title": "Map reveals how war in Ukraine has now spread to 21 countries after Kyiv hits Russian ship in Libya",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMldDMGVoaVdhTWx4RGJNTnRLalJhZ2VBT2tKQ3BRWVZGZmdIZzB6aklHLWxnQXJBaVZxNEN3V3J5MDJITV8wQUdVNzdMQjF5M3IzT09sS1BFalVlZEFoS3BHUjd5Zjg2NjFyZUZtMEkzSU5OQ2hWaWdVdXJ2NGFEZVplbkIydG1TeWJielhFLVJsUDJwa1FZU25VbTdqYjFQS09sT3k0aXpUdw?oc=5",
-     "source": "The Independent",
-     "published": "2026-11-28T13:17:00+00:00",
-     "summary": "Map reveals how war in Ukraine has now spread to 21 countries after Kyiv hits Russian ship in Libya&nbsp;&nbsp;The Independent",
-     "image": ""
-    },
-    {
-     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-     "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:12:56+00:00",
-     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T14:25:25.101499+00:00",
+   "fetched_at": "2026-11-28T14:55:28.839934+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Albania police, protesters clash as thousands rally against the government",
+     "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T14:50:01+00:00",
+     "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
+     "image": ""
+    },
+    {
+     "title": "Trump calls pre-election GDP figures \u2018fake,\u2019 demands Commerce Dept. investigation",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWF95d3RJMXZjajhFWUk4T1ZjQUdzSDR1Z3NjOV9paDE2UnkwaEY0WEh3WWVGTlIxYUJYbGZVemFIcVdIVWVVb1R5d2F2MWxJWm5zN0J6dDFSOEEtU3VpZUczSG5uY2RaUEF2QnlBemUwSl9JdmpxVUs1M1BRSjB4TWJuUXFWZTV6YmVQdXpWaS1OTFFOQWtTa3FzR0lhaGlrc0hfY0g5clpWbjdiN1FkZThMa2o1dkZvZEhlTG1rX1nSAcYBQVVfeXFMTXVNdjU0N3BPeXVpbEt6OHRhSkY1dkcza2EtcmFCa0hwV0p5Mkh0bnA0YlU5WWlfZ1VpUHdtYkVLb2drRjY3cGUtVlpEeWpVV1A4WVB4TkpqV2xVbmdsak51eUJHSmk0YldqZFVKNFY1MHZNd2dqUWhheFRVcnp0bW13bVVIWENPR2FMd2dZR2JlSTNmbUp4cVlTdVBpQjhFb2Nia0d0Y3FvSGFCODBOQ0FhZFpqODRaWU9BbXdKNGZVUnhsWEhR?oc=5",
+     "source": "NewsNation",
+     "published": "2026-11-28T14:47:15+00:00",
+     "summary": "Trump calls pre-election GDP figures \u2018fake,\u2019 demands Commerce Dept. investigation&nbsp;&nbsp;NewsNation",
+     "image": ""
+    },
+    {
+     "title": "'Housing is a right': key concern for Madrid renter ahead of election",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNmRkWk5XYzk3cE03T3Z1MjdNbklhMzMxWm5WazhOWTZNS2JmRmlISjkzcTB2Rzk0QVhfZTIwYWV5OXVoMlFwQ3ZGSHlSd1BLREZSMVB5UDZSdER5dmh4cGYxZWhIcDQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-28T14:41:52+00:00",
+     "summary": "'Housing is a right': key concern for Madrid renter ahead of election&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
+    {
+     "title": "Taipei's Kuomintang mayor\u00a0Chiang\u00a0Wan-an re-elected in tight election race",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "source": "France 24",
+     "published": "2026-11-28T14:35:57+00:00",
+     "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
+     "image": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg"
+    },
+    {
+     "title": "Taiwan Election",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFAxY0RxS0pCdkZsWTVabFNLRmlqNHZuTkF2N01HRmpLb1F4X0h3QmRmX29ydmJkd2JsTDBwQ24yYXNWNVFaekxERVRiR1RKMmttNFN6bkZYWmVYaTRmajNjUmtVaVlBM3JneF9sVkpMVHA5c2Z6VHdpak1uRmhTR3JVTzNrVlRRSGVidFFodWtNOHB3czF2VFVPb3dBSG91RWxYWVc3Qkw3UQ?oc=5",
+     "source": "chronicleonline.com",
+     "published": "2026-11-28T14:30:33+00:00",
+     "summary": "Taiwan Election&nbsp;&nbsp;chronicleonline.com",
+     "image": ""
+    },
+    {
+     "title": "PAC Scrutiny: Election Commission Ends Complaints Against Engling, Bayh",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYjRPM2xhVDZRYXpBSGYzYkZBSmNrRV80WFNpY0pxTF9SM3VDUGFweUNzV0k3Y0o5ZUtQQkdNUDdleW9hLUFsZmJSYXd0cFEtdUFMYVVFdElGQmZweW5sOEVHdjdGMFA4MlhOQnBFbkJ3a3JjMFFoRXZ1VVZmX2gzS1Q5UGwzWEtGTTR5S185aVh2VkJSWGhXYmJxNnBNYllNc3htczNUdkUxdTJnX1BrREZtMUZHWm1uRWdtWXFCNlA0ZkNzMG45VWVMZFpaWmJxZHNXckxLVHFxdG1CamFoWW5sR1FDczdyRzA5Nndn?oc=5",
+     "source": "InkFreeNews.com",
+     "published": "2026-11-28T14:30:00+00:00",
+     "summary": "PAC Scrutiny: Election Commission Ends Complaints Against Engling, Bayh&nbsp;&nbsp;InkFreeNews.com",
+     "image": ""
+    },
+    {
+     "title": "Tears, jeers and cheers: as the Labor faithful mourn, political rivals celebrate a momentous Victorian election night",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQR0tkWkl5UjJueXRONE1MMTF5YXRoNmF5U3R1WGVYam1NWTBHSEFtZXJRR0prdzZzbXg2SUFKS0t4bXM1WGZ2WTVCNmwtY0o2WDF4Ti1iVVdSYVdRZU1sM1BmS1QyY1dKVXlHVTRGVnJMN1N6ZzlueWo3NUdrWnhUQzg2VTloejEzSEVRYlZlQ2Zac3dXVlFSTjRWZURXZG0tWDhsdWp4OEVyWnAxSUVPOWtPazdOckJVcm1iRmVvZkZxVnJqdFhEYmR1TGVWcHNVZ1ppMWEwQmliNGRBd18zaGtQUmROUHZKMUg0Wk80aG1BUl8tOHY5R2E4VVROZjkzN2c?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-28T14:04:00+00:00",
+     "summary": "Tears, jeers and cheers: as the Labor faithful mourn, political rivals celebrate a momentous Victorian election night&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
     {
      "title": "US regulators eye kratom as overdose deaths mount",
      "url": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
@@ -264,67 +320,11 @@
      "published": "2026-11-28T13:51:03+00:00",
      "summary": "CONTRIBUTOR'S VIEW - John Tures: Was The 2026 Election Fixed? Analyzing the Claims&nbsp;&nbsp;LaGrange Daily News",
      "image": ""
-    },
-    {
-     "title": "Spain heads into decisive election as campaigning falls silent",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGljVVlIdHIwUkFzUlBnMWR4UGFHTFZWQUtyZDlLckhaMVZ4dzMza1Z0LXVwME9YLUpTRXY5Y0txNlNDU1RwX0ZYNVNTNHBreWh6QUpwMkI3MVUtX19waXVURHh3dXlZaFNYVTE4RWtJdDUtRUUwS0RoTTB6ZExjb3BTRkNSdmdlNG5Bd1QwZFRWVm9Wa3h0aHJaeFhyVjg?oc=5",
-     "source": "Euronews.com",
-     "published": "2026-11-28T13:50:33+00:00",
-     "summary": "Spain heads into decisive election as campaigning falls silent&nbsp;&nbsp;Euronews.com",
-     "image": ""
-    },
-    {
-     "title": "Turkish aviation firm to shut down over US sanctions for Iran ties",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zakRSbjJoS001X1VjbGJMSEoydVlSaTduVU1jelJoQWc3Q1FRejdSQWNUc2YtODFEbXowNWlQcTBtMUp1REZEMmUwVFZFbnRYYmc?oc=5",
-     "source": "Iran International",
-     "published": "2026-11-28T13:44:59+00:00",
-     "summary": "Turkish aviation firm to shut down over US sanctions for Iran ties&nbsp;&nbsp;Iran International",
-     "image": ""
-    },
-    {
-     "title": "\u2018Worse than anyone feared\u2019: how Victorian Labor unravelled after 12 years in government",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtFd1ZCMWlObkpGd3hSNGZGRzZEOEVwakhmMXpZcTZuZ3VkS0Eza0FySzFia0VBRWRuTGl1TFZRLWFJRTB1YnVDbW5KMjZwcV9yVWs0VktacmVGUmY4QWlEUzFvWWZzZHRteTM3d09mVW56T0VMbDZudUNTb19fWU83dzQxM2pta0ZRQVFPdVZwOEU4djRFSXdRcHpIbzJlZFdFcEFBNDZ2ZkxOYTBJa2tCOE5PNTBr?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:41:00+00:00",
-     "summary": "\u2018Worse than anyone feared\u2019: how Victorian Labor unravelled after 12 years in government&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Australia's conservatives oust Labor, see off One Nation in Victoria state",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUp5SW1BR0dXaTY3Mmgwa2RyaHp5ODl3bENXUm1jaXhBQ3ZzUGIzTFlCVFhKdGJQUTczVXRZSXRXVmcwdUV6QTN5bGU0OEI3X1RkTW1GdjhrSHliN1BTSlMxQlFVclYzQlB0UUdBLXpXaklfRTl5M3NKUzBZUHAwUE1vdVJBV3A0MTBtU1l5Zm0xeGpERXlhMTdMUjVSOGFjenBfNWhVTXM0aHc0TnNDNnh1OWZiZjhfUXlXRXUtSGhKYkU?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-28T13:39:06+00:00",
-     "summary": "Australia's conservatives oust Labor, see off One Nation in Victoria state&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "What the Victoria election result means for Labor, One Nation and the rest of Australia \u2013 video",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQamhJby1EcFNySlN5TkZsOE1JNnFxOThlbndfcXc1Zkp1UzYyV182T1lrczRkLUt4VWxSQWQ1LWFUQmVYa0dhdFFFclRaSHpGY2FGRU5BNVlIcW9ucWowQ3FKRl9qRmZjamRidjByeUo1Zml1dy1yNmJxTzdrYnVjWUt5cC05NE5mNFBIMEJjbzlPTTUtWlRyRHoxY1J5SDJBVXM3MHppT1RIajJzLXdiT0J6VnZKdlFzdHFaSzZmTEpfNjZkQkctdGIwZThic25iVHdpMlBNdm55ZmR3NlBZZU9pWWc1eTJG?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:38:00+00:00",
-     "summary": "What the Victoria election result means for Labor, One Nation and the rest of Australia \u2013 video&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Jess Wilson\u2019s rapid rise is hard to believe - but Victorian Labor\u2019s collapse has been years in the making",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:31:11+00:00",
-     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate \u2018wild\u2019 successFull report: Victorian Coalition wins majority govern",
-     "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=140&quality=85&auto=format&fit=max&s=4ba3b5b51963d6026bab8c5d5e3eb66a"
-    },
-    {
-     "title": "Taiwan Election",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVZEUkRQWUZIX0dfc3FzaHZVRnFqNDFEdFRxVVRaNklUeHQ4bnd1TW9ZYkNqM0lSWmtSZmJucTBtZ3VtQlRIaVpqRnpOd21Kb3pHQ2xmU29pTVlyWHJNZmlOUmFsaTRpazc3V29IQmRoTDh2RWpYelhiVTNnSGVvV1h2d1BsUDg3QVNyRnR0Z3hXcDd3STBFOFhieldoSEZ4emtBTEZibU1XQQ?oc=5",
-     "source": "chronicleonline.com",
-     "published": "2026-11-28T13:17:24+00:00",
-     "summary": "Taiwan Election&nbsp;&nbsp;chronicleonline.com",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T14:25:25.101501+00:00",
+   "fetched_at": "2026-11-28T14:55:28.839936+00:00",
    "stale": false,
    "items": [
     {
@@ -334,14 +334,6 @@
      "published": "2026-11-27T22:00:20+00:00",
      "summary": "Rating agency S&P revised France\u2019s outlook to \"negative\" from \"stable\" on Friday, citing growing budget pressures as weak economic growth and higher interest costs make it harder t",
      "image": "https://s.france24.com/media/display/c550db02-eaab-11f1-9bac-174dac1c1bf0/w:1024/p:16x9/AP16236824377278.jpg"
-    },
-    {
-     "title": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-     "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-     "source": "\u00a9 Michael Shtekel, AP",
-     "published": "2026-11-27T21:09:12+00:00",
-     "summary": "\u2060Ukraine \u200bmade a Black Sea ceasefire offer \u200bto enable food exports and passed the details on to international allies, a senior Ukrainian official said Friday, adding that Kyiv was ",
-     "image": "https://s.france24.com/media/display/62fe879a-ea9e-11f1-912c-174dac1c1bf0/w:1024/p:16x9/AP26200564414743.jpg"
     },
     {
      "title": "China reserves right to take \u2018necessary measures\u2019 after Trump\u2019s new tariff proposals",
