@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-11-28T15:25:45.232956+00:00",
+ "generated_at": "2026-11-28T15:55:49.391239+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T15:25:45.232893+00:00",
+   "fetched_at": "2026-11-28T15:55:49.391211+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Protesters against gender-based violence denounce 149 femicides in France",
+     "url": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+     "source": "France 24",
+     "published": "2026-11-28T15:35:54+00:00",
+     "summary": "Protesters against gender-based violence took to the streets of Paris on Saturday, flooding the capital with banners that denounced, among other things, the 149 reported femicides ",
+     "image": "https://s.france24.com/media/display/86b27100-eb3f-11f1-b8a0-77d069279b82/w:1024/p:16x9/EN-20261128-160900-161108-CS.jpg"
+    },
+    {
+     "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
+     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+     "source": "The Guardian",
+     "published": "2026-11-28T15:29:52+00:00",
+     "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan\u2019s ruling party secured its best result in a decade in Saturday\u2019s local electio",
+     "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6"
+    },
+    {
+     "title": "US environmental agency says no rise in contamination after Iowa detonation",
+     "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T15:22:35+00:00",
+     "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
+     "image": ""
+    },
+    {
+     "title": "Storms clear for first ever postponed Macy\u2019s Thanksgiving Day parade",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+     "source": "The Guardian",
+     "published": "2026-11-28T15:20:13+00:00",
+     "summary": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptionsThe rescheduled Macy\u2019s Thanksgiving Day parade kicked off on Sat",
+     "image": "https://i.guim.co.uk/img/media/6da5642eccfd0f859b045b68162b38c4706a8cd1/551_0_3512_2811/master/3512.jpg?width=140&quality=85&auto=format&fit=max&s=18d57b55c7bc67d76b487637e7425a3f"
+    },
     {
      "title": "Violence erupts at anti-government protests in Albania",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
@@ -84,50 +116,34 @@
      "published": "2026-11-28T14:00:41+00:00",
      "summary": "Kratom advocates say a \u2018critical distinction\u2019 should be made between natural and chemically enhanced versions of drugThe US government is paying more attention to kratom after the ",
      "image": "https://i.guim.co.uk/img/media/ff7d23ea446082e78dd36a6e9762ef42de900ef0/259_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=712ec611c10007237b0c8f5e73704371"
-    },
-    {
-     "title": "France holds nationwide protests against violence towards women",
-     "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-     "source": "France 24",
-     "published": "2026-11-28T14:00:25+00:00",
-     "summary": "Demonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists",
-     "image": "https://s.france24.com/media/display/b1f8a3ae-eb33-11f1-b251-174dac1c1bf0/w:1024/p:16x9/EN-20261128-144006-144225-CS.jpg"
-    },
-    {
-     "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike",
-     "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:42:53+00:00",
-     "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-     "image": ""
-    },
-    {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T13:36:36+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "Putin unveils new nuclear submarine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:32:51+00:00",
-     "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T15:25:45.232918+00:00",
+   "fetched_at": "2026-11-28T15:55:49.391227+00:00",
    "stale": false,
    "items": [
     {
+     "title": "Ukraine Wants a Peace Worth Living In",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52MUkzaDZBZzJCYnFJODhJNkJsbzdCdzFjRTF5d01mUmZsaUh0SlVyMDFxMjdFZ0VUWVhMSzdZaS1saDB6SGd2bzBONi1rV1E?oc=5",
+     "source": "Kyiv Post",
+     "published": "2026-11-28T15:30:20+00:00",
+     "summary": "Ukraine Wants a Peace Worth Living In&nbsp;&nbsp;Kyiv Post",
+     "image": ""
+    },
+    {
+     "title": "Ukraine wants to goad Putin into escalation \u2014 it\u2019s a dangerous game",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZENnVzdFUVVhYkxTdWk0Z1lBdWV3OWVqTktHZVZGQnk1d2hSY3Z3WkljemUwRnZvc2JJYmNBeURiTi1LMFhXajE0Y0c3cE1zcmdrU1RIdHRyb1dxMmttRU95OXpSelVOMjV5VTA4TFZvbGJXUUgxQ1N1aV96d1RTUlowOEdHaDV4REp6b2t2cWNsTnc?oc=5",
+     "source": "The Times",
+     "published": "2026-11-28T15:26:17+00:00",
+     "summary": "Ukraine wants to goad Putin into escalation \u2014 it\u2019s a dangerous game&nbsp;&nbsp;The Times",
+     "image": ""
+    },
+    {
      "title": "Russia Ukraine War Hungary",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0Zsa1RWc1VNQUJDczk2V3poZHNsUENsVHg1a0Y4alZwSUVqazQ3SXdEblJadmNIVTJKZjlnekpfUXF5azVWOTVzUW9naGdteWxwdnFLWE5PMF9ZOHNDR0tYeUZjLUZkUlExOUJ1TW1FdE00eV9scVoxbXN0X1pxSnphY1lZY2V0VEVuZzJ2VzI5cFlUN2VpZ1lhY0ZZM1gtcXoyMXRNMG15WkpyZEtZb0x6WWJONnN0dWc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXFReWdENnlMVWFGR25ZcWFYdlAtekgwQVpYaVBRaTNYMnZiTGd2THkzeFhqcTBPRmc3eGh0aDVtVWhYMjY1V1ZyMVFNaFpiVW1FTW5rMmIwdHktREdrcVJEMHA0VUVDMGZOdVVvakx5TlRfMlJyZGhEZzgxeEtEa2c2WXVlcGV4dzlXclBFa2l5eFhzcEtpZTN5NUpIc2JJX1pqZ052WWJpQW9seE5RUWhHVnZaN1NyeVE?oc=5",
      "source": "Bluefield Daily Telegraph",
-     "published": "2026-11-28T15:23:55+00:00",
+     "published": "2026-11-28T15:23:57+00:00",
      "summary": "Russia Ukraine War Hungary&nbsp;&nbsp;Bluefield Daily Telegraph",
      "image": ""
     },
@@ -137,6 +153,14 @@
      "source": "UNITED24 Media",
      "published": "2026-11-28T14:46:40+00:00",
      "summary": "Norwegian Ammo Maker Supplying Ukraine Fears Honey Traps as Russian-Speaking Women Flood Dating Apps&nbsp;&nbsp;UNITED24 Media",
+     "image": ""
+    },
+    {
+     "title": "Russia pours about $608.7 billion into its army over three years. Ukraine answers with biggest defense budget of war in 2027, but still falls about $77 billion short",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTVd1cHhvNDBReDdzOE1MM1hCQTlUcm5DRUk3X1N4OW1NRlY2UjlQd2E4eG1tb1l1dU5xaEVxSGJuT1dVWkpua1pJdzNHWVVyTV9tcHVNckU4UVNMREFKWXR0VXplcHVBWS1iZ0dXejhWcTFUYXVPUW9hQ3I0SU5pRDkzbW0tcXBjeG00SkNiaHppbmdINGNOSUFNRHJIVjBvc0c0bGV0SVEwdm5yOXNtRXlHdDlTS3Y4QmEzRm9Ia3dncTVuc2Z6QWRuUUJBTVpGd0dHeS05ajJ2aFNPeGZPUGo3TkJZQXV0a1pBMkc3WklYbUlGaHZ5bWd6bmoxNHE5dXdKV0hfUlFrMTREcm14TTZsQWxkNVVWbXZnQzJ2dDNKRHAzYzNsTA?oc=5",
+     "source": "Euromaidan Press",
+     "published": "2026-11-28T14:43:12+00:00",
+     "summary": "Russia pours about $608.7 billion into its army over three years. Ukraine answers with biggest defense budget of war in 2027, but still falls about $77 billion short&nbsp;&nbsp;Eur",
      "image": ""
     },
     {
@@ -176,7 +200,7 @@
      "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
      "source": "France 24",
      "published": "2026-11-28T14:00:25+00:00",
-     "summary": "Demonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists",
+     "summary": "Demonstrations condemning violence against women are drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists taking",
      "image": "https://s.france24.com/media/display/b1f8a3ae-eb33-11f1-b251-174dac1c1bf0/w:1024/p:16x9/EN-20261128-144006-144225-CS.jpg"
     },
     {
@@ -194,37 +218,61 @@
      "published": "2026-11-28T13:42:53+00:00",
      "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
      "image": ""
-    },
-    {
-     "title": "Putin unveils new nuclear submarine",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2F4NlZNQ2dtdVYxRDc5Z2IzeFpUSXFEZDVxa0YyejBCd2pGa196cVBiUEd3OUMwR2s5TER1blBtam5SSjNuVjRiSW1weFNLcENnVkNuSHNpUnhNVHpWUlM0ZE5oZVgxN0poSkhneVFwd0xYRzFRVmpBODR1QnpSalJCczVwLVEwZHhTR1piQ2fSAZYBQVVfeXFMTjBObS1yX0s1MHVyRGVVZmUyUVpBQTl6dFQ4bkg2ajIzTmh6SDlSMXBrTnJmYVdYaTRwWWFvM0ZodFpwNnprTkxGaFc1MUNidU5HVDVCa2l0OF9wS0tyajFuanBnazEzS0hsc2Z2cGlHeDFZTHNtNjFneDZJSXRrNWlDZlUxSGZoMEpZNkRKYWRtTjdWODd3?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:38:30+00:00",
-     "summary": "Putin unveils new nuclear submarine&nbsp;&nbsp;Al Jazeera",
-     "image": ""
-    },
-    {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T13:36:36+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "\u201cOld Man, Get Out, or We\u2019ll Kill You\u201d: Russia Kills Last Resident of Kherson Village",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm50R3JScUV4ck5LdzNrdW1MTHJFdVE1OFBBejFVV1dNQktBcTJkN1pGdDFiLTdDV0JtcWYtSUhDTFlTclVKcF9lam9DWWZ5QkdKbUhxVmJBTlFwT3MwdzM5SllJTmRxdzd4YzRxemtYR0tZTGRJaVR3ODNMb1I2TkRjTWJRcDQ4eGcxODcteU15RDh3QXBPdk5fZXpTRkZGRVh6aWZid3NYSV9fTEc4X0JkOWM1cnFlTm90WHM2Ukdyemc?oc=5",
-     "source": "UNITED24 Media",
-     "published": "2026-11-28T13:33:37+00:00",
-     "summary": "\u201cOld Man, Get Out, or We\u2019ll Kill You\u201d: Russia Kills Last Resident of Kherson Village&nbsp;&nbsp;UNITED24 Media",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T15:25:45.232921+00:00",
+   "fetched_at": "2026-11-28T15:55:49.391229+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Trump calls the pre-election GDP figures \u2018fake\u2019 and demands an investigation of Commerce Department",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEtMSldXM09qRlNERDAya0trbV9Kd0FLUXB6am1TaTRsYU1LZGIzbXFBZFZDX1I5Vk1rYmMwN25vTHZxbjVSNWkyLWtxYlNWZUpndWdBNmlKMWhrUGs4Zk5WT0cxX3hWMll0d2lSa00taHhJVElXOUpic2NYd2ZXRXZOUU40WEdoZHEycGxhRk42VlhCSnV3QWRfRzZPNDkzNEdQNGtud09VZEJFRk9vWlJhb0dOUVJydnc?oc=5",
+     "source": "WBAL News Radio",
+     "published": "2026-11-28T15:52:03+00:00",
+     "summary": "Trump calls the pre-election GDP figures \u2018fake\u2019 and demands an investigation of Commerce Department&nbsp;&nbsp;WBAL News Radio",
+     "image": ""
+    },
+    {
+     "title": "Spanish PM candidate Feij\u00f3o visits Ceuta during election blackout day",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnZzVWxDTmZORHB3Mm1Yck5aNXJ1dHVTU0hqMlJabjRHbWdHZ2dUcWwyUm9tYURDV2tfY2llWUtOTEJUWGhCTnBrMzNpWDNTWm05dHMzYmQwZ19yYUlJYUtzTFZPNDUxdVgzaHVoUWxQVUlKeHV2cTNYZmlxSHdDVjV4SXlFdWFid3NTd3FJYlFWRFU0SkdIc0kxc2hxV0VZSmxkM1daOVJXY0cwZU5GUHV4WDMtRHM?oc=5",
+     "source": "www.politico.eu",
+     "published": "2026-11-28T15:49:00+00:00",
+     "summary": "Spanish PM candidate Feij\u00f3o visits Ceuta during election blackout day&nbsp;&nbsp;www.politico.eu",
+     "image": ""
+    },
+    {
+     "title": "Politically Unstable: How Florida stayed a bright spot for Republicans on election night",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGk0d2hVbW9oZGVYckxwc1ROMVNIYTUwMWNqT0tud3JsZmN6SkIwNWpoQWRtcHBUUm9KWTV5YzZWemk2MzhCbGZxWjQ4dU84SEpoNUs1M2YyYzBFNm82VVB4cWp5QmNaWThVLW9QeGlsN05YYVVZYWNEUnZ1QVM1aXVIaEo3TmlJNV9BNG1yLTdFbk1OekJZb1p0RUtGMWU4OUl5SUFQWHFPM3lsUHEtd1FtUlZJOThNSkE?oc=5",
+     "source": "Washington Times",
+     "published": "2026-11-28T15:36:36+00:00",
+     "summary": "Politically Unstable: How Florida stayed a bright spot for Republicans on election night&nbsp;&nbsp;Washington Times",
+     "image": ""
+    },
+    {
+     "title": "Protesters against gender-based violence denounce 149 femicides in France",
+     "url": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+     "source": "France 24",
+     "published": "2026-11-28T15:35:54+00:00",
+     "summary": "Protesters against gender-based violence took to the streets of Paris on Saturday, flooding the capital with banners that denounced, among other things, the 149 reported femicides ",
+     "image": "https://s.france24.com/media/display/86b27100-eb3f-11f1-b8a0-77d069279b82/w:1024/p:16x9/EN-20261128-160900-161108-CS.jpg"
+    },
+    {
+     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-28T15:26:57+00:00",
+     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Juneauites rally to celebrate certification of the midterms, push for election reforms",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDRlZDFPblNvT2JZTkdxczBDenZSTkZBSUQ2cnpIQ19KQWRZS3FpdFVuQ3R5X01GYXVzS09MamYzXzgyWUhNNjBkZWNMaDAwMlNRWTY5Mlh5QnJFNy12anB3ZjZnSkMxRXVKYXFYWDhIdTNweWxucHhLM3c0NHdaeVVVT1VHVjA0R3VnbEZ4N2RJeGM0SmM2M0o2aWx5RTVsd0R6YUNlXy00ZlUteHBNOEhrOTgtamdsbjJMejdIUDVrdw?oc=5",
+     "source": "Juneau Independent",
+     "published": "2026-11-28T15:18:32+00:00",
+     "summary": "Juneauites rally to celebrate certification of the midterms, push for election reforms&nbsp;&nbsp;Juneau Independent",
+     "image": ""
+    },
     {
      "title": "Illinois election law needs fixing. One lawmaker is willing to consider it.",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDEyamVtN1oyWlc4eTRlUld2VGFETmVwQm52d08yNkhoOEhncl9JWHdmTVNvdFZyYWpPYmZFN1NCMmlfemRSVGgzcVFXVDFxY1RRM1hLc3BYblFzeU0xLV9RQndfTW9LcVBVOENRMW1yR2prZGJ2R1RjRVRIYkQ1eVNPQkZIYTlLMFJYN2RCN3BzNHlfMXBBMGtlUWw?oc=5",
@@ -239,14 +287,6 @@
      "source": "The New York Times",
      "published": "2026-11-28T15:09:10+00:00",
      "summary": "A Critic of Beijing Falls Short in Taiwan\u2019s Key Mayoral Election&nbsp;&nbsp;The New York Times",
-     "image": ""
-    },
-    {
-     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T15:03:47+00:00",
-     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -280,61 +320,13 @@
      "published": "2026-11-28T14:49:49+00:00",
      "summary": "Australia's conservatives oust Labor, see off One Nation in Victoria state&nbsp;&nbsp;Reuters",
      "image": ""
-    },
-    {
-     "title": "Trump calls pre-election GDP figures \u2018fake,\u2019 demands Commerce Dept. investigation",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWF95d3RJMXZjajhFWUk4T1ZjQUdzSDR1Z3NjOV9paDE2UnkwaEY0WEh3WWVGTlIxYUJYbGZVemFIcVdIVWVVb1R5d2F2MWxJWm5zN0J6dDFSOEEtU3VpZUczSG5uY2RaUEF2QnlBemUwSl9JdmpxVUs1M1BRSjB4TWJuUXFWZTV6YmVQdXpWaS1OTFFOQWtTa3FzR0lhaGlrc0hfY0g5clpWbjdiN1FkZThMa2o1dkZvZEhlTG1rX1nSAcYBQVVfeXFMTXVNdjU0N3BPeXVpbEt6OHRhSkY1dkcza2EtcmFCa0hwV0p5Mkh0bnA0YlU5WWlfZ1VpUHdtYkVLb2drRjY3cGUtVlpEeWpVV1A4WVB4TkpqV2xVbmdsak51eUJHSmk0YldqZFVKNFY1MHZNd2dqUWhheFRVcnp0bW13bVVIWENPR2FMd2dZR2JlSTNmbUp4cVlTdVBpQjhFb2Nia0d0Y3FvSGFCODBOQ0FhZFpqODRaWU9BbXdKNGZVUnhsWEhR?oc=5",
-     "source": "NewsNation",
-     "published": "2026-11-28T14:47:15+00:00",
-     "summary": "Trump calls pre-election GDP figures \u2018fake,\u2019 demands Commerce Dept. investigation&nbsp;&nbsp;NewsNation",
-     "image": ""
-    },
-    {
-     "title": "'Housing is a right': key concern for Madrid renter ahead of election",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNmRkWk5XYzk3cE03T3Z1MjdNbklhMzMxWm5WazhOWTZNS2JmRmlISjkzcTB2Rzk0QVhfZTIwYWV5OXVoMlFwQ3ZGSHlSd1BLREZSMVB5UDZSdER5dmh4cGYxZWhIcDQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-28T14:41:52+00:00",
-     "summary": "'Housing is a right': key concern for Madrid renter ahead of election&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "Taiwan's ruling DPP makes local election gains but fails to retake Taipei",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDVoTnpPbEdVZTBGUEJqRDFISXVKT1hnN1hDeHdPcjBycmptMmdDQVNZRE5iMWZ6SGgyZEJoLWJuVjJSQS1LZDFaZUZFWjFyX0ctWG5UXzJTV2hGcGU1d1k1Z0l2TFpvbDRTN1BlRUJWci1xVHd2TnpIMWNNSFN0c0hmOVNnQXc0WURfYVAwb2fSAZABQVVfeXFMT05SUUFiYVg5ZUt2em1pZlVFOEtpVU12WkwwbDlReVFjaWZKNU14aEZBUmNPSXpEQlQyMmlpS01IbmtrTDBjN0VLdGpvTU16SnRQVVNIdUgtY2RweGRZcm8ycTVqOXVIcVlBTTNUZXVTemlQOXItU1ZveFF1aUFOYllYVE90d1FzS2JDQm9FcjAt?oc=5",
-     "source": "DW.com",
-     "published": "2026-11-28T14:39:34+00:00",
-     "summary": "Taiwan's ruling DPP makes local election gains but fails to retake Taipei&nbsp;&nbsp;DW.com",
-     "image": ""
-    },
-    {
-     "title": "Taipei's Kuomintang mayor\u00a0Chiang\u00a0Wan-an re-elected in tight election race",
-     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-     "source": "France 24",
-     "published": "2026-11-28T14:35:57+00:00",
-     "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
-     "image": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg"
-    },
-    {
-     "title": "Taiwan Election",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcFAxY0RxS0pCdkZsWTVabFNLRmlqNHZuTkF2N01HRmpLb1F4X0h3QmRmX29ydmJkd2JsTDBwQ24yYXNWNVFaekxERVRiR1RKMmttNFN6bkZYWmVYaTRmajNjUmtVaVlBM3JneF9sVkpMVHA5c2Z6VHdpak1uRmhTR3JVTzNrVlRRSGVidFFodWtNOHB3czF2VFVPb3dBSG91RWxYWVc3Qkw3UQ?oc=5",
-     "source": "chronicleonline.com",
-     "published": "2026-11-28T14:30:33+00:00",
-     "summary": "Taiwan Election&nbsp;&nbsp;chronicleonline.com",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T15:25:45.232923+00:00",
+   "fetched_at": "2026-11-28T15:55:49.391231+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "S&P revises France's outlook from 'stable' to 'negative'",
-     "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
-     "source": "\u00a9 Henny Ray Abrams, AP",
-     "published": "2026-11-27T22:00:20+00:00",
-     "summary": "Rating agency S&P revised France\u2019s outlook to \"negative\" from \"stable\" on Friday, citing growing budget pressures as weak economic growth and higher interest costs make it harder t",
-     "image": "https://s.france24.com/media/display/c550db02-eaab-11f1-9bac-174dac1c1bf0/w:1024/p:16x9/AP16236824377278.jpg"
-    },
     {
      "title": "China reserves right to take \u2018necessary measures\u2019 after Trump\u2019s new tariff proposals",
      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
