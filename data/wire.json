@@ -1,10 +1,66 @@
 {
- "generated_at": "2026-11-28T12:55:14.183493+00:00",
+ "generated_at": "2026-11-28T13:25:17.562908+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T12:55:14.183465+00:00",
+   "fetched_at": "2026-11-28T13:25:17.562881+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+     "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T13:12:56+00:00",
+     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+     "image": ""
+    },
+    {
+     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+     "source": "The Guardian",
+     "published": "2026-11-28T13:06:42+00:00",
+     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surgeVictoria election live results",
+     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef"
+    },
+    {
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T13:02:39+00:00",
+     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+     "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
+     "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
+     "source": "The Guardian",
+     "published": "2026-11-28T13:00:40+00:00",
+     "summary": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white BritonsA newly qualified black barrister who took part in a group photo that",
+     "image": "https://i.guim.co.uk/img/media/af42e39c8f8a57455f945e49972147e7db725e9b/364_341_1213_970/master/1213.jpg?width=140&quality=85&auto=format&fit=max&s=7c6d98589eb50d16a1348a8f90680c31"
+    },
+    {
+     "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+     "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T12:56:53+00:00",
+     "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+     "image": ""
+    },
+    {
+     "title": "Jess Wilson\u2019s rapid rise is hard to believe - but Victorian Labor\u2019s collapse has been years in the making",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:53:59+00:00",
+     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate \u2018wild\u2019 successFull report: Ben Carroll concedes Victorian election ",
+     "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=140&quality=85&auto=format&fit=max&s=4ba3b5b51963d6026bab8c5d5e3eb66a"
+    },
+    {
+     "title": "Channel 4 defends controversial Huw Edwards documentary",
+     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:50:55+00:00",
+     "summary": "Film following disgraced former BBC presenter for almost a year faces fierce backlash ahead of airing on 1 DecemberChannel 4 has defended its controversial Huw Edwards documentary,",
+     "image": "https://i.guim.co.uk/img/media/c762cb369cb53cb43446c4ab8e110d573bb1a3f3/324_0_2076_1660/master/2076.jpg?width=140&quality=85&auto=format&fit=max&s=4c3df3976f684e2b2357c28a538f2dc3"
+    },
     {
      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
@@ -22,20 +78,12 @@
      "image": "https://s.france24.com/media/display/f2f549e0-eb27-11f1-bf5a-174dac1c1bf0/w:1024/p:16x9/EN-20261128-130951-132127-CS-01.jpg"
     },
     {
-     "title": "Victorian election 2026 live results: Jess Wilson vows to \u2018bring back hope\u2019 to Victoria after historic victory over Labor",
+     "title": "Wilson vows to \u2018bring back hope\u2019 after historic victory in Vic election \u2013 as it happened",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
      "source": "The Guardian",
      "published": "2026-11-28T12:38:46+00:00",
-     "summary": "Follow live updates and results tonight as Jess Wilson becomes state\u2019s 51st premier, with Labor leader Ben Carroll projected to lose seatFull report: Ben Carroll concedes Victorian",
+     "summary": "This blog is now closed.Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts",
      "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
-    },
-    {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T12:36:59+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
@@ -68,68 +116,68 @@
      "published": "2026-11-28T12:14:49+00:00",
      "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of HamasIsraeli forces have bombed a clinic run by M\u00e9decins Sans Fronti\u00e8res in",
      "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=951a3dcd4239d93beadf5c30d7e021fc"
-    },
-    {
-     "title": "Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:12:21+00:00",
-     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live result",
-     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef"
-    },
-    {
-     "title": "Argentina fails to block oil drilling off Falkland Islands",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:11:02+00:00",
-     "summary": "International tribunal rules there does not appear to be basis for believing Buenos Aires has jurisdiction on islandsArgentina\u2019s attempt to block oil drilling off the Falkland Isla",
-     "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1"
-    },
-    {
-     "title": "High-security prisoner used soap to escape despite being handcuffed and chained to officer",
-     "url": "https://www.theguardian.com/society/2026/nov/28/high-security-prisoner-used-soap-to-escape-despite-being-handcuffed-and-chained-to-officer",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:41+00:00",
-     "summary": "Exclusive: inmate from HMP Manchester now back in custody after 13 hours on the runA prisoner from one of England and Wales\u2019s most dysfunctional high-security jails is believed to ",
-     "image": "https://i.guim.co.uk/img/media/2c85d9947f76a75500e3598151cd19ae87eda3c1/311_0_6707_5368/master/6707.jpg?width=140&quality=85&auto=format&fit=max&s=72bdd976406801d5661c1afbfdde8f7f"
-    },
-    {
-     "title": "Deal with Epstein lawyer and accountant could block victims\u2019 other claims, experts warn",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:39+00:00",
-     "summary": "Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse materialAs the clock ticks toward final settlement for a sex-traffickin",
-     "image": "https://i.guim.co.uk/img/media/60d6532d9834d290050af3d90d746edef7408e96/0_189_1701_1361/master/1701.jpg?width=140&quality=85&auto=format&fit=max&s=8908ba34dacb4347fe4ba8cad73b7e93"
-    },
-    {
-     "title": "US oligarchs enriched by \u2018transactional\u2019 Trump face fierce scrutiny in new Congress",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:39+00:00",
-     "summary": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president\u2019s policies have boosted their bottom linesFor an elite circle of Donald Trump billionair",
-     "image": "https://i.guim.co.uk/img/media/69b050199720832aba143df0e420f1df83db9b13/601_0_5983_4789/master/5983.jpg?width=140&quality=85&auto=format&fit=max&s=54d8bb5f60f0c809a66428696ac02de9"
-    },
-    {
-     "title": "\u2018Please can I have one more picture\u2019: the US airmen accused of child sexual abuse in UK who avoided British trial",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/please-can-i-have-one-more-picture-the-us-airmen-accused-of-child-sexual-abuse-in-uk-who-avoided-british-trial",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:38+00:00",
-     "summary": "Guardian investigation reveals US military personnel, including \u2018multi-child molester\u2019, convicted in courts martial When Jacob Ozbirn, an American airman, drove to a country lane n",
-     "image": "https://i.guim.co.uk/img/media/60373bb0cd79702f0dd7b0f5ea38aa74c10e7352/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=8a6b3052427d00448954fc9957d48f35"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T12:55:14.183478+00:00",
+   "fetched_at": "2026-11-28T13:25:17.562894+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Mapped: How war in Ukraine has now spread to 21 countries after Kyiv hits Russian ship in Libya",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMldDMGVoaVdhTWx4RGJNTnRLalJhZ2VBT2tKQ3BRWVZGZmdIZzB6aklHLWxnQXJBaVZxNEN3V3J5MDJITV8wQUdVNzdMQjF5M3IzT09sS1BFalVlZEFoS3BHUjd5Zjg2NjFyZUZtMEkzSU5OQ2hWaWdVdXJ2NGFEZVplbkIydG1TeWJielhFLVJsUDJwa1FZU25VbTdqYjFQS09sT3k0aXpUdw?oc=5",
+     "source": "The Independent",
+     "published": "2026-11-28T13:17:00+00:00",
+     "summary": "Mapped: How war in Ukraine has now spread to 21 countries after Kyiv hits Russian ship in Libya&nbsp;&nbsp;The Independent",
+     "image": ""
+    },
+    {
+     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+     "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T13:12:56+00:00",
+     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+     "image": ""
+    },
+    {
+     "title": "Stalin\u2019s Famine, Putin\u2019s War: Moscow\u2019s Long Campaign Against Ukrainian Identity",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42a3ZJTDhtal85RUVzZ21QOE16TF9PdGtERmVnbjFQR0hiRjd1MHVsbFpObUFTZzNiRDdiSUdCd2kwY1ZEZVRKOHBZN2ExMjg?oc=5",
+     "source": "Kyiv Post",
+     "published": "2026-11-28T13:04:57+00:00",
+     "summary": "Stalin\u2019s Famine, Putin\u2019s War: Moscow\u2019s Long Campaign Against Ukrainian Identity&nbsp;&nbsp;Kyiv Post",
+     "image": ""
+    },
     {
      "title": "Argentina's bid to stop Falklands oil drilling rejected",
      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-28T12:36:59+00:00",
+     "published": "2026-11-28T13:02:39+00:00",
      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+     "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+     "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T12:56:53+00:00",
+     "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+     "image": ""
+    },
+    {
+     "title": "Channel 4 defends controversial Huw Edwards documentary",
+     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:50:55+00:00",
+     "summary": "Film following disgraced former BBC presenter for almost a year faces fierce backlash ahead of airing on 1 DecemberChannel 4 has defended its controversial Huw Edwards documentary,",
+     "image": "https://i.guim.co.uk/img/media/c762cb369cb53cb43446c4ab8e110d573bb1a3f3/324_0_2076_1660/master/2076.jpg?width=140&quality=85&auto=format&fit=max&s=4c3df3976f684e2b2357c28a538f2dc3"
+    },
+    {
+     "title": "By Putin\u2019s Own Logic, Russia Should Belong to Mongolia, Lukashenko Says",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPblhXQTItczZWZmZrbXBDZXNXWWl0R2xUbzJEWFZmNXRkb2xHSV94MWwzU1hzaVdNY1hYU0U1U1UzYWJiWFlmM0EwZWt0VFc0bVhja29URWNSNUhNZlFGMVFrRjh6VVdhNVdFTHVKbUZXNV9XdENvc3hoWGhibUw0ZzN2elp5YzF5Ti1UaHZxeTZGbVU0NGtNVmZJNENNYnpoeHpsZW10SGNLX2FvaXpvUTV0bmJPQQ?oc=5",
+     "source": "UNITED24 Media",
+     "published": "2026-11-28T12:46:52+00:00",
+     "summary": "By Putin\u2019s Own Logic, Russia Should Belong to Mongolia, Lukashenko Says&nbsp;&nbsp;UNITED24 Media",
+     "image": ""
     },
     {
      "title": "Credit rating agency S&P may downgrade France's credit rating",
@@ -170,76 +218,76 @@
      "published": "2026-11-28T12:14:49+00:00",
      "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of HamasIsraeli forces have bombed a clinic run by M\u00e9decins Sans Fronti\u00e8res in",
      "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=951a3dcd4239d93beadf5c30d7e021fc"
-    },
-    {
-     "title": "Deal with Epstein lawyer and accountant could block victims\u2019 other claims, experts warn",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:39+00:00",
-     "summary": "Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse materialAs the clock ticks toward final settlement for a sex-traffickin",
-     "image": "https://i.guim.co.uk/img/media/60d6532d9834d290050af3d90d746edef7408e96/0_189_1701_1361/master/1701.jpg?width=140&quality=85&auto=format&fit=max&s=8908ba34dacb4347fe4ba8cad73b7e93"
-    },
-    {
-     "title": "\u2018Please can I have one more picture\u2019: the US airmen accused of child sexual abuse in UK who avoided British trial",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/please-can-i-have-one-more-picture-the-us-airmen-accused-of-child-sexual-abuse-in-uk-who-avoided-british-trial",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:38+00:00",
-     "summary": "Guardian investigation reveals US military personnel, including \u2018multi-child molester\u2019, convicted in courts martial When Jacob Ozbirn, an American airman, drove to a country lane n",
-     "image": "https://i.guim.co.uk/img/media/60373bb0cd79702f0dd7b0f5ea38aa74c10e7352/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=8a6b3052427d00448954fc9957d48f35"
-    },
-    {
-     "title": "Ukraine Used Israeli Starlink Alternative to Strike Russia\u2019s Crimean Bridge, WSJ Reports",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcDZnbmsxR2FreGE0dE1MRkRJa0N4Wml1SGJvTEpUMUdCX24waktQWThFMWVqMDdGMjZzUUgwVkhzRjBPbU1Wa0JVVjBZN1lELUdjT1Q1OTNwbWFnU0x4R3ZXeWZTU1A2aEljSzMycUcwcUVBbGJ2Wl9UeEplTUFuNzd1cU53RWoyM3U4eU40ZW9Ucy1sMDNjS2s4OXdMSk9FLUl4RFZQT2J6WDRBWVlKcWFzRlBXdjgtc1o0RTdEUTc2Z1pGUGk2Zk1iUWtvQQ?oc=5",
-     "source": "UNITED24 Media",
-     "published": "2026-11-28T11:58:18+00:00",
-     "summary": "Ukraine Used Israeli Starlink Alternative to Strike Russia\u2019s Crimean Bridge, WSJ Reports&nbsp;&nbsp;UNITED24 Media",
-     "image": ""
-    },
-    {
-     "title": "Drones \u2018swarmed\u2019 US army base at RAF Lakenheath in Suffolk in November",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:53:57+00:00",
-     "summary": "Personnel told to take cover after \u2018suspected unauthorised activity\u2019 of six drones that were repelled but not recoveredDrones reportedly swarmed a US army base in Suffolk earlier t",
-     "image": "https://i.guim.co.uk/img/media/1fb3f77e97eb87382938a00f3e78bbfc0e6325e3/312_0_3120_2496/master/3120.jpg?width=140&quality=85&auto=format&fit=max&s=2268c008cd78a9d1ca2528b279a26517"
-    },
-    {
-     "title": "Israel unity government talks stall: What happens now?",
-     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T11:29:21+00:00",
-     "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
-     "image": ""
-    },
-    {
-     "title": "The perfect storm behind Congo\u2019s deadliest Ebola outbreak",
-     "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T11:27:34+00:00",
-     "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T12:55:14.183482+00:00",
+   "fetched_at": "2026-11-28T13:25:17.562897+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Victorian election 2026 live results: Jess Wilson vows to \u2018bring back hope\u2019 to Victoria after historic victory over Labor",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
      "source": "The Guardian",
-     "published": "2026-11-28T12:38:46+00:00",
-     "summary": "Follow live updates and results tonight as Jess Wilson becomes state\u2019s 51st premier, with Labor leader Ben Carroll projected to lose seatFull report: Ben Carroll concedes Victorian",
-     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
+     "published": "2026-11-28T13:06:42+00:00",
+     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surgeVictoria election live results",
+     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef"
+    },
+    {
+     "title": "Global Work-Injury Policy Dataset: Laws, Coverage and Replacement Rates in 188 Countries since the Industrial Revolution",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FWTZ4OEJGMnpBOVFET01WdGE5MVNEajd2YVZ2OHc5dHZlejdMY3FSRExIQnFoald3VkFjX21rMEJWZUdiRDdJU2FZMGRCRlQ4OTR5d3R1d01kQmd2UEpB?oc=5",
+     "source": "Nature",
+     "published": "2026-11-28T13:06:14+00:00",
+     "summary": "Global Work-Injury Policy Dataset: Laws, Coverage and Replacement Rates in 188 Countries since the Industrial Revolution&nbsp;&nbsp;Nature",
+     "image": ""
+    },
+    {
+     "title": "Early voting begins for Dec. 12 runoff election",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV2IxUk9uTEt1YTZaUDFncmNpZTQzTWZmd0Mxcl9EeG40MFA4ZTFTZUE3c2x1cTQtVEV1REswZTdBN1htVWRXTlc5dkJ2MVlqRlFQNmJPV3QyaWxMUFF1ZVdONG5nU0lPMnZCUmZhT0JoZXRPYlVpaEhwX0hhcncyMnNVQ3A0ZGRjbmY5bkRxSTQ0Q3Jiam1SdkhPR0NBSVB4c0JldlBuWjBrQmhHNDg3aDBmaC1KMlZ6R1QzNzJ1NG45aUpnZFhWU01JV0FFZUVUeDhsVS01VQ?oc=5",
+     "source": "WWLTV.com",
+     "published": "2026-11-28T13:01:33+00:00",
+     "summary": "Early voting begins for Dec. 12 runoff election&nbsp;&nbsp;WWLTV.com",
+     "image": ""
+    },
+    {
+     "title": "Byungjin Line Strategy: North Korea\u2019s Nuclear Initiative",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEhmOVU4M0k3SE1xMUZQSjFJMWt4NFdlQy1kbjVkenZpekdFd0loSUxoSG5VQmJBdW1fT0xyaUlUYkFOUUZlRkZLNzFNWUVKeXg0ZWItcFVzOUluVXJ4TVdiX1UwSThGWEdIT0VrUHpnTXFDeW5OUURBZUNCVWtsRXd3Vy1vNHZHTEIwakFOeFhCUzJ6TThNQw?oc=5",
+     "source": "Modern Diplomacy",
+     "published": "2026-11-28T13:00:20+00:00",
+     "summary": "Byungjin Line Strategy: North Korea\u2019s Nuclear Initiative&nbsp;&nbsp;Modern Diplomacy",
+     "image": ""
+    },
+    {
+     "title": "Opinion: Election results clinch case to abandon Prop 12 repeal effort",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHppNDdJd0ZuYV9LdGltLThCU1F2eC1qM3lmYW96N3c5WDlIOTlFcGNuTmdJRjNxU1l1aE56ckREQ0FwSTJYOUJZbEJvd1h4a1VTZ240MkRoU2U0d0Nhei1nM1BFWFc5cVZXY1UxdmxlUFl1OXQzYVRyS2JZaWJxOHdubGxHZnlPclJhUnoySjhJSzFfbXkzRFFPdlZOMXJUSHVRbENZek9ZSzNPRFNVUg?oc=5",
+     "source": "Agri-Pulse Communications, Inc.",
+     "published": "2026-11-28T12:58:45+00:00",
+     "summary": "Opinion: Election results clinch case to abandon Prop 12 repeal effort&nbsp;&nbsp;Agri-Pulse Communications, Inc.",
+     "image": ""
+    },
+    {
+     "title": "Jess Wilson\u2019s rapid rise is hard to believe - but Victorian Labor\u2019s collapse has been years in the making",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:53:59+00:00",
+     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate \u2018wild\u2019 successFull report: Ben Carroll concedes Victorian election ",
+     "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=140&quality=85&auto=format&fit=max&s=4ba3b5b51963d6026bab8c5d5e3eb66a"
     },
     {
      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWtxY0xzeFZUYi1CaTR4ajJHalY2ZTRjYlU3c01yLVNQVFdkMkJ5RXJqYi1rSXJvM05KeDM3N0V0OUdRTm15TDh1X2JKbGVPUVVKLVFYV2ktamJUdWdwWkJqbm1SazRPaG5DSWpjZ3A2Rk9TdHZnb2lxWFRRWFNLeHEtdHpYMUZ6d0xUbVJVaTh0Z1cwLWszQWpROUpSQVdycWEzS2YxQUjSAa4BQVVfeXFMTUtISzhUbEprTGxfcWJkbEJzbC1Hd2JsOXh4MGcwUzhkMGhsMXdfTVZ5d3hPcGNYSkNsZ3BzLWxDaFAtc0hIUHpaak9NVVM0Y3BzeGM4NFpJTGpEU21YcklmTkFkeWtqQ0ljU3RQVXBaWmJCR3BQcnlLUngxVWlNS3I3cEJpbFJqVjhYZE41NllMUW1qY0NJa21pUG50VHBZQi0xTG9GNU5wTktqUzN3?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-11-28T12:36:43+00:00",
+     "published": "2026-11-28T12:39:51+00:00",
      "summary": "Taiwan opposition party wins re-election in Taipei mayoral race&nbsp;&nbsp;Al Jazeera",
      "image": ""
+    },
+    {
+     "title": "Wilson vows to \u2018bring back hope\u2019 after historic victory in Vic election \u2013 as it happened",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-28T12:38:46+00:00",
+     "summary": "This blog is now closed.Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts",
+     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
     },
     {
      "title": "An election reflection",
@@ -272,59 +320,11 @@
      "published": "2026-11-28T12:26:57+00:00",
      "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
      "image": ""
-    },
-    {
-     "title": "Spain strengthens election cybersecurity amid foreign interference threats",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2lVdUxLemJXYTZBdHVucmpHT3I1VUZKc0dhbFlSMkxmMnBmd2pESmJkTG9LdHRmazJSQUpXTFJWMml2MU51TFJ0NGlhQW5RZ0pNZ1o1QlZ3SGhnZko3UEc4b3lBMkxpM1pra0JjNlBQNGtVdnlONWk2QVY1cERFRmc2dXl3VWpOWmNpZTBUNXd4Zjg0YlZwdm9ueXZKSVlOT2dR?oc=5",
-     "source": "Beinsure",
-     "published": "2026-11-28T12:19:50+00:00",
-     "summary": "Spain strengthens election cybersecurity amid foreign interference threats&nbsp;&nbsp;Beinsure",
-     "image": ""
-    },
-    {
-     "title": "Alaska\u2019s new Democratic governor reignites push for election improvements outgoing Republican vetoed",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbHRCa2tQY1hJWU53b2VpRzRuUWxfMXR6OE16MjRXaWw2dnN1NnZoOWI5b0h4LWw5c2dNaDVjUm9mTi0wSzJ5cThLY1hoSWx0N0tuanJYMkd3NnJDaFh2RzhJVkNzOXhlVnJXYjFPaDRvM3FHX240MXJUOGhkS0hjV2g5bVVOS29nQjlsSkxSdFlRWkpwUE9wNXVLTTA2YktVZnlueUV0enlpdW1JcmpXbXF1THBVNHU5T0hTZG5wbVNUX2Z2cFdjdnh0VFBQakVfLTFaTC1IMk5jTzl1?oc=5",
-     "source": "Democracy Docket",
-     "published": "2026-11-28T12:03:55+00:00",
-     "summary": "Alaska\u2019s new Democratic governor reignites push for election improvements outgoing Republican vetoed&nbsp;&nbsp;Democracy Docket",
-     "image": ""
-    },
-    {
-     "title": "New EU farming policy: One market, varying subsidies?",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemNhWDBtVkxKLW5HcDFRUGY3d2xjWWc3ZW13U3JNMW5idjdkNUo2ZUhTSmxfcHZJZjRaYVdqTGxtWlYwWVRDSUoxWlh0Um80aWttRmloY08zWVNFZDJnOWI5VGNyNFFEZFExSkRER2ZTOHNkOVp2eXYzZDNqeUFaUXJoTkNheE9USkdfT0R3?oc=5",
-     "source": "EU Perspectives",
-     "published": "2026-11-28T12:03:19+00:00",
-     "summary": "New EU farming policy: One market, varying subsidies?&nbsp;&nbsp;EU Perspectives",
-     "image": ""
-    },
-    {
-     "title": "US oligarchs enriched by \u2018transactional\u2019 Trump face fierce scrutiny in new Congress",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:39+00:00",
-     "summary": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president\u2019s policies have boosted their bottom linesFor an elite circle of Donald Trump billionair",
-     "image": "https://i.guim.co.uk/img/media/69b050199720832aba143df0e420f1df83db9b13/601_0_5983_4789/master/5983.jpg?width=140&quality=85&auto=format&fit=max&s=54d8bb5f60f0c809a66428696ac02de9"
-    },
-    {
-     "title": "Spain's election could bring the far-right to power for the 1st time since Franco",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUd0ckxXUkhUNnM4enQ2VENNYW9iT1BCNGtOaUxsY0tHNHhQRW9kemVnaUlOY1E3dEdmbkFvb3k1YlFOdjNEdVBCWTJzbzhZckY3cmNudEc3YjFQaFJvYUpBWFltTlV6QmJRSmZNRkxoSHNmUjV5ZktLRWRaYXBxbXpsNA?oc=5",
-     "source": "CBS News",
-     "published": "2026-11-28T12:00:20+00:00",
-     "summary": "Spain's election could bring the far-right to power for the 1st time since Franco&nbsp;&nbsp;CBS News",
-     "image": ""
-    },
-    {
-     "title": "Ben Carroll delivers concession speech after losing his seat at Victoria election \u2013 video",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUVyZHJUaHh1c19mSVlLX0h2ZTBldnlEZ2F0eG1vTHdiQ1hnSlpueTN0OFBsN21mdXF0eUE5bndmbHd3cWx0djdwcUlvM3hfX2hPVmFyNGNNeXpaSzZ0NGtMc0RQRjNCSjEyX3RJS084TEVoOVJoRXE5dFp2dHRuNE5sRkJjOGJ3QWpFTTNzeU9aX3pIajk5bmVXc1c2LUROMEZ4Y1FkLU55S29oZzR3cVNlblNLNUhOUjhocVZfbV9WcnNlcHl1ZFNjcmoydGIyRlU2UkNkOThXTG1oY0c4?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:52:00+00:00",
-     "summary": "Ben Carroll delivers concession speech after losing his seat at Victoria election \u2013 video&nbsp;&nbsp;The Guardian",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T12:55:14.183484+00:00",
+   "fetched_at": "2026-11-28T13:25:17.562899+00:00",
    "stale": false,
    "items": [
     {
