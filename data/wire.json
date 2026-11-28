@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-11-28T20:56:42.880077+00:00",
+ "generated_at": "2026-11-28T21:26:47.016595+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T20:56:42.880050+00:00",
+   "fetched_at": "2026-11-28T21:26:47.016568+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T20:47:34+00:00",
+     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+     "image": ""
+    },
     {
      "title": "Afghan school rocked by deadly blast",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
@@ -108,19 +116,11 @@
      "published": "2026-11-28T18:06:10+00:00",
      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
      "image": ""
-    },
-    {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T18:01:05+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T20:56:42.880064+00:00",
+   "fetched_at": "2026-11-28T21:26:47.016583+00:00",
    "stale": false,
    "items": [
     {
@@ -129,6 +129,14 @@
      "source": "The Times",
      "published": "2026-11-28T20:35:00+00:00",
      "summary": "Give Russia\u2019s \u20ac300bn to Ukraine, ex-commanders urge West&nbsp;&nbsp;The Times",
+     "image": ""
+    },
+    {
+     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-28T20:20:41+00:00",
+     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
      "image": ""
     },
     {
@@ -210,27 +218,51 @@
      "published": "2026-11-28T17:29:28+00:00",
      "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
      "image": ""
-    },
-    {
-     "title": "Ukraine war polls: who is ready to give up?",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQak5aejFYblRtQWNYUlNFN1U3ZDJxYUpyamctVGNLMkZDSDRxLTV2VEQxSWstX01LY3JUcTQ5eGJaVVJZSXRuaGMtNmo3S0xUbEJZa0kyd05ZM2pkb1ZLaXdaTmtKUDZJWV9kUk5ZM2xfNnFWaENxNFdsd0hRZVgxclVkU3dqNWs?oc=5",
-     "source": "Yahoo",
-     "published": "2026-11-28T17:06:22+00:00",
-     "summary": "Ukraine war polls: who is ready to give up?&nbsp;&nbsp;Yahoo",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T20:56:42.880067+00:00",
+   "fetched_at": "2026-11-28T21:26:47.016586+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DUmlLRm9sT0Z1M3l5aDdvQy13bG9XSmFxbGpWWE00M09YMDk2UG0zSmJGelFXZDQzX2FGZ3ZoTVp5SXRId0dxU0xIOTg4U3dGMFdvVHFQak1FVWVhV09fcGhXdDZUYi1Lb0lCV3VtWUhyOWItZU5mQzNMSmVWZw?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-11-28T21:00:05+00:00",
+     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
+     "image": ""
+    },
+    {
+     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-28T20:59:31+00:00",
+     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "The Blogs: Mr. Kushner, Jacob Also Chose Diplomacy",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWWXc1Y3VYZ09uMDNSMUZlUllEZUN6NUFRLUpIMFhXTExfZ01IQmttdnNIeHpEdTBBaHRPNTNlM0VNOFBDcFBZZ2dGTUpxLXo0dWZnalFqaHh1QzUxZ3V0UC1QY1ZjU3BLelR4M2pVNUgtWXBMQ3lGZWZn?oc=5",
+     "source": "The Times of Israel",
+     "published": "2026-11-28T20:57:00+00:00",
+     "summary": "The Blogs: Mr. Kushner, Jacob Also Chose Diplomacy&nbsp;&nbsp;The Times of Israel",
+     "image": ""
+    },
     {
      "title": "Ra'am's Abbas: We don't want to run Israel's foreign policy; we are operating as part of the would-be coalition bloc",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFhodzl2amk3SktWQm43N0xHTWQxMEJNTHBrdEFNZWZRbVYwZngyblhReDBNSjZSSThuYnEzaEhsZmMySFh3NVBSYllOUDVtLU1TWVdNVF9sZFl5NlM0WHR1V241N1V1MmdDcmhyVG9BMkxScGRha0huNkJDT0ZQdzEtRjkybnpZLU9KRUxFbnVFODVNRTdXUjZabDFpUXk5ekJHYTR5UlEzLXI4Si1RWnh0REZQb3BQdW14Y0IxWEtqcklQRWx6YWlKYjNmaG5BSThzV19yMkJoVjhMM1BWSFZwR2hKMzQyeVJkcA?oc=5",
      "source": "The Times of Israel",
      "published": "2026-11-28T20:50:56+00:00",
      "summary": "Ra'am's Abbas: We don't want to run Israel's foreign policy; we are operating as part of the would-be coalition bloc&nbsp;&nbsp;The Times of Israel",
+     "image": ""
+    },
+    {
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T20:47:34+00:00",
+     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
      "image": ""
     },
     {
@@ -242,11 +274,27 @@
      "image": ""
     },
     {
+     "title": "Spain to hold election that could remove Trump foe",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFHel83YnMtTU5fSWlfUWQtdE9XYmlPT25Ia1ktT3VOUHlyaHhWOVRTeldKdFRWUjhTYlJ6YXU0UEw5VWJ0SmprWHQzaEhXVjhNTlFhRVgtNDlZODZSbmNJeUtkcHA2WjNUczJlZmtsM1h5bU5tS05wSjFQY2JNOTNhTy1DZDI3eGFSRXJMdzY3V051NzAw?oc=5",
+     "source": "Washington Times",
+     "published": "2026-11-28T20:45:39+00:00",
+     "summary": "Spain to hold election that could remove Trump foe&nbsp;&nbsp;Washington Times",
+     "image": ""
+    },
+    {
      "title": "Early voting begins for Louisiana\u2019s Dec. 12 election",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYk84ajVzUE5ILTY2Y0dCTFYwV3Vrck9GTElULTg0dTVhY1RpcVJmWm9wT3NmM3Jsc2hRWUVJb2JqcjE0aFhVLVIwVGROd2xLNkpBbDRWN3FaV1RUWDJPbVBWc3dLODJnLW1HY01yRnBIMm5IVnd0ckNYVmRZYXJuVE44NEp5VUhhdzFF0gGfAUFVX3lxTFBjZkk0SGFFaExRV2NuQjBBVkN6M1FEYUdpYXlfTzU3OEpiWnpiRGxIVHFHUWV3RGVMM1BFVzhFRUV2YlR6Z0dRTUo4SmFlelBUcGhIYjZLY0dTdW1zUE5RQ1V5VjRGVzhMSVhaa3hkd3oxb3Y3ZklXSTJaY1lZSTFQM1BfWm1fc3JzUTh6VmxtekxmRi1QQktCMkRHdURoYw?oc=5",
      "source": "FOX 8 Local First",
      "published": "2026-11-28T20:38:00+00:00",
      "summary": "Early voting begins for Louisiana\u2019s Dec. 12 election&nbsp;&nbsp;FOX 8 Local First",
+     "image": ""
+    },
+    {
+     "title": "From rock bottom to triumph: the Liberal party\u2019s Victorian metamorphosis \u2013 and the blueprint it sets",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWM4NHBfRXJLWGxaLXJpbVExRGJLOFkwR0xuOFRob25mSGlSRGdxZUM2bEJUcmY1RkVZbDZpeXRqZF84d2dhMUpwV1FNZGNVcFo1SjY4QkxuM2cxak5tTEdlVzV2ZGFUUFEzNzdDcHZzZEx0aGhMUzFKNmVidVl4WV81bUp2ek0yNmNiTk5JUWNvdWhWUUFVbW80YW00S0hCaklVLXBsblRLQktscHZuZ19kTWpHWjdpRmF5R0owV1hQT19GS0JGV3Z5U2pkT29McVlXOUhFWUFJQkNY?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-28T20:24:00+00:00",
+     "summary": "From rock bottom to triumph: the Liberal party\u2019s Victorian metamorphosis \u2013 and the blueprint it sets&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -258,11 +306,11 @@
      "image": ""
     },
     {
-     "title": "'Still have a Republican supermajority in both the House and the\u2026",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOXFKaElZTmxzLWhSUEhOeFV2ZkQ5Wk9PR01nWC1UMEZZQUlzaVF0Z3N5cXliZzJweDlacm1ETkNGVThyQ2p0Z01BVGhxN1JSZkRXOVJXS01yLVo2U2NFTldIMWpGV0NPOTFXYkktamNqY1NsOE9ZdVdoNnlWM1F5MVZON1IyaEp3WkhwTkNwZF9mNFZNMVZzWDBEZGlnanUxeDlsVW1MT1NQbGFIa1NFZzVaSnZmLW1OLWY4cEQ5UlBQWFk4c3k0VDZhR29zNldOdTNsNUFSei05cjh1alBnbm1rNm1Eek91cHR1aVRlM3RybHhZSGkxdkhxNS1ENzMxaHVFZXBrV0NUMWJpTGJ4cWZqZVVSUGc?oc=5",
-     "source": "1819 News",
-     "published": "2026-11-28T20:06:22+00:00",
-     "summary": "'Still have a Republican supermajority in both the House and the\u2026&nbsp;&nbsp;1819 News",
+     "title": "Tears, jeers and cheers: as the Labor faithful mourn, political rivals celebrate a momentous Victorian election night",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQR0tkWkl5UjJueXRONE1MMTF5YXRoNmF5U3R1WGVYam1NWTBHSEFtZXJRR0prdzZzbXg2SUFKS0t4bXM1WGZ2WTVCNmwtY0o2WDF4Ti1iVVdSYVdRZU1sM1BmS1QyY1dKVXlHVTRGVnJMN1N6ZzlueWo3NUdrWnhUQzg2VTloejEzSEVRYlZlQ2Zac3dXVlFSTjRWZURXZG0tWDhsdWp4OEVyWnAxSUVPOWtPazdOckJVcm1iRmVvZkZxVnJqdFhEYmR1TGVWcHNVZ1ppMWEwQmliNGRBd18zaGtQUmROUHZKMUg0Wk80aG1BUl8tOHY5R2E4VVROZjkzN2c?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-28T20:11:00+00:00",
+     "summary": "Tears, jeers and cheers: as the Labor faithful mourn, political rivals celebrate a momentous Victorian election night&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -272,59 +320,11 @@
      "published": "2026-11-28T20:04:16+00:00",
      "summary": "France and seven other countries including the UK and Canada on Saturday urged the Palestinian Authority to hold its delayed parliamentary and presidential votes by the end of Marc",
      "image": "https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg"
-    },
-    {
-     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T19:56:57+00:00",
-     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "When Provinces Dabble in Diplomacy",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZXBLeVlheWlwVFFJb0xHei1aVHQ3MHdRZnlUaEtYV2RjdGFpZGhFdVg2MXlPMko3YmREZmZHT2RqeldrQVJnZjFRcGhQcmphNGJvemdTZVJfTG5LZUNKb3lTQUNtNTBBSWc?oc=5",
-     "source": "Open Canada",
-     "published": "2026-11-28T19:27:55+00:00",
-     "summary": "When Provinces Dabble in Diplomacy&nbsp;&nbsp;Open Canada",
-     "image": ""
-    },
-    {
-     "title": "Sanchez faces tough election as housing dominates voter concerns",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVd0YXRTeWFnVmZXZjNfWlQwUjNNVF8tZDh4WnpQTXZJUS1Zbkh1SUllbklmMzVlaVgzWFFtb2xXVUJ6WjQ0OWZwd2FSRmdub2tfcGtEUXNZVzJoMlhjMEFXbkx3bjJVRWFuTFd2aF9jZ3YzWkF1bVVDWmZ2aUF6cFl2bTRNUEdtSVBTQWJSMGU1UV8welpCN1o3THY1X3VlR2ln?oc=5",
-     "source": "DW.com",
-     "published": "2026-11-28T19:21:56+00:00",
-     "summary": "Sanchez faces tough election as housing dominates voter concerns&nbsp;&nbsp;DW.com",
-     "image": ""
-    },
-    {
-     "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
-     "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T19:17:10+00:00",
-     "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay&#039;s collapsed Ueno Bank.",
-     "image": ""
-    },
-    {
-     "title": "\u2018Pacman\u2019 of the French Presidential Race",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
-     "source": "France 24",
-     "published": "2026-11-28T19:11:44+00:00",
-     "summary": "David Lisnard is the darkhorse emerging from the pack in the French Presidential race. The Conservative Mayor of Cannes has so far runs a successfully social media campaign, with t",
-     "image": "https://s.france24.com/media/display/b4432cb4-e8f0-11f1-9c76-29d00e23de9a/w:1024/p:16x9/000-D8KT7H4.jpg"
-    },
-    {
-     "title": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Carroll",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmh5dndKZjZKNDFHYnZaM3ljN21nSmpKdHBET1NxRjhHeWdmZndTc2N4TkZTdlN1VmV3Z1h2cExzblRqNVM1ZDlhdVN3eU54TTRtWV8wX1lnTC03b2laV3lVd29EWVY0TEtiaTk1ajlIVzVrRjBjbTloNHJzMDMzYlZFemNfejdjeWtOcXFJQW8wcUxROHJoWjJQMm9LX0tFZWszQkowb2wyWU42QzBONUNZcG5DYzZlNlZYakwzbmRlanBiamk2RFJ2c0d3VXJ0SzFvTEswY2o?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T19:00:00+00:00",
-     "summary": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Carroll&nbsp;&nbsp;The Guardian",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T20:56:42.880069+00:00",
+   "fetched_at": "2026-11-28T21:26:47.016588+00:00",
    "stale": false,
    "items": [
     {
