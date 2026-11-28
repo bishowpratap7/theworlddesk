@@ -1,25 +1,81 @@
 {
- "generated_at": "2026-11-28T11:25:01.942172+00:00",
+ "generated_at": "2026-11-28T11:55:06.624099+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T11:25:01.942143+00:00",
+   "fetched_at": "2026-11-28T11:55:06.624067+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
+     "title": "Victorian election 2026 live results: Jess Wilson vows to \u2018bring back hope\u2019 to Victoria after historic victory over Labor",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-28T11:49:43+00:00",
+     "summary": "Follow live updates and results tonight as Jess Wilson becomes state\u2019s 51st premier, with Labor leader Ben Carroll projected to lose seatFull report: Ben Carroll concedes Victorian",
+     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
+    },
+    {
+     "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "source": "NPR",
+     "published": "2026-11-28T11:32:37+00:00",
+     "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+     "image": ""
+    },
+    {
+     "title": "Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+     "source": "The Guardian",
+     "published": "2026-11-28T11:31:40+00:00",
+     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll projected to lose seat in 2026 state electionVictoria election live results: votes tracker, map ",
+     "image": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f"
+    },
+    {
+     "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:30:07+00:00",
+     "summary": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
+     "image": ""
+    },
+    {
+     "title": "Israel unity government talks stall: What happens now?",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:29:21+00:00",
+     "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
+     "image": ""
+    },
+    {
+     "title": "The perfect storm behind Congo\u2019s deadliest Ebola outbreak",
+     "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:27:34+00:00",
+     "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+     "image": ""
+    },
+    {
+     "title": "France holds nationwide protests against violence towards women",
+     "url": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
+     "source": "France 24",
+     "published": "2026-11-28T11:25:52+00:00",
+     "summary": "Estimated 840 million women globally are subjected to violence.",
+     "image": "https://s.france24.com/media/display/d0206026-eb1d-11f1-85b9-174dac1c1bf0/w:1024/p:16x9/EN-20261128-110846-111002-CS.jpg"
+    },
+    {
+     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+     "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+     "source": "France 24",
+     "published": "2026-11-28T11:23:55+00:00",
+     "summary": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army labelling the pair as Hamas \"terrorists\". Noga Tar",
+     "image": "https://s.france24.com/media/display/200e5eae-eb1d-11f1-b2e4-77d069279b82/w:1024/p:16x9/EN-20261128-100115-100525-CS.jpg"
+    },
+    {
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "published": "2026-11-28T11:18:37+00:00",
      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "Victorian election 2026 live results: Jess Wilson vows to \u2018bring back hope\u2019 to Victoria after historic victory over Labor",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:17:36+00:00",
-     "summary": "Follow live updates and results tonight as Jess Wilson becomes state\u2019s 51st premier, with Labor leader Ben Carroll projected to lose seatFull report: Ben Carroll concedes Victorian",
-     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
     },
     {
      "title": "Three days in the dark: How prepared are we for the lights to go out?",
@@ -28,14 +84,6 @@
      "published": "2026-11-28T11:17:11+00:00",
      "summary": "Authorities are urging households to prepare for 72 hours without power, water or internet access as cyberattacks, infrastructure failures and extreme weather expose France and oth",
      "image": "https://s.france24.com/media/display/3970a136-ea73-11f1-82a6-1991d4929b54/w:1024/p:16x9/AP22291282403917.jpg"
-    },
-    {
-     "title": "Victorian election 2026: Ben Carroll concedes to Jess Wilson, ending 12 years of Labor government",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:13:23+00:00",
-     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll projected to lose seatVictoria election live results: votes tracker, map and seat countsLive blo",
-     "image": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f"
     },
     {
      "title": "Taiwan holds elections to choose mayors and other local leaders",
@@ -68,68 +116,52 @@
      "published": "2026-11-28T11:00:39+00:00",
      "summary": "Socialist PM Pedro S\u00e1nchez\u2019s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards head to the polls on Sunday to vote in a high-stakes snap ge",
      "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
-    },
-    {
-     "title": "France holds nationwide protests against violence towards women",
-     "url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
-     "source": "\u00a9 Julie Sebadelha, AFP",
-     "published": "2026-11-28T10:59:52+00:00",
-     "summary": "Demonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists",
-     "image": "https://s.france24.com/media/display/025202ae-b12e-11f1-a0d6-53b7617a3a51/w:1024/p:16x9/000-B8PL8KU.jpg"
-    },
-    {
-     "title": "More children reunited with their families amid war in Ukraine",
-     "url": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
-     "source": "France 24",
-     "published": "2026-11-28T10:53:48+00:00",
-     "summary": "Nine \u200badditional \u200bchildren have been reunited with \u200btheir \u200cfamilies \u2060amid \u200cthe war \u2060in Ukraine, bringing the \u200btotal to \u200c43 amid an \u200ceffort \u200bled by US first lady Melania \u200bTrump, \u200bth",
-     "image": "https://s.france24.com/media/display/4e2ca7f4-eb19-11f1-a0a4-1991d4929b54/w:1024/p:16x9/EN-20261128-080714-080923-CS-01.jpg"
-    },
-    {
-     "title": "DWP cyber incident \u2018probably an attack\u2019, says former UK chief technology officer",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-     "source": "The Guardian",
-     "published": "2026-11-28T10:52:00+00:00",
-     "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affectedA serious cyber incident that forced ministers to take down online benef",
-     "image": "https://i.guim.co.uk/img/media/9c0f72972aa5ff583dcf1f4067cbe06973b8aefb/1099_136_2191_1753/master/2191.jpg?width=140&quality=85&auto=format&fit=max&s=634742490b8b1104c2bb112242f5222d"
-    },
-    {
-     "title": "War in the Middle East: Surge of violence in occupied West Bank",
-     "url": "https://www.france24.com/en/middle-east-surge-of-violence-in-occupied-west-bank",
-     "source": "France 24",
-     "published": "2026-11-28T10:51:21+00:00",
-     "summary": "The four Israeli soldiers stepped out of their car in the occupied West Bank, their faces masked, their uniforms unmarked and automatic weapons strapped across their shoulders. The",
-     "image": "https://s.france24.com/media/display/1d681faa-eb13-11f1-aa37-f9cf020caef6/w:1024/p:16x9/EN-20261128-081142-081336-CS.jpg"
-    },
-    {
-     "title": "Taiwan awaits local election results as China watches",
-     "url": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
-     "source": "France 24",
-     "published": "2026-11-28T10:49:21+00:00",
-     "summary": "Taipei Mayor \u200bChiang Wan-an \u200bis leading in the vote count in \u200ban \u200celection \u2060against his opponent Puma \u200cShen, Taiwan media outlets \u2060reported on Saturday.",
-     "image": "https://s.france24.com/media/display/ecc14cb8-eb18-11f1-99a7-f9cf020caef6/w:1024/p:16x9/2026-11-28T051224Z-1681141522-RC2RWOA8RD0E-RTRMADP-3-TAIWAN-ELECTION.jpg"
-    },
-    {
-     "title": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-     "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
-     "source": "France 24",
-     "published": "2026-11-28T10:45:18+00:00",
-     "summary": "Iraqi Prime Minister Ali al-Zaidi is taking bold steps to curb rampant oil smuggling, moves that the US has praised but that risk putting him at odds with Iraq's Kurds and neighbou",
-     "image": "https://s.france24.com/media/display/d1bee63e-eb11-11f1-b2fc-1991d4929b54/w:1024/p:16x9/EN-20261128-081402-081553-CS.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T11:25:01.942157+00:00",
+   "fetched_at": "2026-11-28T11:55:06.624083+00:00",
    "stale": false,
    "items": [
     {
+     "title": "Israel unity government talks stall: What happens now?",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:29:21+00:00",
+     "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
+     "image": ""
+    },
+    {
+     "title": "The perfect storm behind Congo\u2019s deadliest Ebola outbreak",
+     "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:27:34+00:00",
+     "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+     "image": ""
+    },
+    {
      "title": "France holds nationwide protests against violence towards women",
-     "url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
-     "source": "\u00a9 Julie Sebadelha, AFP",
-     "published": "2026-11-28T10:59:52+00:00",
-     "summary": "Demonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists",
-     "image": "https://s.france24.com/media/display/025202ae-b12e-11f1-a0d6-53b7617a3a51/w:1024/p:16x9/000-B8PL8KU.jpg"
+     "url": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
+     "source": "France 24",
+     "published": "2026-11-28T11:25:52+00:00",
+     "summary": "Estimated 840 million women globally are subjected to violence.",
+     "image": "https://s.france24.com/media/display/d0206026-eb1d-11f1-85b9-174dac1c1bf0/w:1024/p:16x9/EN-20261128-110846-111002-CS.jpg"
+    },
+    {
+     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+     "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+     "source": "France 24",
+     "published": "2026-11-28T11:23:55+00:00",
+     "summary": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army labelling the pair as Hamas \"terrorists\". Noga Tar",
+     "image": "https://s.france24.com/media/display/200e5eae-eb1d-11f1-b2e4-77d069279b82/w:1024/p:16x9/EN-20261128-100115-100525-CS.jpg"
+    },
+    {
+     "title": "Ukraine Hits Russian Logistics Hub in Kursk Region With HIMARS and Drone, Video",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkNrbnk4anBlVV9XZmVXWjJJTGduSWhPOTdSb045OHM4dEtXbFpZQzV3TEplc3l4RHhrZ1hwQ0hJaUc4S2lpaDhoRlpSV25nRk54MDB5T1g5S0ZTWVFCakpveTJtWHctLVNVMnRHLUNwNi1VTG5DMFNzdkdEVkV5SGszQWJIZC1VTHkyYnFyYjlFZEM1ZUt4R2dWcWY1TXlyV1N6MUJWLXJSclhyU1NEdzR1b2p4UGVsVjZqdFFfZzk4M2M?oc=5",
+     "source": "UNITED24 Media",
+     "published": "2026-11-28T11:06:35+00:00",
+     "summary": "Ukraine Hits Russian Logistics Hub in Kursk Region With HIMARS and Drone, Video&nbsp;&nbsp;UNITED24 Media",
+     "image": ""
     },
     {
      "title": "War in the Middle East: Surge of violence in occupied West Bank",
@@ -161,7 +193,7 @@
      "source": "BBC News",
      "published": "2026-11-28T10:34:58+00:00",
      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg"
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
      "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support",
@@ -186,52 +218,68 @@
      "published": "2026-11-28T10:02:15+00:00",
      "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
      "image": ""
-    },
-    {
-     "title": "Volodymyr Zelensky says Vladimir Putin a 'killer,' criticizes Donald Trump, US Patriot missile delays",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDlOd2FnNzhfOVg1QjFxM1dmUEJoSDI2YUdLVG5MUFl1VUYtWW9KdEJJTXJSekhnUjQwWlRRWHpQN1FtdTU0ekQ2M29tT25YeEhJSFdnS3BiRGM0YTNINGlKODYyc18wdWxKWFJCYW5LeS1vY3FlaW1OQjZxTGFlSzFvcnFDdFByLWc?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-28T10:00:00+00:00",
-     "summary": "Volodymyr Zelensky says Vladimir Putin a 'killer,' criticizes Donald Trump, US Patriot missile delays&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "Gaza\u2019s chess players survive a genocide and rebuild a community",
-     "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T09:41:45+00:00",
-     "summary": "Gaza&#039;s chess players are returning to the sport after three years of genocide.",
-     "image": ""
-    },
-    {
-     "title": "Ukraine Sets Europe\u2019s Largest Oil Storage Hub and Russian Refinery Ablaze Again",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0ZwVmVRXzh2eGlQRFRrYUpYVGpUYUVJX24weUZVczJFLVF2MkY3S1B4R0p0RU9vVW5acFFIS0tZUzYyUzJ4ZUxCNG1pYzA2eFNGZWtBV2hYZGtnREo3Mmo5eFhGZkJGZ1YzNTBtUXY1T2pfejZtNEg4TDRwZ3piVkdScUtQaXlnRTZTZzJyVmszbHNGZmd1Ui1BUUhKcGowTzRLSFZ4bGZHS1FzS1BrNFVKN0dvUjRMZHV1eXdTdk93RDA?oc=5",
-     "source": "UNITED24 Media",
-     "published": "2026-11-28T09:38:32+00:00",
-     "summary": "Ukraine Sets Europe\u2019s Largest Oil Storage Hub and Russian Refinery Ablaze Again&nbsp;&nbsp;UNITED24 Media",
-     "image": ""
-    },
-    {
-     "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-     "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T09:35:15+00:00",
-     "summary": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T11:25:01.942160+00:00",
+   "fetched_at": "2026-11-28T11:55:06.624086+00:00",
    "stale": false,
    "items": [
     {
      "title": "Victorian election 2026 live results: Jess Wilson vows to \u2018bring back hope\u2019 to Victoria after historic victory over Labor",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-28T11:17:36+00:00",
+     "published": "2026-11-28T11:49:43+00:00",
      "summary": "Follow live updates and results tonight as Jess Wilson becomes state\u2019s 51st premier, with Labor leader Ben Carroll projected to lose seatFull report: Ben Carroll concedes Victorian",
      "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86"
+    },
+    {
+     "title": "Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+     "source": "The Guardian",
+     "published": "2026-11-28T11:31:40+00:00",
+     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll projected to lose seat in 2026 state electionVictoria election live results: votes tracker, map ",
+     "image": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f"
+    },
+    {
+     "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T11:30:07+00:00",
+     "summary": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
+     "image": ""
+    },
+    {
+     "title": "After the election, Edwardsville protesters say mutual aid remains essential",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXhuUzVhMThyUlE1bUY5ZUVUWmpiNzYzLWdBa3QxMGdEbDI3bkd3a1plY1M0Q3hQNVJMX19YN2l4N2g0ZnFONEk3NlVWd3VxbkNNRURHdWtZSkx5V1JQNEM4cHVibVZZQnRmdGtLR3VSdl9iR1EyQ3NpbW1ZWFVxd21MS25LX3lPb3lNeTFCU1FzQmVnVnRfcUQ0VG1HTmJHN05iUkZ1UQ?oc=5",
+     "source": "The Edwardsville Intelligencer",
+     "published": "2026-11-28T11:29:36+00:00",
+     "summary": "After the election, Edwardsville protesters say mutual aid remains essential&nbsp;&nbsp;The Edwardsville Intelligencer",
+     "image": ""
+    },
+    {
+     "title": "Spain has an election on Sunday. What would a new government mean for Europe?",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRmI4cS1SMzJfdWlZUHByajFZNVBtcURVVzNqdVVYcDg2Qk1VbDZsX0k4RU12alFTTTJfbXhSS1p6ZHpGQ3VKNzFjQjNiV2J4bHpDZDFkX3NWY0lhSm1FcGZVY0Z1ZzAwcnJJcVFoUkVkWDktektTeXB6ZUxLR2VoTUxB0gGCAUFVX3lxTE05ZlNfLXVKaVI2UVc2N0VPc3NFR3g5UnN0Ri1TSW9TSF9JdkJmOXBESlRkMDU1RXRPWjBLT0ZxWDV6dUdjMHZPRXVZT3dSSWhiT1QyMndPaEtKZ1czdTctbGExX1ZBVmZZbFVGQ0Q3VnNjSXRfdERVRkViN1p5WG1XS1E?oc=5",
+     "source": "DW.com",
+     "published": "2026-11-28T11:27:59+00:00",
+     "summary": "Spain has an election on Sunday. What would a new government mean for Europe?&nbsp;&nbsp;DW.com",
+     "image": ""
+    },
+    {
+     "title": "Two young Republican canvassers found more in door-knocking than votes",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0dzM0U5YkFqOFRWcXZub2g3bGRVMFQtUC05SUNwUWRmbTRVXzYzVGhQRHI4enZkVXNBQ2ZiTGZXdnJYNndtM2stNVZWNExEUTd2NmY5VzhmXzh4TkxYN191ME9LYnRNNXBnRmZMNmtxSi1XSkhyTkRmZmxIanBEdmpTU2FMY1BFQUJCZldoVUtQVGg5Y3Nkcg?oc=5",
+     "source": "The Edwardsville Intelligencer",
+     "published": "2026-11-28T11:27:31+00:00",
+     "summary": "Two young Republican canvassers found more in door-knocking than votes&nbsp;&nbsp;The Edwardsville Intelligencer",
+     "image": ""
+    },
+    {
+     "title": "Taiwan Election",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc05weUstOHAwMHlDNUMtSGF3ZVFzQzRGdkdaUkJzeDg2NE1NNlgwdzBwYU1GR3pLVDlyeXBERU1BZFppbGhEQVRsMWQ1aTRRS3NGXzAzb2hVYlV3VlVnNlJvZkRTRS15OVZmMXlzR01QS1BvRjdPV0FXNjhUS2YwRUE0M1VXUm1xTkRpMUJYZjlxdS1lRF9BS0tIVjN6TW1HUTZZ?oc=5",
+     "source": "WV News",
+     "published": "2026-11-28T11:18:53+00:00",
+     "summary": "Taiwan Election&nbsp;&nbsp;WV News",
+     "image": ""
     },
     {
      "title": "Clarendon Hills President Eric Tech not running for re-election",
@@ -240,14 +288,6 @@
      "published": "2026-11-28T11:14:21+00:00",
      "summary": "Clarendon Hills President Eric Tech not running for re-election&nbsp;&nbsp;Chicago Tribune",
      "image": ""
-    },
-    {
-     "title": "Victorian election 2026: Ben Carroll concedes to Jess Wilson, ending 12 years of Labor government",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "source": "The Guardian",
-     "published": "2026-11-28T11:13:23+00:00",
-     "summary": "Jess Wilson to become state\u2019s first popularly elected female premier as Ben Carroll projected to lose seatVictoria election live results: votes tracker, map and seat countsLive blo",
-     "image": "https://i.guim.co.uk/img/media/1b93983680d0a1dc4de11aa15c776cd06740ab16/247_0_3996_3197/master/3996.jpg?width=140&quality=85&auto=format&fit=max&s=d1026482a1e9daba2cdead90e35d366f"
     },
     {
      "title": "Taiwan holds elections to choose mayors and other local leaders",
@@ -266,14 +306,6 @@
      "image": ""
     },
     {
-     "title": "Madison fast-tracks $2.2 million election center, delays police oversight vote",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWE1NTVpQRFFITXRsd01wTEhDNlc4aUprbjJsdGtFT1g4WG9jRG9wRVQ2SEhMX2xrdUFHLXZoLXBwMUJRenNDaTdkb3BSYVNsa0RMUWU5R3JEV0RWTzFlaE0yTGR0ZTl2dlhmNDVnUFc4VGs2SVhuT3RUSXlxb0NPcGVyTnBNSHpIOEg0VDg2VWU2YWZPQ2NBZGhva0oyXzZlQ3cyMXpwc0hpVHhQNHctYXp4TmVFeklCYTJhYzB3Y2FaWDExLURUWmVqc2xkSm9lN3kyWFJydzlDOUhtVGZmV3JoTVVGYjRZSldwVVN2ZnIyajZ2OXc?oc=5",
-     "source": "The Capital Times",
-     "published": "2026-11-28T11:00:00+00:00",
-     "summary": "Madison fast-tracks $2.2 million election center, delays police oversight vote&nbsp;&nbsp;The Capital Times",
-     "image": ""
-    },
-    {
      "title": "Spain to vote in election that could put far right in power for first time since Franco",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmp5WThVVkwta293QlRBNURWYlZ3WmFfcVVMVXkwMU1FaFh6eDRhMEdOaV8ta1htZTJIdDBiT3Ezd1FZR25DcWlHT3ZvQ0ZJMkh3bTB0eVJ3LTA0YXdkNXZwOWY5VUQtVk1QQTY0dlV1VVBVaGF3VkxLY1FwcW1QSXVQMURiOU10TEw2Nnc1M2RET1loRGVQMVhjSFlIREhENVdXRW1jZ3U?oc=5",
      "source": "The Guardian",
@@ -282,49 +314,17 @@
      "image": ""
     },
     {
-     "title": "The Administrator and the Showman: Two Faces of Spain\u2019s Right",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUU3OGoxMEtJVE1SZmtLWDZ2WG9sSmYybzRDWlJsamFWeWZUMWNqN1NCc0hkWmhGaENiNjVnOXh0S1NybDFhM1hvUHVtRzdOaGYwdFpKM3VDQ1hFcEZUNWVCYnRZLVpEUFFtemFXNF9ublQ4ZFFENDNMOTEzRjFVWXFQbFlHYkh2ald2TkpiQnZKSm5IaW9IUFJPUENkTFpOejExVU9ZSjZiSXltU1pGUQ?oc=5",
-     "source": "Bloomberg.com",
+     "title": "Madison fast-tracks $2.2 million election center, delays police oversight vote",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWE1NTVpQRFFITXRsd01wTEhDNlc4aUprbjJsdGtFT1g4WG9jRG9wRVQ2SEhMX2xrdUFHLXZoLXBwMUJRenNDaTdkb3BSYVNsa0RMUWU5R3JEV0RWTzFlaE0yTGR0ZTl2dlhmNDVnUFc4VGs2SVhuT3RUSXlxb0NPcGVyTnBNSHpIOEg0VDg2VWU2YWZPQ2NBZGhva0oyXzZlQ3cyMXpwc0hpVHhQNHctYXp4TmVFeklCYTJhYzB3Y2FaWDExLURUWmVqc2xkSm9lN3kyWFJydzlDOUhtVGZmV3JoTVVGYjRZSldwVVN2ZnIyajZ2OXc?oc=5",
+     "source": "The Capital Times",
      "published": "2026-11-28T11:00:00+00:00",
-     "summary": "The Administrator and the Showman: Two Faces of Spain\u2019s Right&nbsp;&nbsp;Bloomberg.com",
+     "summary": "Madison fast-tracks $2.2 million election center, delays police oversight vote&nbsp;&nbsp;The Capital Times",
      "image": ""
-    },
-    {
-     "title": "Conservatives set to win government in Australia's second-most populous state",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUp5SW1BR0dXaTY3Mmgwa2RyaHp5ODl3bENXUm1jaXhBQ3ZzUGIzTFlCVFhKdGJQUTczVXRZSXRXVmcwdUV6QTN5bGU0OEI3X1RkTW1GdjhrSHliN1BTSlMxQlFVclYzQlB0UUdBLXpXaklfRTl5M3NKUzBZUHAwUE1vdVJBV3A0MTBtU1l5Zm0xeGpERXlhMTdMUjVSOGFjenBfNWhVTXM0aHc0TnNDNnh1OWZiZjhfUXlXRXUtSGhKYkU?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-28T10:59:30+00:00",
-     "summary": "Conservatives set to win government in Australia's second-most populous state&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T10:56:57+00:00",
-     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "WATKINS: The National Popular Vote Compact: Constitutionally infirm and bad policy",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaG1kcldyYUlscGh6c09oSHM4ZVdfT1B6dW11TlNVV0R4WFplbFZnSXJfVERBZ1FDdktpbFdNSkRxdWpzWkhzVmZVVE1fQjZPVU14a1FVMklwdGRLaDVmSm96ZFhhblB1dF95VmpJbWdtWWJMY0UwNTIxT3NUSTlJMHNB?oc=5",
-     "source": "The North State Journal",
-     "published": "2026-11-28T10:55:00+00:00",
-     "summary": "WATKINS: The National Popular Vote Compact: Constitutionally infirm and bad policy&nbsp;&nbsp;The North State Journal",
-     "image": ""
-    },
-    {
-     "title": "DWP cyber incident \u2018probably an attack\u2019, says former UK chief technology officer",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-     "source": "The Guardian",
-     "published": "2026-11-28T10:52:00+00:00",
-     "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affectedA serious cyber incident that forced ministers to take down online benef",
-     "image": "https://i.guim.co.uk/img/media/9c0f72972aa5ff583dcf1f4067cbe06973b8aefb/1099_136_2191_1753/master/2191.jpg?width=140&quality=85&auto=format&fit=max&s=634742490b8b1104c2bb112242f5222d"
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T11:25:01.942163+00:00",
+   "fetched_at": "2026-11-28T11:55:06.624089+00:00",
    "stale": false,
    "items": [
     {
