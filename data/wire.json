@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T15:25:32.795645+00:00",
+ "generated_at": "2026-11-28T15:25:45.232956+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T15:25:32.795608+00:00",
+   "fetched_at": "2026-11-28T15:25:45.232893+00:00",
    "stale": false,
    "items": [
     {
@@ -120,14 +120,14 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T15:25:32.795631+00:00",
+   "fetched_at": "2026-11-28T15:25:45.232918+00:00",
    "stale": false,
    "items": [
     {
      "title": "Russia Ukraine War Hungary",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXFReWdENnlMVWFGR25ZcWFYdlAtekgwQVpYaVBRaTNYMnZiTGd2THkzeFhqcTBPRmc3eGh0aDVtVWhYMjY1V1ZyMVFNaFpiVW1FTW5rMmIwdHktREdrcVJEMHA0VUVDMGZOdVVvakx5TlRfMlJyZGhEZzgxeEtEa2c2WXVlcGV4dzlXclBFa2l5eFhzcEtpZTN5NUpIc2JJX1pqZ052WWJpQW9seE5RUWhHVnZaN1NyeVE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ0Zsa1RWc1VNQUJDczk2V3poZHNsUENsVHg1a0Y4alZwSUVqazQ3SXdEblJadmNIVTJKZjlnekpfUXF5azVWOTVzUW9naGdteWxwdnFLWE5PMF9ZOHNDR0tYeUZjLUZkUlExOUJ1TW1FdE00eV9scVoxbXN0X1pxSnphY1lZY2V0VEVuZzJ2VzI5cFlUN2VpZ1lhY0ZZM1gtcXoyMXRNMG15WkpyZEtZb0x6WWJONnN0dWc?oc=5",
      "source": "Bluefield Daily Telegraph",
-     "published": "2026-11-28T15:23:57+00:00",
+     "published": "2026-11-28T15:23:55+00:00",
      "summary": "Russia Ukraine War Hungary&nbsp;&nbsp;Bluefield Daily Telegraph",
      "image": ""
     },
@@ -222,7 +222,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T15:25:32.795634+00:00",
+   "fetched_at": "2026-11-28T15:25:45.232921+00:00",
    "stale": false,
    "items": [
     {
@@ -324,7 +324,7 @@
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T15:25:32.795636+00:00",
+   "fetched_at": "2026-11-28T15:25:45.232923+00:00",
    "stale": false,
    "items": [
     {
