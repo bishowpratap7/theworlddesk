@@ -1,10 +1,26 @@
 {
- "generated_at": "2026-11-28T20:26:38.766941+00:00",
+ "generated_at": "2026-11-28T20:56:42.880077+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T20:26:38.766911+00:00",
+   "fetched_at": "2026-11-28T20:56:42.880050+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Afghan school rocked by deadly blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T20:41:24+00:00",
+     "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan\u2019s Kunar.",
+     "image": ""
+    },
+    {
+     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+     "source": "The Guardian",
+     "published": "2026-11-28T20:40:49+00:00",
+     "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depotAn explosion at a primary and middle school in the eastern Afghan ",
+     "image": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5ee73f794a40b201b3e3190b20319b3a"
+    },
     {
      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
@@ -50,7 +66,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-28T18:48:52+00:00",
-     "summary": "Prime Ministerial hopeful Eisenkot proposes talks with Netanyahu to test whether Likud is &#039;ready for genuine unity&#039;.",
+     "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
      "image": ""
     },
     {
@@ -100,29 +116,21 @@
      "published": "2026-11-28T18:01:05+00:00",
      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-     "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
-     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-     "source": "The Guardian",
-     "published": "2026-11-28T17:39:53+00:00",
-     "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan\u2019s ruling party secured its best result in a decade in Saturday\u2019s local electio",
-     "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6"
-    },
-    {
-     "title": "Dozens reported killed in series of Myanmar air attacks",
-     "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T17:29:28+00:00",
-     "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T20:26:38.766924+00:00",
+   "fetched_at": "2026-11-28T20:56:42.880064+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Give Russia\u2019s \u20ac300bn to Ukraine, ex-commanders urge West",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzFqTmg1ay0tWEVqWTlFOE5WdmRCQVkwWEhwRDZfQkxpT3djOHNqUUJ6aFZWMk12ZWxmM0JJLUVhc1paU0tROUROOThGUFM2UWJzTzVsNUtpS2Z5cmUwYUVrRFBvYkRIWXhGX3RfOEZpbGtHNUE2V3BJTjY3X3pwOHBDc2xZN3RTZEVaY3YzNWdDeVpXb01mTHlOcUYwWm1YZ2w3OTNRNGRjUQ?oc=5",
+     "source": "The Times",
+     "published": "2026-11-28T20:35:00+00:00",
+     "summary": "Give Russia\u2019s \u20ac300bn to Ukraine, ex-commanders urge West&nbsp;&nbsp;The Times",
+     "image": ""
+    },
     {
      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
@@ -152,7 +160,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-28T18:48:52+00:00",
-     "summary": "Prime Ministerial hopeful Eisenkot proposes talks with Netanyahu to test whether Likud is &#039;ready for genuine unity&#039;.",
+     "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
      "image": ""
     },
     {
@@ -210,21 +218,53 @@
      "published": "2026-11-28T17:06:22+00:00",
      "summary": "Ukraine war polls: who is ready to give up?&nbsp;&nbsp;Yahoo",
      "image": ""
-    },
-    {
-     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T16:53:20+00:00",
-     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T20:26:38.766927+00:00",
+   "fetched_at": "2026-11-28T20:56:42.880067+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Ra'am's Abbas: We don't want to run Israel's foreign policy; we are operating as part of the would-be coalition bloc",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFhodzl2amk3SktWQm43N0xHTWQxMEJNTHBrdEFNZWZRbVYwZngyblhReDBNSjZSSThuYnEzaEhsZmMySFh3NVBSYllOUDVtLU1TWVdNVF9sZFl5NlM0WHR1V241N1V1MmdDcmhyVG9BMkxScGRha0huNkJDT0ZQdzEtRjkybnpZLU9KRUxFbnVFODVNRTdXUjZabDFpUXk5ekJHYTR5UlEzLXI4Si1RWnh0REZQb3BQdW14Y0IxWEtqcklQRWx6YWlKYjNmaG5BSThzV19yMkJoVjhMM1BWSFZwR2hKMzQyeVJkcA?oc=5",
+     "source": "The Times of Israel",
+     "published": "2026-11-28T20:50:56+00:00",
+     "summary": "Ra'am's Abbas: We don't want to run Israel's foreign policy; we are operating as part of the would-be coalition bloc&nbsp;&nbsp;The Times of Israel",
+     "image": ""
+    },
+    {
+     "title": "Marin education office removes trustee, calls election",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmNNWUtPTGZ0UTlkLWRSWmRFWFktWDFDTVY1cklsOFhJUS1MSlQxcjdoMDlOd3NKdDJPamtKNzg2YkU4bXJ1c0FySFhKVGZmOHB2cDJaSV9oSnAyNUZQcG8xN3BKVDhmY2FRMXNFM3hlSHlBbzEzQkdzLWF6b0xsYnhTS2x0ZlM3VmozU0l3TE1KZ28?oc=5",
+     "source": "Marin Independent Journal",
+     "published": "2026-11-28T20:46:36+00:00",
+     "summary": "Marin education office removes trustee, calls election&nbsp;&nbsp;Marin Independent Journal",
+     "image": ""
+    },
+    {
+     "title": "Early voting begins for Louisiana\u2019s Dec. 12 election",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYk84ajVzUE5ILTY2Y0dCTFYwV3Vrck9GTElULTg0dTVhY1RpcVJmWm9wT3NmM3Jsc2hRWUVJb2JqcjE0aFhVLVIwVGROd2xLNkpBbDRWN3FaV1RUWDJPbVBWc3dLODJnLW1HY01yRnBIMm5IVnd0ckNYVmRZYXJuVE44NEp5VUhhdzFF0gGfAUFVX3lxTFBjZkk0SGFFaExRV2NuQjBBVkN6M1FEYUdpYXlfTzU3OEpiWnpiRGxIVHFHUWV3RGVMM1BFVzhFRUV2YlR6Z0dRTUo4SmFlelBUcGhIYjZLY0dTdW1zUE5RQ1V5VjRGVzhMSVhaa3hkd3oxb3Y3ZklXSTJaY1lZSTFQM1BfWm1fc3JzUTh6VmxtekxmRi1QQktCMkRHdURoYw?oc=5",
+     "source": "FOX 8 Local First",
+     "published": "2026-11-28T20:38:00+00:00",
+     "summary": "Early voting begins for Louisiana\u2019s Dec. 12 election&nbsp;&nbsp;FOX 8 Local First",
+     "image": ""
+    },
+    {
+     "title": "Taiwan's ruling DPP makes local election gains, fails to retake Taipei",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeEFQdlFSUWs3b1RUSndoYzVFUW81VXZVY1l3RlBtandvUXI5MTgtMVRMd2l6S3MwbzdaOXFEemRESzVvdVNQSW12cUNJMUFjMTdsbUR3cWhVb05UZFljOHNsUlZaM1RyVEJNWmh1SDJJcXFHb3hBYmg4bnJUZFRJcUJjSjEwN01aV2VKSTNqS19OQXJl?oc=5",
+     "source": "Yahoo",
+     "published": "2026-11-28T20:18:20+00:00",
+     "summary": "Taiwan's ruling DPP makes local election gains, fails to retake Taipei&nbsp;&nbsp;Yahoo",
+     "image": ""
+    },
+    {
+     "title": "'Still have a Republican supermajority in both the House and the\u2026",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOXFKaElZTmxzLWhSUEhOeFV2ZkQ5Wk9PR01nWC1UMEZZQUlzaVF0Z3N5cXliZzJweDlacm1ETkNGVThyQ2p0Z01BVGhxN1JSZkRXOVJXS01yLVo2U2NFTldIMWpGV0NPOTFXYkktamNqY1NsOE9ZdVdoNnlWM1F5MVZON1IyaEp3WkhwTkNwZF9mNFZNMVZzWDBEZGlnanUxeDlsVW1MT1NQbGFIa1NFZzVaSnZmLW1OLWY4cEQ5UlBQWFk4c3k0VDZhR29zNldOdTNsNUFSei05cjh1alBnbm1rNm1Eek91cHR1aVRlM3RybHhZSGkxdkhxNS1ENzMxaHVFZXBrV0NUMWJpTGJ4cWZqZVVSUGc?oc=5",
+     "source": "1819 News",
+     "published": "2026-11-28T20:06:22+00:00",
+     "summary": "'Still have a Republican supermajority in both the House and the\u2026&nbsp;&nbsp;1819 News",
+     "image": ""
+    },
     {
      "title": "France and seven other countries call for Palestinian elections in early 2027",
      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
@@ -280,51 +320,11 @@
      "published": "2026-11-28T19:00:00+00:00",
      "summary": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Carroll&nbsp;&nbsp;The Guardian",
      "image": ""
-    },
-    {
-     "title": "Maryland can\u2019t afford bad data center policy with a $3 billion deficit | EDITORIAL",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tN3pRR2o1YmI5V1NzeTRsUW1PVXI1UDYyUDJZMHRaTG9jclhPVGlZUW4ycnlXbHRueDk1WU9pb01hQV8xd1ByaEdidTExeTlhM19oelJtYUE1cGNHLWdMTEpnY3J4b3RTMEcwUTZYWXl2ZTA3RXhR?oc=5",
-     "source": "Baltimore Sun",
-     "published": "2026-11-28T18:53:17+00:00",
-     "summary": "Maryland can\u2019t afford bad data center policy with a $3 billion deficit | EDITORIAL&nbsp;&nbsp;Baltimore Sun",
-     "image": ""
-    },
-    {
-     "title": "Live results: Spain 2026 General Election",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-28T18:15:45+00:00",
-     "summary": "Live results: Spain 2026 General Election&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5",
-     "source": "NewsCord",
-     "published": "2026-11-28T17:38:31+00:00",
-     "summary": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared&nbsp;&nbsp;NewsCord",
-     "image": ""
-    },
-    {
-     "title": "People\u2019s Party Projected To Win Spain Election, Needs Vox For 176-Seat Majority: how 20 outlets framed it",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmtsenpqcS1haF9PYktPR0FnQnFIaXBvTkxVc1gtSXV5R243NjQxYXZiQnJGdHpLSDJ3SWFOVm1OTWxLb1Q5eEtCT0FVWkZiOEFEMHU0aTBuS0c4YkJxVDJIUlB1M2c0SFg5M0t0R2U3MHowY2FmdWJxSWJHZG90X2FRR3VxRVQ5QXg2MC1USF9kMnlTZFVqUGtGcERfXzBpV2lnV0pvdVNldHhVOVFHY0luVDl3V3l3dmtycFpVN3FndFNlb1ZCRVV3NWZzQ2tRMlYzbU5iQXctTTVpeXBHemZaRXFSQQ?oc=5",
-     "source": "NewsCord",
-     "published": "2026-11-28T17:30:00+00:00",
-     "summary": "People\u2019s Party Projected To Win Spain Election, Needs Vox For 176-Seat Majority: how 20 outlets framed it&nbsp;&nbsp;NewsCord",
-     "image": ""
-    },
-    {
-     "title": "'Housing is a right': key concern for Madrid renter ahead of election",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNmRkWk5XYzk3cE03T3Z1MjdNbklhMzMxWm5WazhOWTZNS2JmRmlISjkzcTB2Rzk0QVhfZTIwYWV5OXVoMlFwQ3ZGSHlSd1BLREZSMVB5UDZSdER5dmh4cGYxZWhIcDQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-28T17:11:23+00:00",
-     "summary": "'Housing is a right': key concern for Madrid renter ahead of election&nbsp;&nbsp;Reuters",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T20:26:38.766928+00:00",
+   "fetched_at": "2026-11-28T20:56:42.880069+00:00",
    "stale": false,
    "items": [
     {
