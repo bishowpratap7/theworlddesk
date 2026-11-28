@@ -1,10 +1,34 @@
 {
- "generated_at": "2026-11-28T17:56:05.865834+00:00",
+ "generated_at": "2026-11-28T18:26:10.010859+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-28T17:56:05.865802+00:00",
+   "fetched_at": "2026-11-28T18:26:10.010829+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Ukraine restricts reporting on impact of Russian strikes",
+     "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+     "source": "France 24",
+     "published": "2026-11-28T18:18:41+00:00",
+     "summary": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
+     "image": "https://s.france24.com/media/display/1800e8dc-eb57-11f1-a749-81bc2b1dcd65/w:1024/p:16x9/EN-20261128-180246-180738-CS.jpg"
+    },
+    {
+     "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T18:06:10+00:00",
+     "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+     "image": ""
+    },
+    {
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T18:01:05+00:00",
+     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
     {
      "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
@@ -28,14 +52,6 @@
      "published": "2026-11-28T17:13:13+00:00",
      "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over \u2018potential serious threat\u2019 to Muslim eventCounter-terrorism police are monitoring a far",
      "image": "https://i.guim.co.uk/img/media/ccf23c149d048d70cff09c3eecfc771e82efa156/298_0_2880_2305/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=874d3caaeb0041685989c830ef3e5c13"
-    },
-    {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T17:11:37+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
     },
     {
      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
@@ -91,7 +107,7 @@
      "source": "The Guardian",
      "published": "2026-11-28T16:46:36+00:00",
      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offlineThe Department for Work and Pensions has confirmed it was the subject o",
-     "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=33c4539eb8f0ecaf8c9da0f6ef14dd38"
+     "image": "https://i.guim.co.uk/img/media/c6984092659bb4d83cb554d43946da1a292e4a85/114_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=3f102f95c6149dfcd314c893caaddd36"
     },
     {
      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
@@ -100,29 +116,37 @@
      "published": "2026-11-28T16:43:01+00:00",
      "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
      "image": ""
-    },
-    {
-     "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-     "source": "The Guardian",
-     "published": "2026-11-28T16:42:51+00:00",
-     "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making materialThere are no indications of elevated lead levels in Iowa\u2019s drinking wa",
-     "image": "https://i.guim.co.uk/img/media/6b9c7323fa1e627e364375b5e0ef0234ac511330/9_0_2060_1649/master/2060.jpg?width=140&quality=85&auto=format&fit=max&s=bb11e8eaa12a474d671ced05c031c1f5"
-    },
-    {
-     "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-     "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T16:18:58+00:00",
-     "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-28T17:56:05.865819+00:00",
+   "fetched_at": "2026-11-28T18:26:10.010846+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Ukraine restricts reporting on impact of Russian strikes",
+     "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+     "source": "France 24",
+     "published": "2026-11-28T18:18:41+00:00",
+     "summary": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
+     "image": "https://s.france24.com/media/display/1800e8dc-eb57-11f1-a749-81bc2b1dcd65/w:1024/p:16x9/EN-20261128-180246-180738-CS.jpg"
+    },
+    {
+     "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-11-28T18:08:35+00:00",
+     "summary": "Russia and Ukraine strike energy infrastructure, as attacks kill 10&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-28T18:01:05+00:00",
+     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
     {
      "title": "Ukraine used Israeli technology for major attack on Russia amid Starlink speed limit - report",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEx6bnM2Sk9DZXFpeVZaVE50Z01tWTE1OEIyR1BUUGRwdE1wdEJYVWx1azlqNDZXS3N6ZHB0ZlJvRlF3YlhKY25rLXNFcWtvb041UVljbU80S2pNUDFBWkJveHgyVm9SRDFzOHFqS3JnWWFXMnNZZTZTZnNMVXVTWno3cFpVZHVDV3c?oc=5",
@@ -140,12 +164,12 @@
      "image": ""
     },
     {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-28T17:11:37+00:00",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+     "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSi1SZTJKUE5rTmxGeW0wTWF0NHZDdnJpdy1mR2hkZ1g3SjlETzVuQkZXUmxsVkdwdXpDV1pNTmd2ZmtLclZCbldIc1hDR0xiU2w5Ulk1a2dHb2NRNGo4aU9xOWYzTERCSEtnbUN5MkhKMVpYZ0I4eGxtTUdYcE0?oc=5",
+     "source": "CBS News",
+     "published": "2026-11-28T17:27:25+00:00",
+     "summary": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones&nbsp;&nbsp;CBS News",
+     "image": ""
     },
     {
      "title": "Russia Ukraine War",
@@ -194,37 +218,21 @@
      "published": "2026-11-28T16:43:01+00:00",
      "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
      "image": ""
-    },
-    {
-     "title": "NATO eyes Black Sea defenses amid Russia-Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVpPVXVnUmt6MnNRdlFPRlF5U2JlX1Zya3ppMkU1R2JqVUtBNFV5NFdQbVdHZno3czhHVGZ2VVdKR1pKbTN0TGowOEZEOURFdmktU0ppdzRpNGM3eVdZVjc3Mm1XNS00TFpYOElNN1dxdVR1R2FPenFDVVBRQU5zZUZidw?oc=5",
-     "source": "Yahoo",
-     "published": "2026-11-28T16:12:29+00:00",
-     "summary": "NATO eyes Black Sea defenses amid Russia-Ukraine war&nbsp;&nbsp;Yahoo",
-     "image": ""
-    },
-    {
-     "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T15:59:08+00:00",
-     "summary": "A rights group says that at least 21 people have been killed after Myanmar\u2019s military struck a wedding venue.",
-     "image": ""
-    },
-    {
-     "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
-     "source": "Euromaidan Press",
-     "published": "2026-11-28T15:32:36+00:00",
-     "summary": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support&nbsp;&nbsp;Euromaidan Press",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T17:56:05.865823+00:00",
+   "fetched_at": "2026-11-28T18:26:10.010849+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Live results: Spain 2026 General Election",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-28T18:15:45+00:00",
+     "summary": "Live results: Spain 2026 General Election&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
     {
      "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
@@ -242,11 +250,11 @@
      "image": ""
     },
     {
-     "title": "Australia sanctions alleged IRGC proxies over Melbourne synagogue, Sydney arson",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVFhrX3BRQzlsWjl0cHY1UzROaldHZDZLLWx0N0laRmR1ZmFFbGNudlg5X0JnZzdTZmNpMS16SERUbnc1YU5xWExJVnlEX1BUcHRROTh4TWI?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-28T17:15:54+00:00",
-     "summary": "Australia sanctions alleged IRGC proxies over Melbourne synagogue, Sydney arson&nbsp;&nbsp;The Jerusalem Post",
+     "title": "People\u2019s Party Projected To Win Spain Election, Needs Vox For 176-Seat Majority: how 20 outlets framed it",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmtsenpqcS1haF9PYktPR0FnQnFIaXBvTkxVc1gtSXV5R243NjQxYXZiQnJGdHpLSDJ3SWFOVm1OTWxLb1Q5eEtCT0FVWkZiOEFEMHU0aTBuS0c4YkJxVDJIUlB1M2c0SFg5M0t0R2U3MHowY2FmdWJxSWJHZG90X2FRR3VxRVQ5QXg2MC1USF9kMnlTZFVqUGtGcERfXzBpV2lnV0pvdVNldHhVOVFHY0luVDl3V3l3dmtycFpVN3FndFNlb1ZCRVV3NWZzQ2tRMlYzbU5iQXctTTVpeXBHemZaRXFSQQ?oc=5",
+     "source": "NewsCord",
+     "published": "2026-11-28T17:30:00+00:00",
+     "summary": "People\u2019s Party Projected To Win Spain Election, Needs Vox For 176-Seat Majority: how 20 outlets framed it&nbsp;&nbsp;NewsCord",
      "image": ""
     },
     {
@@ -258,11 +266,11 @@
      "image": ""
     },
     {
-     "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions, Blockade Weigh",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTdrRmtubHlsYnVwWmptWTA5TUFwRjFRb1daVWQ4Q1BkME8tdHJXdHNPUVpQUWZpem9Pd2dNS0F0LTAwSHNXQy0wOTUyX3pvVExBcXZpbFpZOHR4LVlpVjNMZHJYMm5kYjlzT2luQ0ZRT2Z5a3hodFg3Q3g5NWlGMXY4QXRIZzZoeEQ0aFd5bDdacGNBRFN4TGFuaEFoMEhHeUp4Z2ZwMlF6QQ?oc=5",
-     "source": "ASHARQ AL-AWSAT English",
-     "published": "2026-11-28T17:03:41+00:00",
-     "summary": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions, Blockade Weigh&nbsp;&nbsp;ASHARQ AL-AWSAT English",
+     "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-28T17:03:43+00:00",
+     "summary": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh&nbsp;&nbsp;Reuters",
      "image": ""
     },
     {
@@ -274,35 +282,11 @@
      "image": ""
     },
     {
-     "title": "Incumbent KMT Taipei Mayor declares election victory | NHK WORLD-JAPAN News",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZVzR4QU5aZno2WlFCZXl4OTdycDFEemxCSFRPNGdYQk0yZzRWNko3TVZUa1JSRmFiRENxVVpURGhFNUZlQVljNzNQNjYyTzZqRllUZGF0RFFCRHRYeW1zZUUtQQ?oc=5",
-     "source": "NHK\u30cb\u30e5\u30fc\u30b9",
-     "published": "2026-11-28T16:55:38+00:00",
-     "summary": "Incumbent KMT Taipei Mayor declares election victory | NHK WORLD-JAPAN News&nbsp;&nbsp;NHK\u30cb\u30e5\u30fc\u30b9",
-     "image": ""
-    },
-    {
-     "title": "Invest in the Insurers Behind Your Life Policy and Annuity for Passive Income: $90,000 Across These 3 Life Insurers Pays More Than $3,500 a Year",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX0F3bkhmOGozQklEdnZWVU9wQTBiWDJPS1pGLXBRa19fXzRMdFdMek1YbjRTQnoxTkxjY1I0SEhpWlJIVFZrcHVINmlnTkN3ZXhBOFBoWkdUZE84OE9Tb2FZcE1jMDZjYUxXRGJUbFlYQjBObTQ5c2dGbWlfSy0wUFhkdFFsTGxONVRmemZ5M1QtT1JYYWRHZG51aTR3aVFyb0xDa056NlpoR3R3b0xCbEJUM2NnMlRQekZFcFJJQkFvYlZUd2dnYUhrTW1xMHZBbzhyUUlCWWFnc3ExSWxBT08zV0hfbU5wbURCNUUwUEdDdzdyMEo1OEtKSmhETTFpbS1JN3R5ZGNxU25RUmxvMw?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-11-28T16:44:00+00:00",
-     "summary": "Invest in the Insurers Behind Your Life Policy and Annuity for Passive Income: $90,000 Across These 3 Life Insurers Pays More Than $3,500 a Year&nbsp;&nbsp;24/7 Wall St.",
-     "image": ""
-    },
-    {
      "title": "Headed into a national election Sunday, younger voters in Spain are among the most disaffected, potentially turning against the leftist government of Prime Minister Pedro S\u00e1nchez, even though many say they naturally support his political views.",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX3dzdkVPTHREZGszd1FQNzJLR0hIcjlyRjdfNmIwWEVYcmVncjBWdXRyTjBsVXQ5T1JWWi1NeHp1d1Z0REQ4aTVhVjN2SFFUSlRhWUpBX3Vmbld5a19JWnNWa2FtV3JxbzVPU2NOMXlIQzV6c0pJdno1eGViWTEtaTU2TVFUcFNvWjZPLUVRdjkyM2hOR0FQM19rTC1vN3VIM3haSXRITVZBZmFSYzk2dTl0OEVxa3FOX29OTnpaNms5em5WaXNKcFA4Y2ZaNUVneVg3MkZmWVBtM0x4?oc=5",
      "source": "Facebook",
      "published": "2026-11-28T16:30:05+00:00",
      "summary": "Headed into a national election Sunday, younger voters in Spain are among the most disaffected, potentially turning against the leftist government of Prime Minister Pedro S\u00e1nchez, ",
-     "image": ""
-    },
-    {
-     "title": "Election Day Roadwork Sparks Call For New Restrictions In Hawthorne",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkRVdkVpUXFlLWpMM1RiaXdFbjkwUGt2ajFVSVBLOTlfU3lyZ25EOTNfM3hKTHhZMWIxcnpWOE4xcU03ME5zRUxBUUJWYVFOSkY5TWMzMHVuX1VUQV9oczlrX2g0cHRpT1NPVnRRTkVxVDdOSGZWZ0NNR3l4MzdMVUYzcVdWZFB2a3RrbGFDNlNleFljQmhNR2YtWDNZNXN4dUhpMXlZdTZfTXlGY3cxcGJRMFczN0E?oc=5",
-     "source": "TAPinto",
-     "published": "2026-11-28T16:19:28+00:00",
-     "summary": "Election Day Roadwork Sparks Call For New Restrictions In Hawthorne&nbsp;&nbsp;TAPinto",
      "image": ""
     },
     {
@@ -320,11 +304,27 @@
      "published": "2026-11-28T16:00:00+00:00",
      "summary": "2026 Elections: Chiang Wan-an wins re-election bid in Taipei&nbsp;&nbsp;Taipei Times",
      "image": ""
+    },
+    {
+     "title": "2026 Elections: Police investigate 177 poll incidents across the nation",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyNEdjWXh2VWtuTVFzR3NjR09fM1ZWcGFxUnRFa3VGbWJNTWxQcDd3QjJPVFJPdmRwdGtsTTN6VmlVMFF5SDB2NTQxLVQwcENtbW9WZ0Q2bG5mcHZGbXduR2d6Y09VV0ZYcFRlUldaQmJITUFPS1dLWEJR?oc=5",
+     "source": "Taipei Times",
+     "published": "2026-11-28T16:00:00+00:00",
+     "summary": "2026 Elections: Police investigate 177 poll incidents across the nation&nbsp;&nbsp;Taipei Times",
+     "image": ""
+    },
+    {
+     "title": "Reese Witherspoon\u2019s \u2018Election\u2019 & Tracy Flick\u2019s Legacy",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05aVNCQlFWYUpQa3FqODl4OFBWMmpqelN5NUVZQ1VmXzdjZEkwXzVWYVFzNXhGUDZ4cGxBRFdIUFhzR0lsd2lnVVU2LWd1VjJmWDgtYjFKVW1oeFgyMS1wU01udkJySUk?oc=5",
+     "source": "IMDb",
+     "published": "2026-11-28T15:57:08+00:00",
+     "summary": "Reese Witherspoon\u2019s \u2018Election\u2019 & Tracy Flick\u2019s Legacy&nbsp;&nbsp;IMDb",
+     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-28T17:56:05.865825+00:00",
+   "fetched_at": "2026-11-28T18:26:10.010851+00:00",
    "stale": false,
    "items": [
     {
