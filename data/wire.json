@@ -1,17 +1,25 @@
 {
- "generated_at": "2026-11-29T04:57:58.364633+00:00",
+ "generated_at": "2026-11-29T05:28:01.600264+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T04:57:58.364604+00:00",
+   "fetched_at": "2026-11-29T05:28:01.600236+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian \u2018wake up call\u2019",
+     "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T04:46:22+00:00",
+     "published": "2026-11-29T05:17:43+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/f8aa8365bc6326d3041e4eea5cbb9862fc071737/619_0_6193_4955/master/6193.jpg?width=140&quality=85&auto=format&fit=max&s=96ffccedff9b1d857836efff5085c7e3"
+     "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
+    },
+    {
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T04:50:30+00:00",
+     "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+     "image": ""
     },
     {
      "title": "Eight European countries call on Palestinian Authority to hold elections",
@@ -108,19 +116,11 @@
      "published": "2026-11-29T02:17:31+00:00",
      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-     "title": "Australia\u2019s Labor suffers landslide defeat in Victoria state election",
-     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T01:53:50+00:00",
-     "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T04:57:58.364618+00:00",
+   "fetched_at": "2026-11-29T05:28:01.600250+00:00",
    "stale": false,
    "items": [
     {
@@ -208,7 +208,7 @@
      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-29T00:00:47+00:00",
-     "summary": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+     "summary": "Iran&#039;s navy says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
      "image": ""
     },
     {
@@ -222,16 +222,88 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T04:57:58.364622+00:00",
+   "fetched_at": "2026-11-29T05:28:01.600253+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian \u2018wake up call\u2019",
+     "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T04:46:22+00:00",
+     "published": "2026-11-29T05:17:43+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/f8aa8365bc6326d3041e4eea5cbb9862fc071737/619_0_6193_4955/master/6193.jpg?width=140&quality=85&auto=format&fit=max&s=96ffccedff9b1d857836efff5085c7e3"
+     "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
+    },
+    {
+     "title": "Pauline Hanson claims she now has both sides running scared",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmdISzNMdFpPb1g5TDN4NXVTamd2SFJuZ0daZ2dVV1h6QVRjUllfNWxWQ0w4WU5lLTMwdWtKZWhfaEx1RHNpR3d2WDRIQ1JELWJrVXhCTGZYaFNuZnhRaWZLUVpVcWNyUDE4Q0tlQnBjZFUxQlZMT1pTTGRVREFNNGZXbGUyN3RTMkxQSTg0TV96eFprdmpaM1VnY1NHenpOU3E0TmJYN1BXeEt3TDJrcG41VnlxN0lR?oc=5",
+     "source": "AFR",
+     "published": "2026-11-29T05:16:25+00:00",
+     "summary": "Pauline Hanson claims she now has both sides running scared&nbsp;&nbsp;AFR",
+     "image": ""
+    },
+    {
+     "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVVhbnRaUjRJRTBGa3hHNFRhTk9XSXhnMkRGbGdVWmFFQ3BSUmJtNWxQek1mSGlySnF2ekxWRC1GTnNNMWgwTGo2eVhPdzcybWhuWmVXWXNpNnZuNjJycWRCUlRTel9PT3ZubVdVOXF1dU45M1NGU25KdDJJLU1ENW9PQlYwWm40R2lnTXJLbmtVUlExQWlmMkRwVnlyMi1KUTJjUXBrOEVnY2wtVkhIaWRlTE1KQzFFSjVIS3AxaTBodC1ndG5PSXFaNndqLTlFZ2pQR2ZMdHZURUk?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-11-29T05:15:57+00:00",
+     "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "Spain Election",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSV9va21FVHdIYVNOblRqbkNNOWFIcGxXYk1jVGVMZi1OU1JhLWxLWWFvYVdiaTc3S2U1LWFiOVpVSEt2NV9wRllueFJTOGEzUFVod3Q1UVJjSTBlMXhxQklKVUdHYU5XQTByeVU1aW9FQmtNcDZmUkh4Y2xDYjZUSWp5TGVYX2RjMFI2a2JHUUlYWUJ6bjFfTFBVcUNvLWFfcXc?oc=5",
+     "source": "WV News",
+     "published": "2026-11-29T05:01:26+00:00",
+     "summary": "Spain Election&nbsp;&nbsp;WV News",
+     "image": ""
+    },
+    {
+     "title": "Spain\u2019s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUpLUVlEa0pZYW5rNHBuOWhSSV9QeThZSzU1VXVwWHh2cWI3ODdocU50MXR4alhVdVlRczRQc2hlbGFQc0FOVTVUOUIzbGdiVkpOSk1DOUlmb1QyV3NqZkxHejRhaEJEb3ZfcXNwb01DeWY4eDVmYkhrcWNNRXZTbndkX2cwR1U?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-29T05:01:05+00:00",
+     "summary": "Spain\u2019s Far Right Could Break Through in Elections on Sunday: What to Know&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "The 50 most memorable photos from Michigan's 2026 election | Insider",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnR3TEVnX0ZIc0xJVzVwM19XWURhWWh2eEp6czdXWXREQzNSVVBSWlBGdUJ0Z0RfZzVBdTFpUDk0NGs2QjIycFJSN01IT05jamZNNmc1Skg4cVlWUlkzNk9hOEEyUFlBSEpFU19iclNxTzlsMmpScUxlZFVucF9ka3g1anhtMFlmYWg3Z1Buc2pGODdGZGdNSHJFNkJtQUQwdUx3T1FJNHNsdmtTdkl4MmNWbFQwVGxPVVhtTV9BR1N6NFZUNHZDQWtvN29jaGo4VGZLYU9ZdksyS3JyTWs1czlfY2JLYkkwNmtWVGJUeC1VV0swVWxHV1lEalVfY3M?oc=5",
+     "source": "The Detroit News",
+     "published": "2026-11-29T05:01:00+00:00",
+     "summary": "The 50 most memorable photos from Michigan's 2026 election | Insider&nbsp;&nbsp;The Detroit News",
+     "image": ""
+    },
+    {
+     "title": "50 memorable moments from Michigan's 2026 midterm election",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWE5UclJqN0U0d2lVTW55NXBpbWNlLTlnS1Myb2c2V0ZteGVlbUlMWWd0eEpWUDBQVjM1T3I0Rm9lOE9xWnBvWTZwWEV4MGhWUnBEYmNWcU05VmFEOGlUa0VVUXAtdERrZzJ4bms2ZC1zenladGVWdVBwcjF2OHFjUUlsN1JINkNBVjJpZnFaTlBKaUFjV05tQ3RsUzYwU2tUakNWdEZJQzhqRGY3cHhURHFn?oc=5",
+     "source": "The Detroit News",
+     "published": "2026-11-29T05:01:00+00:00",
+     "summary": "50 memorable moments from Michigan's 2026 midterm election&nbsp;&nbsp;The Detroit News",
+     "image": ""
+    },
+    {
+     "title": "High spending, low impact: Can Germany\u2019s defence policy deliver on strategic ambition \u2013 and deter Russia?",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFByZERkSlRHQXlDcHlMR29mZmQwT29RY3RaVW1JbXZxSEVnMk1VS2RDZ3RyX2I1cGdsVDhpNkgwQ1RfTndGV3hQbkNpTWM3dTR2Qy02LTV6Ykduc1dqTDNGOFpGaEZjVHp2d05yRVBCLTFFdGJLSGlCUktQcVo2c2xnbTdMUHZ2eERNXy1JUy1Semp0YlA0Ym9lNmh1TEpQajhLTDBSTk5EMGNkaXNYVGlYSmNaZm9FY2VGenJ6VmFTbnNpY1NpaUNtVVB4X0k?oc=5",
+     "source": "Asociaci\u00f3n Almendr\u00f3n",
+     "published": "2026-11-29T05:00:44+00:00",
+     "summary": "High spending, low impact: Can Germany\u2019s defence policy deliver on strategic ambition \u2013 and deter Russia?&nbsp;&nbsp;Asociaci\u00f3n Almendr\u00f3n",
+     "image": ""
+    },
+    {
+     "title": "Spain\u2019s bellwether election will have big repercussions \u2013 for Europe and the world",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-29T05:00:00+00:00",
+     "summary": "Spain\u2019s bellwether election will have big repercussions \u2013 for Europe and the world&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T04:50:30+00:00",
+     "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+     "image": ""
     },
     {
      "title": "Eight European countries call on Palestinian Authority to hold elections",
@@ -242,89 +314,17 @@
      "image": ""
     },
     {
-     "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFlWU1BZOERKRTk5cW41Zkw0bUQ0Mllqa0JGR0ROSTNaTWpHYUZBcUJmQVhwVTR5eGVNeUN6dVBUQVdyZ3Q0dFRicDdtRWVvYTlMaWdLQjB0YzFqdEFWUmlWcUh3Nk5CYjlNdzVmQWVvb1Q3bTVvMlN2RndldlFvbzVJeFY0RkpvWWExQnJFMktBdzdxeG9KaDJNVmlMcS0zVEE?oc=5",
-     "source": "Midland Daily News",
-     "published": "2026-11-29T04:34:42+00:00",
-     "summary": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use&nbsp;&nbsp;Midland Daily News",
-     "image": ""
-    },
-    {
-     "title": "Spain election: Could far-right Vox enter government for the first time since Franco?",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSHV1Njd2N25uVUVwMkNGQUhtVmV6NWQyQXhxVWZMb3pzMGhnZzBrQ3ZmbVJjMjQxVGN3YTJDdnZubFgzQ2RKY1VRX3o5U2kyTnlKRzdmcUw4clNVa3FGeGIwNUJqdlR5MDFReVNLaDdzVjk1LXJvSTJ5M0RvMFhGWmVFc1JZUHNLYUpaT2ROUm1rcWZueG13MWtyVzZscmFZSlNVdmlEcWhkbUVfQzdKeUZSWGlYLVROd3EtTEE1ZmpzUEIzclNrZTRyWGxQa09ONUVreXhaSE9rZFBNcFM1aWpTbXo1WE1rWl9iNENRb9IB9AFBVV95cUxOa1lYVjZZSkpGSFNqSUNESklOelFBU1kzcjgxZDdsWllRZlNzT09ZdllERXJyd0tSWXpOMzJMMFZWQkxEeTFyOE8zSzNlQTMwcmd3cWpXLUxYQjRkRXc3YTFKZGZueG5SQ3FCMWF2cy1jZjNSY0R6M2JOYTBCaG1kQlRIMzBVWllheUQyYklnSnBQTWJhNFNpMHVLWU9CckQtb1JSdXRYMXpHU3FXcmdfOVZnNC0tMy1xRks1bGthSnBlWjl4eU9fcExjOUpmU1U1ckNiTDJQQVFNMmRRYm91YUNPWGR1OWlLMkVUUUxzM1lfZEVN?oc=5",
-     "source": "The Times of India",
-     "published": "2026-11-29T04:25:00+00:00",
-     "summary": "Spain election: Could far-right Vox enter government for the first time since Franco?&nbsp;&nbsp;The Times of India",
-     "image": ""
-    },
-    {
-     "title": "China insists on \u2018reunification\u2019 after Taiwan governing party\u2019s poll gains",
-     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T04:14:06+00:00",
-     "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-     "image": ""
-    },
-    {
-     "title": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHVMYlhrakJHaFU4cDBaTWRtNl9Zd1M2V0lZd0ZBdXBWdnUtN1BtUlhVMlNvbS03aGYtbGNQU3pRMkpaWTkxVVVKVlRsek16X25xTkpQSXJYWVpISUFTVEZvTXUtTWlFQWtKdklxZjEtdy1Xc2lpS3NiNHhoQ2xuMWphUFFtUGNzZUpyV0FzbXJwbG5uOWYyOGxEVmx1T2E2UlR5ZnZSZEZMZndhM1JteDE4Uk0xZTR2VWc?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-29T04:03:00+00:00",
-     "summary": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Coffee, office and photos with the police commissioner: Jess Wilson \u2018straight to work\u2019 after Victorian election win",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
-     "source": "The Guardian",
-     "published": "2026-11-29T03:50:22+00:00",
-     "summary": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholesGet our breaking news email, free app or daily news podcastLive vot",
-     "image": "https://i.guim.co.uk/img/media/2c28db42a76a0a95da666e67bb702ea6228c73f0/517_211_1761_1409/master/1761.jpg?width=140&quality=85&auto=format&fit=max&s=825ea9c195c4b8b97acde78820419dcd"
-    },
-    {
-     "title": "A \u2018loveless landslide\u2019 and a government vanquished \u2013 the Victorian election reveals our changing political landscape",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOODdOY0NjcUs1Z0ZzT0phU2p2NmF6eWhSVzRzX2oyRklHLXRVQ1gxY0tDTVNvYzJ4dmVaVDc1MVM0aFo1T1cwS0xkeUlQeFlfSC10X20xUm84MjhuRExHTm4wSjRoOXk4Mzg1cTQyZ25iQmN5aWFxSFd0WDlyWHJGeldHTEJiSGV0R3FLVmN6U2phY2k2VVpsa2dXLXJDUmg2eC03ZnlYdzFvcElaNE1tX2NQZk94blJLcm5Id3YyVWlReWtYQ0V0QjVPcFVoX3h2UVhzakctdjlpWGROUmVoVg?oc=5",
-     "source": "The Conversation",
-     "published": "2026-11-29T03:40:00+00:00",
-     "summary": "A \u2018loveless landslide\u2019 and a government vanquished \u2013 the Victorian election reveals our changing political landscape&nbsp;&nbsp;The Conversation",
-     "image": ""
-    },
-    {
-     "title": "Zelensky imposes sanctions on 148 individuals and companies linked to Russia\u2019s defence industry",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa3NXc2kzQXEzVEFzUVhZYjMtLUJzX0wwbEJiMjdzR0FteXNJWnRrTnhwcV8zTUw1SkVRVnF6U2Jsb1JSVm9hOURKYndfVlliWm91Rm42bFNvQjA5UTZ0N2ZINWMyaGtfalNBMzZ5Y1dSQkh2c2lIRVhqcVE5YmxqcjRtSnZHa05STEdETE83MmJfbVhaMHdZNDVDRC1UMnpTcW1VUHlaQk45RmtEcHVzNDl4QWNGQklJenBsOHNnUXZ0YmdZNmlGWDJRVEFNMFdPR2ZZaU44SHZ6Vzl0Rkw4M3ZMY9IB6AFBVV95cUxPRVg0c003U01XbW4yQTl4dmNpeVNtd1p4bmlRTmJfZVdYc0FNVWVuVl8wQzVvcWVPMk1nLVRxWW92cm54TUVETHdqR1BrTWwxTkVQM3czLVBoSWltVU91NlFISmxXanRpZ2xJWjFNWlZtblNnSTNOTkNJS1NTWHR4UHNvN3FESWRTUVJRVmUyUS1felYzVWIxV1NHTTRYNHZSUmt2UFlIcnFOWmhUcHdOc3liM2RydjFLQUREWmZEVHlxbXV1bFBtemUwcWRacWVuYjZkb29PdXZjY0pOOHoyRnN6T193RUJr?oc=5",
-     "source": "Ukrinform",
-     "published": "2026-11-29T03:27:00+00:00",
-     "summary": "Zelensky imposes sanctions on 148 individuals and companies linked to Russia\u2019s defence industry&nbsp;&nbsp;Ukrinform",
-     "image": ""
-    },
-    {
-     "title": "Election Arbiter: Sunday\u2019s Comic",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzZVMzhWNWdTWGpvSlN5TDV3MnZibk80NnVFRjRPdk9tckhBUDJKeWM2T0tGeUNRZmY3bTRjWE15c0g0MjZxcV9kVHRKa2QyNFJDOXFhZkYtVjFlc2IyalRHZzlRM3hWVGNBVWtscm9YZnNKcmRmZFk0b3Zxcko0SVZWNS0?oc=5",
-     "source": "Arizona Daily Independent",
-     "published": "2026-11-29T03:26:03+00:00",
-     "summary": "Election Arbiter: Sunday\u2019s Comic&nbsp;&nbsp;Arizona Daily Independent",
-     "image": ""
-    },
-    {
-     "title": "Lessons for the NSW Election from Victoria",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rdkhNSVpjUktMbGZHN0NjeW9DcUptTlNxa294WnJiLXR6UXVHYWRhekJYVnAySlRSXzJDMHdqZFAyUUd5MUI3Q2ZEdkduWEhHelBoVmlNY0gtQWJ2bzJmaGpWTERSTVhzTDk3SDJmZW00VjZlazZXN2hB?oc=5",
-     "source": "Antony Green's Election Blog",
-     "published": "2026-11-29T03:19:32+00:00",
-     "summary": "Lessons for the NSW Election from Victoria&nbsp;&nbsp;Antony Green's Election Blog",
-     "image": ""
-    },
-    {
-     "title": "China renews Taiwan reunification push following local election results",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9vWVV6b0YtYUd3V2F2M2c0LWpvd2xScDJaNFdjRGhPMVNRSkRkLXVuSUlaOXJra2YtV2pKSVdsSEhEUmdfTUgxcGI0UFo3dFIzUG1jVDNFZ1V4b2txb1ZKNXRGcVR5Sm56b3ZHbTVCQUFWSlRnSlY0VGI2TnpiZ3RnUnY1ZGtqT2EzT0ZFY1lGNGtSMWNxMzNldVRob1FraU9QeDJVRmMzZEpabzlPdEd6amFaNnhoTFZfbXJNWDU?oc=5",
-     "source": "Investing.com",
-     "published": "2026-11-29T03:17:49+00:00",
-     "summary": "China renews Taiwan reunification push following local election results&nbsp;&nbsp;Investing.com",
+     "title": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0EzekQ5akNGcGROS2NtWlFMRDZ6V09NVzlHcVJNVmMyZzE1UmJwR2FydF9VN0pZelFlVkxJZlBxSXJ5YjMxSjZUYVNPaWhuXy1qTXVsNXE1ZXpxOURyd0p6Q3FfZzB5LTg4c05wbFJWaWNuY2JQbVprOVppSHRxOEFWMXdQM1hvODJsak42M1BaQUJORjlERVhmcW9FVnVPenU0Wl83QzdGQmVFVFlJZk9la0xPb0dRZENJUjY4OTRzOGNBaFRwU1llZ1d0dw?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-29T04:39:00+00:00",
+     "summary": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong&nbsp;&nbsp;Reuters",
      "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T04:57:58.364624+00:00",
+   "fetched_at": "2026-11-29T05:28:01.600256+00:00",
    "stale": false,
    "items": [
     {
