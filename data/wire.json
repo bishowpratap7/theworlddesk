@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-11-29T10:28:48.542446+00:00",
+ "generated_at": "2026-11-29T10:58:52.688755+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T10:28:48.542423+00:00",
+   "fetched_at": "2026-11-29T10:58:52.688733+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Bondi Beach attack hero receives Australia\u2019s highest bravery award",
+     "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:38:29+00:00",
+     "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying &#039;the most conspicuous courage&#039;.",
+     "image": ""
+    },
+    {
+     "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:35:29+00:00",
+     "summary": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "image": ""
+    },
+    {
+     "title": "Spain voting in election that could put far right in power for first time since Franco",
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+     "source": "The Guardian",
+     "published": "2026-11-29T10:34:59+00:00",
+     "summary": "Socialist PM Pedro S\u00e1nchez\u2019s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards are voting in a high-stakes snap general election that could",
+     "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
+    },
+    {
+     "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+     "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:29:24+00:00",
+     "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+     "image": ""
+    },
     {
      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
      "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
@@ -12,6 +44,22 @@
      "published": "2026-11-29T10:27:14+00:00",
      "summary": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to",
      "image": "https://s.france24.com/media/display/9dbcde46-ebdd-11f1-933a-77d069279b82/w:1024/p:16x9/2026-11-28T102938Z-1647969742-RC2WWOAT2BV6-RTRMADP-3-IRAN-CRISIS-YEMEN-STRIKE.jpg"
+    },
+    {
+     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:19:27+00:00",
+     "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
+     "image": ""
+    },
+    {
+     "title": "Philippine families seek justice as Duterte\u2019s ICC trial set to open",
+     "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:15:23+00:00",
+     "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+     "image": ""
     },
     {
      "title": "Labour consider charging licence fee to Netflix viewers, reports say \u2013 UK politics live",
@@ -38,7 +86,7 @@
      "image": "https://s.france24.com/media/display/522f2864-eb9a-11f1-bf5d-f9cf020caef6/w:1024/p:16x9/AFP-20261128-D8WZ6UR-v1-MidRes-FblFraLigue1AngersLens.jpg"
     },
     {
-     "title": "Spain elections live: Polls open in country\u2019s snap general election",
+     "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-29T09:40:55+00:00",
@@ -68,61 +116,53 @@
      "published": "2026-11-29T09:38:16+00:00",
      "summary": "Embattled left-wing Prime Minister Pedro S\u00e1nchez is fighting for his political survival.",
      "image": ""
-    },
-    {
-     "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-     "url": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
-     "source": "\u00a9 Fernando Llano, AP",
-     "published": "2026-11-29T09:34:24+00:00",
-     "summary": "From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York\u2019s Thanksgiving Da",
-     "image": "https://s.france24.com/media/display/b234e0d4-ea3f-11f1-ad3a-77d069279b82/w:1024/p:16x9/AP26330003426518.jpg"
-    },
-    {
-     "title": "Israeli leadership rivals begin talks to break election deadlock",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T09:15:55+00:00",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
-    },
-    {
-     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T09:05:49+00:00",
-     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production.",
-     "image": ""
-    },
-    {
-     "title": "The unlikely hobby bringing young people back into nature",
-     "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
-     "source": "\u00a9 ENTR",
-     "published": "2026-11-29T08:50:13+00:00",
-     "summary": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet ",
-     "image": "https://s.france24.com/media/display/b5338790-e8b4-11f1-8a00-29d00e23de9a/w:1024/p:16x9/ENTR-FORAGING-BEA-CLEAN.jpg"
-    },
-    {
-     "title": "Mexico and Canada women\u2019s football teams qualify for World Cup, LA Olympics",
-     "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T08:45:43+00:00",
-     "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
-     "image": ""
-    },
-    {
-     "title": "Spain voting in election that could put far right in power for first time since Franco",
-     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-     "source": "The Guardian",
-     "published": "2026-11-29T08:33:20+00:00",
-     "summary": "Socialist PM Pedro S\u00e1nchez\u2019s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards are voting in a high-stakes snap general election that could",
-     "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T10:28:48.542434+00:00",
+   "fetched_at": "2026-11-29T10:58:52.688743+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNk54R0ctaUpIYTliTmpvck80TmxSYzlnQnhWYlNHbExIQnhMLXJJMFZYQVhoUUd5bWtCOGhzM1ZOSUlwaENjRHNVOFBmVE9BRTI0bE04NUMzQ1ZzWE91UGdnU0s5dVRHZE8zN1ZLcVZWZGlHel84VmJ5MWptaHd0dlVzaHJDZUJJc2szT21LdTVBX3BtU3JENG1oNF9pcmdpeUpwUzU0MGowNVBpTERjNm0xRFptZ9IBuwFBVV95cUxOQ1lVSi13VG11djhFbER1R05UZmRBRU5YR3c5VXBUdTVIX2czX0NwSmpwWV81LXJXYm82cE0yLVpDNkU4N285TUl1MHJrVDRqZmdxZ2toeEhlUDZ5WG5uUFo2STA3cWxLaVRDS3hlX1QzVWtKTER3RDVlcDRheFpMcmhtNjRNZXhXWklzczJqeXdiWTNUbnJKVXl6NzdGWGZ1WHIwUUlIa241MDB2UFFhRkhONTBOaE9HWVNV?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:51:11+00:00",
+     "summary": "Russian strikes on Ukraine kill three as Moscow claims to capture village&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "Bondi Beach attack hero receives Australia\u2019s highest bravery award",
+     "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:38:29+00:00",
+     "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying &#039;the most conspicuous courage&#039;.",
+     "image": ""
+    },
+    {
+     "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:35:29+00:00",
+     "summary": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "image": ""
+    },
+    {
+     "title": "Russia Ukraine War",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYjBIUUtqTDBweWtZY0JoRHdKODFORUgyZThwSVFBdy1wTlFVaVJFcGIzTFFmam8yNHNQTVhxQmF0cTN5RHpSZm40Q25NRFViN25ibWFFTml5dFlCZW9YZDg3WVNjVk9HM0hIa0Nycm9UQXNkQUx3OVZ0SFk5THJYQXhneEttT0wzS1RTY2ZVREEtSXl6ZDRnYzhHUEZLR1VFODRldlBDcw?oc=5",
+     "source": "WV News",
+     "published": "2026-11-29T10:31:53+00:00",
+     "summary": "Russia Ukraine War&nbsp;&nbsp;WV News",
+     "image": ""
+    },
+    {
+     "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+     "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:29:24+00:00",
+     "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+     "image": ""
+    },
     {
      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
      "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
@@ -130,6 +170,22 @@
      "published": "2026-11-29T10:27:14+00:00",
      "summary": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to",
      "image": "https://s.france24.com/media/display/9dbcde46-ebdd-11f1-933a-77d069279b82/w:1024/p:16x9/2026-11-28T102938Z-1647969742-RC2WWOAT2BV6-RTRMADP-3-IRAN-CRISIS-YEMEN-STRIKE.jpg"
+    },
+    {
+     "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjl1X1UzM3FncFdFMk44Y3VjOEFUdExCYU1zN3R1enJmU2JrTktxT1BqNlN4VGJCeE0zNTFLSHJ4dTI5TTVpRlI4NzFVLV9kS2psNkU1QUY0MVVFMnNuSE5ncmxQa3FDTktWMVJYY2lJbnd4VmszVkgyY2VQMXJoQWY0Rk12ak92YzhYVTlvUVNXYTBkQXpsaUtPcw?oc=5",
+     "source": "The Kyiv Independent",
+     "published": "2026-11-29T10:25:29+00:00",
+     "summary": "Ukraine ready for ceasefire along current front line, Zelensky says&nbsp;&nbsp;The Kyiv Independent",
+     "image": ""
+    },
+    {
+     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:19:27+00:00",
+     "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
+     "image": ""
     },
     {
      "title": "Retired General Warns NATO's $40 Billion Counter-Drone Push Will Fall Short Without One Missing Piece",
@@ -162,69 +218,85 @@
      "published": "2026-11-29T09:39:27+00:00",
      "summary": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
      "image": ""
-    },
-    {
-     "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-     "url": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
-     "source": "\u00a9 Fernando Llano, AP",
-     "published": "2026-11-29T09:34:24+00:00",
-     "summary": "From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York\u2019s Thanksgiving Da",
-     "image": "https://s.france24.com/media/display/b234e0d4-ea3f-11f1-ad3a-77d069279b82/w:1024/p:16x9/AP26330003426518.jpg"
-    },
-    {
-     "title": "Ukraine Wipes Out Base of Russia\u2019s Elite Rubicon Drone Unit, Up to 100 Casualties Reported",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHRtWHFUQVd1cWRldm9QRlBJa1M5MEtHYVpzQWVGUUZKODFwVFpLSmhlUUxpT2xlZE9lWlRpcFBsVU1BOTdlWGxSM2VkV21BMmtoRUI4akNwRmJMaUwyM0pXOVNkdEdBVWxFcDhHcnBsSmRtakExeGFXN0x5czVHZHFiSkdjN3BlaXVhVUg0M0Fwd0ZVNGdTckQ2UWxNSWR3SVdlZEtKLUhwQzR2VHZPb0JNdWZ0UlhEQmxYd1J6VkpNWjFZN25BWF9ja01DQmpC?oc=5",
-     "source": "UNITED24 Media",
-     "published": "2026-11-29T09:18:15+00:00",
-     "summary": "Ukraine Wipes Out Base of Russia\u2019s Elite Rubicon Drone Unit, Up to 100 Casualties Reported&nbsp;&nbsp;UNITED24 Media",
-     "image": ""
-    },
-    {
-     "title": "Israeli leadership rivals begin talks to break election deadlock",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T09:15:55+00:00",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
-    },
-    {
-     "title": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdkp6cEV4b0UwUDhaRWJFWXBGcUdsWEItV01BUmFyZlRPbTNmMTVQNWFyYk5nOV9xRGVfYWE3MU94RFcxTkdPdm9EVGU5ZnktV2V3UDRNb2VRVWViYjdrLXh3ZXBOdHFOZWZWbGoxZHI5TFZuQTNDMDlwdnpNUUFkbVl2UzRFbFI3d2JwTEU1cW5ZcG9EMWRsVWx2ZThHRDVzbTNBY2l1cTREUEtIZjB3MnI3cWtIUUpQdk1Id3Zzdi1jcENSRmg0SEhGb0hHdG5KREZkMTR6ZU41eVhjeG40QTVQNGNrazhrMjAtNDlZSkRObnlJN1QzaUh1bFlEZmJrS295adIBigJBVV95cUxPeTBEOFFsbG9PRkxLTkkyV250X2RYY21wVmpxaTA4b3FUbEk1SGdIcXNNNDdWMUNUUTZPb1Z2Qm1pSjNnSkNLbUcxYlNaaXQ2YlhhQ0FYaDcyZ09yQ1I1RDIyT3N5c242b2Y4ck93aWVYM0p6T0lrNkFvdGluWENxY3hONjdSUXFETFZJajg5U0lSWWlpbUdCWWc0aXpHbXkxN2dndXNGZ19sazd2eWJmeEp2bXBCRTZRYXh2bmhJclFZcnJJRXRMVktFZUhRZDZyVTJVc2E0NGNaVmpmV2tyWU1ZWE5mSmRtVllMZE1ZZXhMUGdCVW4zRjNFc2drX2VDcEFPMENmT1R3dw?oc=5",
-     "source": "The Times of India",
-     "published": "2026-11-29T09:14:00+00:00",
-     "summary": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war&nbsp;&nbsp;The Times of India",
-     "image": ""
-    },
-    {
-     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T09:05:49+00:00",
-     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production.",
-     "image": ""
-    },
-    {
-     "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeG5RSE1pY1BPM2xUaEFLbFZhMFVLVUx0empVZ1U1YzNMOW9PZTgwVzlKNDIxTUtORWlOVm1QX3RaNVRsTWJMOFdjUUMyUXZiVVBiVU1vMWp0Qi1EQVB2LXdkcWhNVHlhVTV4UERILXdNZmZyY2NLbFl6OEVBb1h0d0VCVUVMaFNpc0VWdWVxaGhqdw?oc=5",
-     "source": "The Independent",
-     "published": "2026-11-29T09:05:00+00:00",
-     "summary": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again&nbsp;&nbsp;The Independent",
-     "image": ""
-    },
-    {
-     "title": "Zelenskyy says Ukraine ready for ceasefire along current front line",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3dkZzRLbnl1WVFlalNDRjhldWdzYjJjZnBUQUdzSkptZU9KU0EtQnVWbjkyWXM1aEVOUUIzM3QxeFV2M3hFZzk5bGduZV9Ka0ZDYW9QMVpvR25jUVViX3JFRFNUM25TdlAwRkdzcnNEOVNId0Q0b0lnNktGcDJ4eGdXM3hGZVJTQXNTYm4xQS1xdEtzb1Bxb0gxVzRlTTRYbXEtZnF4NGRRcnBs?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "published": "2026-11-29T08:41:26+00:00",
-     "summary": "Zelenskyy says Ukraine ready for ceasefire along current front line&nbsp;&nbsp;Anadolu Ajans\u0131",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T10:28:48.542437+00:00",
+   "fetched_at": "2026-11-29T10:58:52.688746+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Falklands Oil Dispute: Argentina Loses Legal Challenge Against UK Exploration",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkNIZzBQOXpPR3BsOHJDNUJZMGEzLURzZWVFd1I0VEM3T3k5M01EVk14Sk1WVVVQaGM0S2lIWU1EYzBUeWxXZnBFd2dlWFAxMmNKWXYzeVhFRnloOGlkVGUwSlNpQzR2Vkx4VnluaFhLN29CNkhaeWgzQUlGUk1zNDJ2TEk3OGhPbVhVd1g1SkNTajBodDN4eFFzeFU4U01SVHR6ZTZCc2RGOXdlZ2NjbGhHLVR0Zw?oc=5",
+     "source": "Modern Diplomacy",
+     "published": "2026-11-29T10:45:13+00:00",
+     "summary": "Falklands Oil Dispute: Argentina Loses Legal Challenge Against UK Exploration&nbsp;&nbsp;Modern Diplomacy",
+     "image": ""
+    },
+    {
+     "title": "South Sudan registers voters for its first-ever election",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOWgwcVJGMm10aS1HLVd2NEdjR0c4a3Rua0FXQ2lPdEI4NEdlUVp5cXhKOC1IOU1nVU8xT0R3TC01UC1sUDN6MFkwN0FfZ3dUcVZWMzVqTmlPLWxxN3U0QW9sRURlY1hZLTlJTkVtd1c1UHNwckppVmNabk1PUGZHdDlGQWhBU3hZMVd0S1RkVU92MkxULUpv?oc=5",
+     "source": "Euronews.com",
+     "published": "2026-11-29T10:44:29+00:00",
+     "summary": "South Sudan registers voters for its first-ever election&nbsp;&nbsp;Euronews.com",
+     "image": ""
+    },
+    {
+     "title": "Spain\u2019s election puts Israel critic Pedro S\u00e1nchez to the test as the right eyes power",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90TER0Q3B1a2t5MGNyX3VYSHNlenJUUFlaSlBOQ3FWbko1MGlvWE13U1BmaWlaMndEOExIQ2hqSmZaVk9LMVZRUHliUi1MZTFHclp4VlZn?oc=5",
+     "source": "Ynetnews",
+     "published": "2026-11-29T10:43:06+00:00",
+     "summary": "Spain\u2019s election puts Israel critic Pedro S\u00e1nchez to the test as the right eyes power&nbsp;&nbsp;Ynetnews",
+     "image": ""
+    },
+    {
+     "title": "Spain voting in election that could put far right in power for first time since Franco",
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+     "source": "The Guardian",
+     "published": "2026-11-29T10:34:59+00:00",
+     "summary": "Socialist PM Pedro S\u00e1nchez\u2019s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards are voting in a high-stakes snap general election that could",
+     "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634"
+    },
+    {
+     "title": "Spain Votes in Snap Election as S\u00e1nchez Faces Conservative Challenge",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cem1Fd2gtT1o2bnNiN1ZCV1FablpjdjhUNFBYYUZiRUxmWHQ0bG5sV20xcHE4c2cyQlNOUnlMeHBCRHlPbm9JQV9vcEg3dk5NaU9OeWNVQXNHa3JuSEpzdzZiVV9xeE1i?oc=5",
+     "source": "GreekReporter.com",
+     "published": "2026-11-29T10:31:44+00:00",
+     "summary": "Spain Votes in Snap Election as S\u00e1nchez Faces Conservative Challenge&nbsp;&nbsp;GreekReporter.com",
+     "image": ""
+    },
+    {
+     "title": "Polls open in Spain for an election dominated by housing issues and potential far-right gains",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlczZ2Raczl4eTMxbWtUcjNNeTJ5Znk0NUZaeTllWWZuWUlraVFQdC1BQnBJLTJfU2ZEWDUzZ1k5ZVdrZ2gtTFVwSW5pSmptaG41dGVnUlE2b1RUdFQ3WjZ3OWdfYmdvU0NtcmUzdFRUTVNkX05FZ2ZlYXBpaFg1Mllyd1ZBdE0?oc=5",
+     "source": "The Audubon County Advocate Journal",
+     "published": "2026-11-29T10:31:33+00:00",
+     "summary": "Polls open in Spain for an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;The Audubon County Advocate Journal",
+     "image": ""
+    },
+    {
+     "title": "Victoria\u2019s Election: Democratic Discontent and the Challenge of Accountable Government",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekJ5M1dROUxJNGtfRVJUeVd2TzFmQ19fSkFabFRPcHFrM0NEbkFYUUYwNFF0c29CSmUtRnZhbUtJbFItZ0Q4b3RBNWVBeDgyZFJxdnVKVm5VS2c2dG9xajMyWXdhOTJsWThNclFIZEpja2Z2Yjg1eWJURVFxZU1Vd2w2VmpRN01fQWtqZWdhWVQtN2JRd1hmNm5zY05rNUpTcDZaVDYtejZFczFCVURwV0xKWENmZGox?oc=5",
+     "source": "tovima.com",
+     "published": "2026-11-29T10:31:28+00:00",
+     "summary": "Victoria\u2019s Election: Democratic Discontent and the Challenge of Accountable Government&nbsp;&nbsp;tovima.com",
+     "image": ""
+    },
+    {
+     "title": "Why is Spain having a snap election? S\u00e1nchez called it after parliament rejected his housing laws",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGplZVNjbFVxazZUMWZrRnUwVVRUQ2VJSm4xdVZtUFdZSzdOaTQ4emI4MEJXUVhPcmJkdVVmejJQd2xYU3R0YkVjc0ZqYUtsV1lqUFdINnVmNE9NZ3Fjal9GNUtmRmZzWlc4SmdsX0FnSExFSFlSVDgycXlTdzV3MUtPdDZRRlp0TGM2Wkx3TmtKRG52eU5qOU5EMnBwUlBFWnpDSVZuOUYxZw?oc=5",
+     "source": "Nacionale",
+     "published": "2026-11-29T10:29:58+00:00",
+     "summary": "Why is Spain having a snap election? S\u00e1nchez called it after parliament rejected his housing laws&nbsp;&nbsp;Nacionale",
+     "image": ""
+    },
+    {
+     "title": "Inec Mock Accreditation: Wetin exercise show about commission readiness for Nigeria 2027 general election",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSbXE2ZFZ0eG1pajI4Zi1HSEV3TWlpeHRqQVFjUHV6SGJ6aUxvNlFQUDUtenBFVndUWldKcnVyYUdTY1RFYWU1RlA4X3ZMN1cyb3dWbExHMGtHTEVfdlHSAWNBVV95cUxNa0xTOXdCbHJkQVZDU2lxVmhlQ3VYMFRLOVNhZHAzSWFiakdVeFYwUzU4QVNuaXRGTkZBVm56ZVNMT19XZnplbDlnUF9lNEFMM2pVWXZHOGNNUTZad3Vtc1JJYlE?oc=5",
+     "source": "BBC",
+     "published": "2026-11-29T10:29:05+00:00",
+     "summary": "Inec Mock Accreditation: Wetin exercise show about commission readiness for Nigeria 2027 general election&nbsp;&nbsp;BBC",
+     "image": ""
+    },
     {
      "title": "Facing criticism over election delay, PA points finger at Israel, calls on international community to pressure Jerusalem to lift obstacles",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORzdoRjRoR1VZZmhPcWt5MW9SdHdXWUxRUWtLVGZONE8xak1saVdXUXlPSWtQLXVUamNpMkUzVmJDbmxDaUpicWRCYVlFeXVuX3I3dDNwYXlnSUlYOGUxbDZFX0V5VmJmanpPdVdjYUx0a3FhamZvQ2dGNWRYS09SdlhfNHRvZllsbGdfeE1CWGhrbUo4R0pRdUVBRzdVVm9OaFphRjRVblY2OVYtVTAtSXAyYURZeFJBazJpUl9tWXJSdEtWODBlX3lSNGpSWGxtWVh3NW9RZ0xxOFVDRWRGcXUwNjhGUGlrMVdZOGNRc3FrTzNYYjJUa3VnTVZDSFlEUVN0VlFVdDRleGY0SXdZ?oc=5",
@@ -234,97 +306,25 @@
      "image": ""
     },
     {
+     "title": "Philippine families seek justice as Duterte\u2019s ICC trial set to open",
+     "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T10:15:23+00:00",
+     "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+     "image": ""
+    },
+    {
      "title": "Research suggests cell phone bans mitigate learning loss as Massachusetts considers policy",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXI2VnBaNG85eWllQVI0UXVlMUMtZkdMckJKNzN0dzh3T24xQzRCbUJCbTIxOHA5NzlrRE4tUS1ZeVJPWGc4cjlLREFSZnd0UUVYZU8zbmJDUDFqcGt2ZXFvbXBfVG5YVXBqajJRNUtyOXdRYV9wSUNabXQzaWFseHgyYWcyRVNMU2dReTNzT0l3VzhxSjZsQzYyZU41amNUQUxFbll6WlRfSU03a09tWEFlVFRfWlhrV21lLXI2MWwtYmxZRXV3bzB0MA?oc=5",
      "source": "Boston Herald",
      "published": "2026-11-29T10:13:26+00:00",
      "summary": "Research suggests cell phone bans mitigate learning loss as Massachusetts considers policy&nbsp;&nbsp;Boston Herald",
      "image": ""
-    },
-    {
-     "title": "Niger military government sanctions Chinese oil giant",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTzBYZHJtM3ljVUFvWEIwSVJoSTJObVNqdkVkN3k5RDJMQ0VySDVfZGJsclE5VkhVbTI2cW9YdlIyUkZOX1FYazB2Z1pvSlJDazlrd0JCRXN0YWpmSV9kOE13RlhsVmcxZWFJZ0k4RWNUUGM3QlFCbzQwSl9IUWMyNVE2aE1jYXhyR0hFNlY3ekVWM0tEbVpycjNhODNfYktLaGlFWXNJTdIBtAFBVV95cUxQRXZTOUx4TnBiYlZXV1NNMWU4a1VVazUxaWZIZVJSXzc1YU5XbmhkTUJZckxneEg4Q1l1bXo1SjZ5UFpwb1FlbUxhcnY2NklGLVhoamtYUUh1ZHRMaEU3R1BOdXZnVVJ1Ty1IZDFNdlZSOUpLbzlKajFlYy1SZjc5LW11UG1ZU1g5MVo2bDEySUF5cjZqT0VKMmV2SWh6c2VidzJWVWZsZ1hvYTJPS2x2OXJNNXU?oc=5",
-     "source": "The New Indian Express",
-     "published": "2026-11-29T10:07:36+00:00",
-     "summary": "Niger military government sanctions Chinese oil giant&nbsp;&nbsp;The New Indian Express",
-     "image": ""
-    },
-    {
-     "title": "Why Congressman Richard Hudson lost in 2026",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWJtVHBIRUhISjBVVWJiLTAycGZOSG5HZTI4Mi0weWMwWWh2RWZ1WGtESjNGeTBRU0cybUhVSm1ZV0U0RXdpb25iUGdOcGxQRUhVMFZ4cENsaFVudzl1OTZ4LWFSalVoREI1MVRXcGc3aUE3QkRJNGxMZzBpX2FkcDJieERqcGFFM1BKeHA5dnVMNVFjMXVfOWRub21jYW5uaUIxSnJLNVFacmNyelRXdmJJWjh1VTJLSkJRV2poV1g5Z3dKbi15NldLRQ?oc=5",
-     "source": "The Fayetteville Observer",
-     "published": "2026-11-29T10:07:00+00:00",
-     "summary": "Why Congressman Richard Hudson lost in 2026&nbsp;&nbsp;The Fayetteville Observer",
-     "image": ""
-    },
-    {
-     "title": "Why a blue wave election failed to lift Bexar County school bond and tax rate measures",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXRmQXRfUTQxV2pRM1M3bmNDRGR2Q0FsYlNva1FDaWZxLVVWZXM4QlV0amt3NUhOQkE2V09Cbkh0OURGZWlZMDY5NzZTVVVLM0o5S2pSVDNXYmRFX1I1aENGcjZBcU13TndGVGo5akVIVkhsU3c0anhuZktVekNVTU1zbU1hcDVRY0tTOHBqTzFmNGlhZEtiT3ZoNGpybDkxRFNyVWlvVEo0NVk?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-11-29T10:04:31+00:00",
-     "summary": "Why a blue wave election failed to lift Bexar County school bond and tax rate measures&nbsp;&nbsp;San Antonio Express-News",
-     "image": ""
-    },
-    {
-     "title": "Polls open in Spain for an election dominated by housing issues and potential far-right gains",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMjBueUN5b2EweGx2NFp4SW13UEtWak1uN0RXOC1Ic2lTQnppZjFmUWpPUHdBTC02NGZhU0JmLWpNZnRDR1pnLS1wOWt4SkNHR01EcUhJOW53RDM4NFdzZzJpQmJweU9mVk9vWk05NTVWck1xOVZjMjF5QVd4eVpJLUc1LUJTRHlwTGsyMEZqZDZqVVJsMDZoMkJUTC1qc2E0dmxoVmlIck9BVkNVNlM2SnoybVFCRDgza1JSbjJTRmZnUlZjMEtfN3RIblJzNUNrYXdGUkVoX3NTWU5zZTBId2RLMHkxQQ?oc=5",
-     "source": "AP News",
-     "published": "2026-11-29T10:03:00+00:00",
-     "summary": "Polls open in Spain for an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;AP News",
-     "image": ""
-    },
-    {
-     "title": "5 ways states could expand voting access after Democrats' election gains",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0xjdXJvSXhhb01SbjlqRGR6TE4zYXp4a3RTMkd1cUVHS1EySzNUS1VueE5XYWpQUDVQazZjeWZEN1JtdnNWTDlvSFdzODRtbDZnaU5QRmEwbTJtU0lfUDNJdkNxU3A4ME9iS096WDJSa3BvOUpDUGhNUkh5eXJuZg?oc=5",
-     "source": "NPR",
-     "published": "2026-11-29T10:00:00+00:00",
-     "summary": "5 ways states could expand voting access after Democrats' election gains&nbsp;&nbsp;NPR",
-     "image": ""
-    },
-    {
-     "title": "Suisun City election winners take their oaths Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORHFaRWllMENvWjVIcU9HZzRPZzNEbF9rcm9SZWZXNGxyZGZqeEhfdmQyVHRyZW9Ocl9oVjRiZnNoX0hpUzV4U21JNW9seV85djYtMWFPSHU5R2FJbEJBS2p3V3RIcWVGdFk3SHl0SGw4SjV2dnRoSVZkM202V0daV253Y0dlOUxURzdnanQxanJKaDF0SWtlNS1TZ1d6bUl0U0J3MktzSU5HVlZPazBkZUZ3MnoxUjdnV1BDb2lNZDZyZGNHMmdrYlBfLUM3OFNydXItVA?oc=5",
-     "source": "Daily Republic",
-     "published": "2026-11-29T10:00:00+00:00",
-     "summary": "Suisun City election winners take their oaths Tuesday&nbsp;&nbsp;Daily Republic",
-     "image": ""
-    },
-    {
-     "title": "Spain votes in election that could see far-right Vox enter government",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWo4NFJROVdBWFlMR1RBbExLOUNOdzZ6bFZhcW9DTG02UXVwaU9JSUp2OGtreHRvTUdwVWVUNEtRb3ZYYmRDaEtCS3R3WllxenRRLThjQlJDVXRvMVFtWWR3bFVpUlNLSDNsSWVrQnc3ZzcyeGM2VEVKMkNlVHJxWFRZdU80M2hCMDJpZThhZTVaNzEwX1NobjdR0gGYAUFVX3lxTE5Xa3lCNk9CM3BVOHpIX2VJSlFyNFlXRnFOMVVEYTNwOXBBSXIzbENzd21Wd2JISHBuZm1JV2JPelhuSmQxSjBaVkZEUkIxaEZYYnVXcDRLQWc0d0x2ZnFKWS1tejFiMW5SREdqSUEyekh6RDZSdF84RVh3RjB2R2VxVHZ5bmFqeVV3dzZhbkNOTUYwdTc3V3hn?oc=5",
-     "source": "Modern Ghana",
-     "published": "2026-11-29T09:50:00+00:00",
-     "summary": "Spain votes in election that could see far-right Vox enter government&nbsp;&nbsp;Modern Ghana",
-     "image": ""
-    },
-    {
-     "title": "Spain starts to vote in an election focused on housing issues and potential conservative gains",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3l2YUczWUhza1QxNEtDb2pBbFdpYVQ5Ymhra0NQSHFNeHcyZUd3MGpydUxMZGgwMjkybmxUXzdlNHliN2dnT2F5T3pTbWhSek51QUVKYW9TYVhXVTNNbmFRWTJwRnJJN2g0TWxncHd1STBnbHM3N0hmczV3c043enNpR2Q0cWQ5N1JKYlAwRlkyTFBTaXN2QUI4a1VFY0ZZNmsxTE1aaUhyRll5S3BlbkxER3RVc05fQ19tRVB3WlloOFJC?oc=5",
-     "source": "Euronews.com",
-     "published": "2026-11-29T09:47:00+00:00",
-     "summary": "Spain starts to vote in an election focused on housing issues and potential conservative gains&nbsp;&nbsp;Euronews.com",
-     "image": ""
-    },
-    {
-     "title": "The Guardian speaks to voters as Spain heads to the polls in general election \u2013 video",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNalpCdGlvNUNDTWhzRmltc2YwUHI3RDB1eFUzS0o1S29SMUppajhIS3l1cjRQUDdUMEV0S1pDTkt6OHRIaEo4eXBVV2ZMZEZxdFVnR01qRFBXM2Uwa3B3a1N0b20tOVpnUnVwTVJCY0prVTNEQ2VOYWFhelNWME9RWDlKNmJ6UnQxMjNSeVREdlpVSFFVc0c0QjJ1NWQyc3FzQ2R0OQ?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-29T09:45:00+00:00",
-     "summary": "The Guardian speaks to voters as Spain heads to the polls in general election \u2013 video&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Sanchez prays for election miracle as voting starts in Spain",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMF9nX1h1SER4RXpVdXZjQXhYTDI5MEhYWlZYM1RkeWV1QzVRWmZ4WkgzOWg4d2V3a0FZa2pmT0U4NWJaNXNjTVBwOUpxbmNZSHRKWXRBeWExMnlUMEMteFVBb0hselZoSW5EVnU5dlI4T0RCX0ZCb3RpNU5UZw?oc=5",
-     "source": "AFP.com",
-     "published": "2026-11-29T09:41:47+00:00",
-     "summary": "Sanchez prays for election miracle as voting starts in Spain&nbsp;&nbsp;AFP.com",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T10:28:48.542439+00:00",
+   "fetched_at": "2026-11-29T10:58:52.688748+00:00",
    "stale": false,
    "items": [
     {
