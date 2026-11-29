@@ -1,17 +1,25 @@
 {
- "generated_at": "2026-11-29T03:27:47.474320+00:00",
+ "generated_at": "2026-11-29T03:57:50.971767+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T03:27:47.474293+00:00",
+   "fetched_at": "2026-11-29T03:57:50.971738+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Victorian election 2026 live results: Greens leader says election result is \u2018a fundamental reshaping of politics\u2019; Socialists hail funding win",
+     "title": "Victorian election 2026 live results: NSW Labor reacts to Victorian \u2018wake up call\u2019 as treasurer says \u2018any government can go from landside to landfill in short time\u2019",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T03:17:39+00:00",
+     "published": "2026-11-29T03:48:48+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+     "image": "https://i.guim.co.uk/img/media/0120d6834bb888b32f961cf284648c72ca0a946a/951_129_4397_3517/master/4397.jpg?width=140&quality=85&auto=format&fit=max&s=5e59f00fec166d0485c1a8a98cdb0778"
+    },
+    {
+     "title": "Domestic abuse survivors find strength through boxing",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T03:29:43+00:00",
+     "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+     "image": ""
     },
     {
      "title": "Netanyahu proposes rotational govt as he fights for survival",
@@ -30,12 +38,28 @@
      "image": ""
     },
     {
+     "title": "Google halts 'illegal construction' of Belgian AI data centre",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T02:28:05+00:00",
+     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+    },
+    {
      "title": "Greens could become Victoria\u2019s official opposition, leader says, as party doubles its numbers",
      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
      "source": "The Guardian",
      "published": "2026-11-29T02:22:50+00:00",
      "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One NationLive votes tracker, map and seat countsVictorian election 2",
      "image": "https://i.guim.co.uk/img/media/d3fc38bfc028223ae73cdf2f8563163c5e45f90d/412_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=b31a49c6d2b9028dc5e0831490182c0e"
+    },
+    {
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T02:17:31+00:00",
+     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
     },
     {
      "title": "Australia\u2019s Labor suffers landslide defeat in Victoria state election",
@@ -86,48 +110,32 @@
      "image": ""
     },
     {
-     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-     "source": "The Guardian",
-     "published": "2026-11-29T00:12:00+00:00",
-     "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damageA magnitude 5 earthquake hit the area of Manhattan Beach, California, o",
-     "image": "https://i.guim.co.uk/img/media/82dac316681460a479b8e7522214b9943af5da96/338_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=ac7c0f616f1decb14bfad634db2c0518"
-    },
-    {
-     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T00:00:47+00:00",
-     "summary": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
-     "image": ""
-    },
-    {
-     "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
-     "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T23:57:47+00:00",
-     "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-     "image": ""
-    },
-    {
-     "title": "Miraculous rescue of boy from borehole in Indonesia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T23:53:41+00:00",
-     "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
-     "image": ""
+     "title": "Watch: Flight aborts landing at LAX due to earthquake",
+     "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T00:15:37+00:00",
+     "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T03:27:47.474306+00:00",
+   "fetched_at": "2026-11-29T03:57:50.971751+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0x6NndRWUFhckNJRmJfWmE1T2JNaERfZUZZZEVsWlB0UkFIU1Z4MncwbGs2aG9LTXo1Yl9JZUs2V3RsUXVoTUV5QlRyQnVDM3BrSnQ3X3JSY1g0V0M2Y0ZKQXJTNU5qTi02TTVaX1lCaTk2aUFoRHB0ZXVHbWZEYXdIbzFJUkpi?oc=5",
+     "source": "Latin Times",
+     "published": "2026-11-29T03:33:41+00:00",
+     "summary": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot&nbsp;&nbsp;Latin Times",
+     "image": ""
+    },
     {
      "title": "Zelenskyy rejects Trump\u2019s deal that \u2018makes Ukraine pay for war\u2019",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-11-29T03:12:16+00:00",
+     "published": "2026-11-29T03:12:37+00:00",
      "summary": "Zelenskyy rejects Trump\u2019s deal that \u2018makes Ukraine pay for war\u2019&nbsp;&nbsp;Al Jazeera",
      "image": ""
     },
@@ -172,6 +180,14 @@
      "image": ""
     },
     {
+     "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T00:00:53+00:00",
+     "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
+    },
+    {
      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
      "source": "Al Jazeera",
@@ -202,29 +218,29 @@
      "published": "2026-11-28T23:26:50+00:00",
      "summary": "Russia Ukraine War Children&nbsp;&nbsp;Columbia Missourian",
      "image": ""
-    },
-    {
-     "title": "How the Russia-Ukraine war's Black Sea front impacts bordering NATO states",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01LUlZZFNyM2twdHhSQ1MtU08zakdpQWFoYW9TbVd5QjNuUmo1UVh3SHlpM3lJLVVIN21vTjd5YjJVcWxMeEx5OFE2U2w1QXBKaUNmMUxFYUZUd3ZCQXBn0gFcQVVfeXFMTVpVUy1rRWUxVVJ4UHpTOUctZHVjRUJ3NHg5QmUzUndTNmRJdzBzMFdFRjVuR3ZhU3dYUjUzOWxTaXBhekp3S0U2OVVzd2pIaEpSSUVmaWhXcU5Wckc?oc=5",
-     "source": "Modern Ghana",
-     "published": "2026-11-28T23:20:00+00:00",
-     "summary": "How the Russia-Ukraine war's Black Sea front impacts bordering NATO states&nbsp;&nbsp;Modern Ghana",
-     "image": ""
-    },
-    {
-     "title": "Ukraine News Today: Breaking Updates & Live Coverage - November 29, 2026 from Kyiv Post",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DT21Bb0RjeWpzUmxlM2ZGZ3BzWUdlSXVqNXlqTEd5R0ptekV6RGpybHdzQmxOLXZNcDZsY08weWEtdXF3QzhqR1dLamZCdw?oc=5",
-     "source": "Kyiv Post",
-     "published": "2026-11-28T23:11:03+00:00",
-     "summary": "Ukraine News Today: Breaking Updates & Live Coverage - November 29, 2026 from Kyiv Post&nbsp;&nbsp;Kyiv Post",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T03:27:47.474309+00:00",
+   "fetched_at": "2026-11-29T03:57:50.971755+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Victorian election 2026 live results: NSW Labor reacts to Victorian \u2018wake up call\u2019 as treasurer says \u2018any government can go from landside to landfill in short time\u2019",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-29T03:48:48+00:00",
+     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
+     "image": "https://i.guim.co.uk/img/media/0120d6834bb888b32f961cf284648c72ca0a946a/951_129_4397_3517/master/4397.jpg?width=140&quality=85&auto=format&fit=max&s=5e59f00fec166d0485c1a8a98cdb0778"
+    },
+    {
+     "title": "Zelensky imposes sanctions on 148 individuals and companies linked to Russia\u2019s defence industry",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa3NXc2kzQXEzVEFzUVhZYjMtLUJzX0wwbEJiMjdzR0FteXNJWnRrTnhwcV8zTUw1SkVRVnF6U2Jsb1JSVm9hOURKYndfVlliWm91Rm42bFNvQjA5UTZ0N2ZINWMyaGtfalNBMzZ5Y1dSQkh2c2lIRVhqcVE5YmxqcjRtSnZHa05STEdETE83MmJfbVhaMHdZNDVDRC1UMnpTcW1VUHlaQk45RmtEcHVzNDl4QWNGQklJenBsOHNnUXZ0YmdZNmlGWDJRVEFNMFdPR2ZZaU44SHZ6Vzl0Rkw4M3ZMY9IB6AFBVV95cUxPRVg0c003U01XbW4yQTl4dmNpeVNtd1p4bmlRTmJfZVdYc0FNVWVuVl8wQzVvcWVPMk1nLVRxWW92cm54TUVETHdqR1BrTWwxTkVQM3czLVBoSWltVU91NlFISmxXanRpZ2xJWjFNWlZtblNnSTNOTkNJS1NTWHR4UHNvN3FESWRTUVJRVmUyUS1felYzVWIxV1NHTTRYNHZSUmt2UFlIcnFOWmhUcHdOc3liM2RydjFLQUREWmZEVHlxbXV1bFBtemUwcWRacWVuYjZkb29PdXZjY0pOOHoyRnN6T193RUJr?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-11-29T03:27:00+00:00",
+     "summary": "Zelensky imposes sanctions on 148 individuals and companies linked to Russia\u2019s defence industry&nbsp;&nbsp;Ukrinform",
+     "image": ""
+    },
     {
      "title": "Election Arbiter: Sunday\u2019s Comic",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzZVMzhWNWdTWGpvSlN5TDV3MnZibk80NnVFRjRPdk9tckhBUDJKeWM2T0tGeUNRZmY3bTRjWE15c0g0MjZxcV9kVHRKa2QyNFJDOXFhZkYtVjFlc2IyalRHZzlRM3hWVGNBVWtscm9YZnNKcmRmZFk0b3Zxcko0SVZWNS0?oc=5",
@@ -234,12 +250,12 @@
      "image": ""
     },
     {
-     "title": "Victorian election 2026 live results: Greens leader says election result is \u2018a fundamental reshaping of politics\u2019; Socialists hail funding win",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-11-29T03:17:39+00:00",
-     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+     "title": "Lessons for the NSW Election from Victoria",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rdkhNSVpjUktMbGZHN0NjeW9DcUptTlNxa294WnJiLXR6UXVHYWRhekJYVnAySlRSXzJDMHdqZFAyUUd5MUI3Q2ZEdkduWEhHelBoVmlNY0gtQWJ2bzJmaGpWTERSTVhzTDk3SDJmZW00VjZlazZXN2hB?oc=5",
+     "source": "Antony Green's Election Blog",
+     "published": "2026-11-29T03:19:32+00:00",
+     "summary": "Lessons for the NSW Election from Victoria&nbsp;&nbsp;Antony Green's Election Blog",
+     "image": ""
     },
     {
      "title": "Early voting continues for Laredo City Council District 8 special election",
@@ -247,14 +263,6 @@
      "source": "KGNS",
      "published": "2026-11-29T03:17:00+00:00",
      "summary": "Early voting continues for Laredo City Council District 8 special election&nbsp;&nbsp;KGNS",
-     "image": ""
-    },
-    {
-     "title": "One Nation support surges in Victoria, as the state turns conservative",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGtPYk5ScnJhSVVGN0c5WXFmd25VMGRtZ3pzanNLLVcxeks1WVdzQTdNZEtzY2JiNlBfS3BDejcwdHlrTFI3S0lnQVQ3QmR6YzhvblN3U0J1T3BCRGVCNkF3MGRFZTF2d2diT0pvS3A3NmhoVFV0WHc3b1Y0UU9pNnl3VWE0dENxdndkZ3NSTThEVFo3TjFKM0ZzMA?oc=5",
-     "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-     "published": "2026-11-29T03:06:49+00:00",
-     "summary": "One Nation support surges in Victoria, as the state turns conservative&nbsp;&nbsp;ABC News & Headlines \u2013 Australian Broadcasting Corporation",
      "image": ""
     },
     {
@@ -312,19 +320,11 @@
      "published": "2026-11-29T02:31:33+00:00",
      "summary": "Spain Election Candidates Clash Over Economy, Migration And Corruption&nbsp;&nbsp;Eurasia Review",
      "image": ""
-    },
-    {
-     "title": "Researchers Release Global Work-Injury Policy Dataset Across 188 Countries in Scientific Data",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmE2MVFOS1U3U19ORnQyaFpLZ0F2RldFVUcxdGhta2xWUHR4aDFwNjdrWE96WUFvRE5IY1FuTnhoX09GMFpKN2RUQ2M3dHdFVWxoa0pxU3JsbFQ0aEQ1LUFFUEZRNWRHNG9WUlQzandSSzRVQmhTS3FiVjhXN0E5aFRGRzBvMW9GQ0E0aEVTeE1ScjJfY1lj?oc=5",
-     "source": "CASRAI",
-     "published": "2026-11-29T02:22:58+00:00",
-     "summary": "Researchers Release Global Work-Injury Policy Dataset Across 188 Countries in Scientific Data&nbsp;&nbsp;CASRAI",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T03:27:47.474311+00:00",
+   "fetched_at": "2026-11-29T03:57:50.971757+00:00",
    "stale": false,
    "items": [
     {
