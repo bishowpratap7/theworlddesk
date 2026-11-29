@@ -1,10 +1,58 @@
 {
- "generated_at": "2026-11-29T12:59:21.273955+00:00",
+ "generated_at": "2026-11-29T13:29:25.547082+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T12:59:21.273930+00:00",
+   "fetched_at": "2026-11-29T13:29:25.547058+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:16:20+00:00",
+     "summary": "Bank analysis suggests two elements of Andy Burnham\u2019s deal will add 0.16% to GDP by 2040, compared with government claim of 0.34%Andy Burnham\u2019s EU reset deal is likely to generate ",
+     "image": "https://i.guim.co.uk/img/media/0ae78da3f33c6ccfb2b214f6b786ad036a929db0/1241_0_6544_5235/master/6544.jpg?width=140&quality=85&auto=format&fit=max&s=7156a1e83fb105d1ae51147546fb30b1"
+    },
+    {
+     "title": "Sudan\u2019s disappeared: Displacement and detentions tear families apart",
+     "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:14:03+00:00",
+     "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+     "image": ""
+    },
+    {
+     "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:12:25+00:00",
+     "summary": "Aden, the government&#039;s interim capital and Yemen&#039;s aid hub, could be the next front line.",
+     "image": ""
+    },
+    {
+     "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+     "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:00:11+00:00",
+     "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patchesPrescriptions for menopause hormone treatments have increased by 141",
+     "image": "https://i.guim.co.uk/img/media/f6aff90d08ae354aa3712143208fd0a6c2ae7502/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=b1531121f2b26515dd870088d2ae0c76"
+    },
+    {
+     "title": "Mamdani makes strides on criminal justice efforts \u2013 after criticism from the left",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:00:10+00:00",
+     "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unitWhen New York City\u2019s mayor, Zohran Mamdani, unveiled a plan to close t",
+     "image": "https://i.guim.co.uk/img/media/68b5650dbdfe08fa45759dbea40294cbae273160/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c0999b0381b5e05f1308a9cc79147fa2"
+    },
+    {
+     "title": "Flames rise from burning ship near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T12:55:00+00:00",
+     "summary": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
+     "image": ""
+    },
     {
      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
@@ -12,6 +60,14 @@
      "published": "2026-11-29T12:51:56+00:00",
      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+     "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T12:50:44+00:00",
+     "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+     "image": ""
     },
     {
      "title": "\ud83d\udd34 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
@@ -60,69 +116,61 @@
      "published": "2026-11-29T12:15:56+00:00",
      "summary": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's air",
      "image": "https://s.france24.com/media/display/55554cc2-ebee-11f1-9172-f9cf020caef6/w:1024/p:16x9/2026-11-28T222305Z-450719489-RC29XOAGFOI9-RTRMADP-3-CALIFORNIA-EARTHQUAKE.jpg"
-    },
-    {
-     "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T12:15:03+00:00",
-     "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
-     "image": ""
-    },
-    {
-     "title": "Did Iran use Musk\u2019s Starlink in attacks against US forces?",
-     "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T12:05:31+00:00",
-     "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
-     "image": ""
-    },
-    {
-     "title": "Labour consider charging licence fee to Netflix viewers, reports say \u2013 as it happened",
-     "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:02:57+00:00",
-     "summary": "Subscribers to streaming services may have to pay \u00a3180 annual fee in Labour bid to boost BBC financesI\u2019ll wrap up the blog there for now:Users of streaming services like Netflix, A",
-     "image": "https://i.guim.co.uk/img/media/3a8dc8b18745c4dea36521fcb73d02b8f957bd98/334_0_2662_2129/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=85d398cf981e02ecdacb2f0fce199d3b"
-    },
-    {
-     "title": "Top Maga figures lead new rightwing group seeking recruits for \u2018cold civil war\u2019",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:00:09+00:00",
-     "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plotA new political nonprofit that aims ",
-     "image": "https://i.guim.co.uk/img/media/d1711a567f4bdf9880302af790838787e312039b/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=9d12ca6ad8095b6eac373e7312ac0c30"
-    },
-    {
-     "title": "Are Britain\u2019s railways becoming less safe?",
-     "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:00:08+00:00",
-     "summary": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are \u2018lots of things that keep me awake\u2019One remarkable feat of transport systems is making p",
-     "image": "https://i.guim.co.uk/img/media/505984d537cc479b89e16a64c6e886399c803d85/900_294_4505_3604/master/4505.jpg?width=140&quality=85&auto=format&fit=max&s=0c272c63dfa39d8769bc87519e35b3e0"
-    },
-    {
-     "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-     "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-     "source": "France 24",
-     "published": "2026-11-29T11:54:58+00:00",
-     "summary": "Isabelle Defourny, President of MSF France, is live from Paris.",
-     "image": "https://s.france24.com/media/display/2df31b12-ebeb-11f1-8167-77d069279b82/w:1024/p:16x9/EN-20261128-210153-211404-CS.jpg"
-    },
-    {
-     "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
-     "url": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
-     "source": "France 24",
-     "published": "2026-11-29T11:50:40+00:00",
-     "summary": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of",
-     "image": "https://s.france24.com/media/display/634a53b4-ebf2-11f1-88d0-f9cf020caef6/w:1024/p:16x9/2026-11-28T202717Z-1006419767-RC20XOA5EQ00-RTRMADP-3-ALBANIA-PROTESTS.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T12:59:21.273943+00:00",
+   "fetched_at": "2026-11-29T13:29:25.547071+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Sudan\u2019s disappeared: Displacement and detentions tear families apart",
+     "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:14:03+00:00",
+     "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+     "image": ""
+    },
+    {
+     "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:12:25+00:00",
+     "summary": "Aden, the government&#039;s interim capital and Yemen&#039;s aid hub, could be the next front line.",
+     "image": ""
+    },
+    {
+     "title": "Do not forget the Ukraine War at sea",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tYnp5S2pCNFhxTU9OSy12Q3E4RWdNNFE3YUVMdnZsd2NwNXB1cWdzMHlHX01nZDhKZDUyRW9INHRiQ0xMSUlibTJyTmFlSUt6anBINDUzRUdxSTVnYXNIanlZRVdkYnR2N2lMSlVxQUJjMVg4Nnc?oc=5",
+     "source": "Asia Times",
+     "published": "2026-11-29T13:10:31+00:00",
+     "summary": "Do not forget the Ukraine War at sea&nbsp;&nbsp;Asia Times",
+     "image": ""
+    },
+    {
+     "title": "How Russia recruits African soldiers for its war in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1VGQndLUVpJbFhTQUNzY2RBQ19Xc0E5SE1mdUZ1MmtEQVNabFI0Um5VSEdhRkY0TkpDQy1hYlVJV2FXdG5yQU5IQUlIemR2MzJ4RUQySWNGMjRqdWhKbU1KSUg2MHJfNVZHNGlkUzlfT3hNN0tsWkwwOXNWbDNqcUFvMk1jaE5OcnJ5YWZ2a04wQQ?oc=5",
+     "source": "The Kyiv Independent",
+     "published": "2026-11-29T13:01:20+00:00",
+     "summary": "How Russia recruits African soldiers for its war in Ukraine&nbsp;&nbsp;The Kyiv Independent",
+     "image": ""
+    },
+    {
+     "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SktMZldSdDM4SzlDMEJFTDdja1VvYUZxM2tEX0J4TzVoWUt1SWx4dHNDVDBTdzRZM3RHbHN1VlIzbUpRUEZPcWFxN09hd1pyTzhVRXVDVkJPN2ZSWl9RNUlLTG9BSlJjUGIyNmtqQi04RjRyYVZzSnQzb0d0ZVU?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-29T13:00:55+00:00",
+     "summary": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+     "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:00:11+00:00",
+     "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patchesPrescriptions for menopause hormone treatments have increased by 141",
+     "image": "https://i.guim.co.uk/img/media/f6aff90d08ae354aa3712143208fd0a6c2ae7502/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=b1531121f2b26515dd870088d2ae0c76"
+    },
     {
      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
@@ -130,6 +178,14 @@
      "published": "2026-11-29T12:51:56+00:00",
      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+     "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T12:50:44+00:00",
+     "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+     "image": ""
     },
     {
      "title": "\ud83d\udd34 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
@@ -162,91 +218,67 @@
      "published": "2026-11-29T12:03:42+00:00",
      "summary": "Zelenskyy says Ukraine ready for ceasefire along current front line&nbsp;&nbsp;Anadolu Ajans\u0131",
      "image": ""
-    },
-    {
-     "title": "Top Maga figures lead new rightwing group seeking recruits for \u2018cold civil war\u2019",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:00:09+00:00",
-     "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plotA new political nonprofit that aims ",
-     "image": "https://i.guim.co.uk/img/media/d1711a567f4bdf9880302af790838787e312039b/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=9d12ca6ad8095b6eac373e7312ac0c30"
-    },
-    {
-     "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-     "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-     "source": "France 24",
-     "published": "2026-11-29T11:54:58+00:00",
-     "summary": "Isabelle Defourny, President of MSF France, is live from Paris.",
-     "image": "https://s.france24.com/media/display/2df31b12-ebeb-11f1-8167-77d069279b82/w:1024/p:16x9/EN-20261128-210153-211404-CS.jpg"
-    },
-    {
-     "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
-     "url": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
-     "source": "France 24",
-     "published": "2026-11-29T11:50:40+00:00",
-     "summary": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of",
-     "image": "https://s.france24.com/media/display/634a53b4-ebf2-11f1-88d0-f9cf020caef6/w:1024/p:16x9/2026-11-28T202717Z-1006419767-RC20XOA5EQ00-RTRMADP-3-ALBANIA-PROTESTS.jpg"
-    },
-    {
-     "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-     "source": "NPR",
-     "published": "2026-11-29T11:46:08+00:00",
-     "summary": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
-     "image": ""
-    },
-    {
-     "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T11:44:09+00:00",
-     "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar\u2019s balloon festival.",
-     "image": ""
-    },
-    {
-     "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-     "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T11:37:11+00:00",
-     "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
-     "image": ""
-    },
-    {
-     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-     "source": "NPR",
-     "published": "2026-11-29T11:29:44+00:00",
-     "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T12:59:21.273945+00:00",
+   "fetched_at": "2026-11-29T13:29:25.547073+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:16:20+00:00",
+     "summary": "Bank analysis suggests two elements of Andy Burnham\u2019s deal will add 0.16% to GDP by 2040, compared with government claim of 0.34%Andy Burnham\u2019s EU reset deal is likely to generate ",
+     "image": "https://i.guim.co.uk/img/media/0ae78da3f33c6ccfb2b214f6b786ad036a929db0/1241_0_6544_5235/master/6544.jpg?width=140&quality=85&auto=format&fit=max&s=7156a1e83fb105d1ae51147546fb30b1"
+    },
+    {
+     "title": "Official Commonwealth Election Commission Statement Regarding the Precinct 1A and 1B Runoff Election Ballot Tabulation Procedures",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMHZCa1QyUmpTS2hoenhwb2s0RWZBVmdfVkw3Y1d4RjcwaGlPemF2eEt2WURJTWtqS2xKMWptczI0ZG8yMnRMSDZQX3hHNmRXMFljdVpZR19Yb0JUR2JXWjF0Yld5aEVNb21mVVE4WGdpanhUcDU4eHBTekdOTmxhVDlQb2JMMjZMQlpabENaRDAyR29LSm1DTU5qcmp4SGRkZno5V3FDcl9qaVRvdFdHTjZKMWppdXhKWXRjdnVXZ1phTVJ4dkltZTVjdTc5alVsSENQbGczNWxBeTFpckJ5Tk1hUUFnRnUtR3BSaEFwZEJsakxCUzdJX1MySFQ?oc=5",
+     "source": "Marianas Press",
+     "published": "2026-11-29T13:11:09+00:00",
+     "summary": "Official Commonwealth Election Commission Statement Regarding the Precinct 1A and 1B Runoff Election Ballot Tabulation Procedures&nbsp;&nbsp;Marianas Press",
+     "image": ""
+    },
+    {
+     "title": "Spanish voter turnout at 45.5% so far - higher than in 2023 election",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbHAzdEM3V0FPOEVGTlFfVTZOUTNaY3U1OU9jelNmai1WQVg3SW1WcWNINkNCMjUtOUtBajl6cjd5MHdfZkQyNHRWWk5vNW9sa0xpTktWcmZtenZkT0tJSm9YQUxCeHFZc21LQUtPUmcwS1N6TTZLcllCQXN0Q0hRbGNpOFRIeDJyMm90dVhCNEtPWlE1MF9YbUllY21aVTR2VU1iS2lGN2FoMDl4TG15eGFNMUwyU3EyX3ZOcXZ5emZQNUFUQ2FiUkNQRF9PLXY0?oc=5",
+     "source": "TradingView",
+     "published": "2026-11-29T13:07:11+00:00",
+     "summary": "Spanish voter turnout at 45.5% so far - higher than in 2023 election&nbsp;&nbsp;TradingView",
+     "image": ""
+    },
+    {
+     "title": "What Spain\u2019s election made me think about voting in America",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTVNcnU0R0pXNFZ4cHZLeDNtTE5jUVNLSDc2dk5ENlNQRnh5OEJDYXdkbk9XU1dRWWFmNmQxcHhrQTR5dHBuWW12Um5zOXhDS29TU1FYVWxvSFBNOTVnYzNWaGNBTGV3TEtaTEpLMkI0ZExrZ1RVZ3hOV0k3OWtiRnBxRlVnZjBBc09ya0JDaWt3WV9ZdzJBYTROWG13WXhvZldz?oc=5",
+     "source": "LarryInFishers",
+     "published": "2026-11-29T13:02:12+00:00",
+     "summary": "What Spain\u2019s election made me think about voting in America&nbsp;&nbsp;LarryInFishers",
+     "image": ""
+    },
+    {
+     "title": "This Colorado Republican sees himself as \u2018low drama\u2019 and hard-working. It might have saved his job",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVhONU53V3JvRUZhN2lobl8yRm9TQnBfM1cybGw0RlFacEV0WExMMTNLU1V0U2kyMWoyWTFWQzhzVXRPLUlBOFlPaUZLSzRKWmxmRnhERHhiWFJoeFBqNHFGYm1faWR4cVMtTTRGZmNJeXlKeFlQcnJpbDJ4ZU5OcV9JNklrdWg2WXBxZ3gwSlRvMF9XWjJWcjRLcFI1aVpUWThFVFc2NVlWXzFrRzhSdXlVY2c5RUlpd0hnTU90aFJuczJDUTlLVzh3?oc=5",
+     "source": "WTOP News",
+     "published": "2026-11-29T12:59:39+00:00",
+     "summary": "This Colorado Republican sees himself as \u2018low drama\u2019 and hard-working. It might have saved his job&nbsp;&nbsp;WTOP News",
+     "image": ""
+    },
+    {
+     "title": "Spain\u2019s leftist leader Pedro S\u00e1nchez faced down Trump. Now he faces a battle for survival.",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVFGeUJsSnZwV3N4OUlVc29MM3NZSUdLTmZURWFTOFV4ZTcwY0FtRGlXRVZGaUNlVXRwbUx3R0RTSmJtd003S1ZucVlncExTUHdBVFhTMDF1ZUhjZG9XeHpFdHdWQ2VjNFUxMHhocXZFZjNDTnVYQWEtUkkzeWNYODFHWmUtU3VFcXJ0MVVMbHI1aEw4WHc?oc=5",
+     "source": "NBC News",
+     "published": "2026-11-29T12:59:06+00:00",
+     "summary": "Spain\u2019s leftist leader Pedro S\u00e1nchez faced down Trump. Now he faces a battle for survival.&nbsp;&nbsp;NBC News",
+     "image": ""
+    },
     {
      "title": "Islamophobia lost this election. Texas voters need to keep rejecting it",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczBwbFl3M2tOZjl0bFFYOWkteHRVX2ZpUk5HN0VIbl9SeWJ0RDJiUlZaaThEY2Y3Z2p6dEFqV2FsQUFsYjJ6S3VIdEQxWmNBMWFJRTJVZTJiTW5BcGFiNlBzUERJMl9uclp2WFBUYjZ0dEx4c2RCV0ZEU3VKaHh0V2dkazY4bS1FQzhZZXdqa2kwRERNWDRtbDB3?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-11-29T12:49:44+00:00",
      "summary": "Islamophobia lost this election. Texas voters need to keep rejecting it&nbsp;&nbsp;San Antonio Express-News",
-     "image": ""
-    },
-    {
-     "title": "APTOPIX Spain Election",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTVVxZzd6YTlablU0U3g1anFpX0VLUjdyd2pRSWR5YmdQRE1XRy1xcjhNUEg4ckRQcXV5V3JjTnU4X1hZQ3IxVlNMdU1HTHhLQ2FZY3NmMzUzMFVEbW8tSFhQUGhKWDBWT1V3QTA0QnpLWEt0RUdYLTZkYjNWRFF1RVJHdGR1VExoLUJlTUd5Z0tsVTM0aXRoRmdxanFTc2VtUWlGZTFpS2RSZldfcWxUN1Juaw?oc=5",
-     "source": "chronicleonline.com",
-     "published": "2026-11-29T12:46:52+00:00",
-     "summary": "APTOPIX Spain Election&nbsp;&nbsp;chronicleonline.com",
-     "image": ""
-    },
-    {
-     "title": "Spain Holds Snap General Election As Pedro S\u00e1nchez Seeks To Keep PSOE In Power: 19 outlets compared",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUjZHaDFpdXdwVzhONV9lWG5oX1ZDYlVYWElTMExCREJiVG4zSDJpMmNyY01XQWthREhhTTlObVh4eXotTWp4NlZhNjVudFFSdGp0cU1uLTUyamUtZElnV2Vic2J3RDhqSFJxbUMwZEtsc3VqdXY1RkJQMTE0aVpUZ0U3NXRId1pzU1hMaENOTlhoUElDOEJELVZnR0xacFF2OFFyZE9QNkpDcHpLREVSS29kYlFnREJnWk1JVTkwSF9jWUlnNmxTQ05yOA?oc=5",
-     "source": "NewsCord",
-     "published": "2026-11-29T12:38:52+00:00",
-     "summary": "Spain Holds Snap General Election As Pedro S\u00e1nchez Seeks To Keep PSOE In Power: 19 outlets compared&nbsp;&nbsp;NewsCord",
      "image": ""
     },
     {
@@ -288,45 +320,21 @@
      "published": "2026-11-29T12:25:00+00:00",
      "summary": "2026 ELECTIONS Business groups urge post-election unity, energy policy shift&nbsp;&nbsp;Focus Taiwan",
      "image": ""
-    },
-    {
-     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:23:02+00:00",
-     "summary": "Likud leader Netanyahu, who is fighting for political survival, has offered to rotate top job with main rivalGadi Eisenkot has met Benjamin Netanyahu, who is fighting for his polit",
-     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970"
-    },
-    {
-     "title": "Israel\u2019s Netanyahu and rival Eisenkot hold talks to try and break election deadlock",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdGQyaC1qc3VycHdGMUtidVZHblZycUpBbXhtaDRwRVd3ZmU1bVR2Rnl5OTZGcVd2aE9XOXJ0YndEWFI3dm9WLUdmUzNGbkYtbUkyUW9JSmZ0SXpSWGtsY29iRGU2dVc4cmdwY0NKaGRDMmlVa3lIY1NTQVlrR3BfZlQtNjlPSDE0NmszUTY1NFowUjR0SWpuWktNTUhURjhHNk8wMC1DRTBnUkNRM1UtNUEtdE84M2psdS05dVhBUmZqd2wtaE1SbjJ0UzhWQ3R1cDJ1dnJ1cnRzdHlxQTdRR3k3M3ZLbWdMTFNTSnV1WGxLY3lzNHU1RnAxOUFSVEVULXBsZjM0b0pEWnFkMDQ0RlB3?oc=5",
-     "source": "AppleValleyNewsNow.com",
-     "published": "2026-11-29T12:21:25+00:00",
-     "summary": "Israel\u2019s Netanyahu and rival Eisenkot hold talks to try and break election deadlock&nbsp;&nbsp;AppleValleyNewsNow.com",
-     "image": ""
-    },
-    {
-     "title": "2026 ELECTIONS KMT chair Cheng calls off U.K. visit after election setbacks",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tMmIxTUstT0N0dWNGaTN6OTlxZ3IwTFR5TjRCVkVDX21jbk1ieHEwcUgtREVEbmRidkJidDItT3dsTFR4dk9QRFhtSGk2ZzlwdmRoakNTWQ?oc=5",
-     "source": "Focus Taiwan",
-     "published": "2026-11-29T12:20:00+00:00",
-     "summary": "2026 ELECTIONS KMT chair Cheng calls off U.K. visit after election setbacks&nbsp;&nbsp;Focus Taiwan",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s bellwether election will have big repercussions \u2013 for Europe and the world",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:19:00+00:00",
-     "summary": "Spain\u2019s bellwether election will have big repercussions \u2013 for Europe and the world&nbsp;&nbsp;The Guardian",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T12:59:21.273947+00:00",
+   "fetched_at": "2026-11-29T13:29:25.547075+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+     "source": "The Guardian",
+     "published": "2026-11-29T13:16:20+00:00",
+     "summary": "Bank analysis suggests two elements of Andy Burnham\u2019s deal will add 0.16% to GDP by 2040, compared with government claim of 0.34%Andy Burnham\u2019s EU reset deal is likely to generate ",
+     "image": "https://i.guim.co.uk/img/media/0ae78da3f33c6ccfb2b214f6b786ad036a929db0/1241_0_6544_5235/master/6544.jpg?width=140&quality=85&auto=format&fit=max&s=7156a1e83fb105d1ae51147546fb30b1"
+    },
     {
      "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
      "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
