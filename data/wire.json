@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T21:30:43.987089+00:00",
+ "generated_at": "2026-11-29T21:30:56.631886+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T21:30:43.987057+00:00",
+   "fetched_at": "2026-11-29T21:30:56.631854+00:00",
    "stale": false,
    "items": [
     {
@@ -28,14 +28,6 @@
      "published": "2026-11-29T21:15:54+00:00",
      "summary": "Israel\u2019s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
-    },
-    {
-     "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US",
-     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T21:14:23+00:00",
-     "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-     "image": ""
     },
     {
      "title": "Egypt football fans pay tribute to victims of road tragedy",
@@ -116,11 +108,19 @@
      "published": "2026-11-29T20:17:47+00:00",
      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
      "image": ""
+    },
+    {
+     "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T20:16:24+00:00",
+     "summary": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T21:30:43.987073+00:00",
+   "fetched_at": "2026-11-29T21:30:56.631869+00:00",
    "stale": false,
    "items": [
     {
@@ -138,14 +138,6 @@
      "published": "2026-11-29T21:15:54+00:00",
      "summary": "Israel\u2019s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg"
-    },
-    {
-     "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US",
-     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T21:14:23+00:00",
-     "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-     "image": ""
     },
     {
      "title": "Sweden\u2019s outgoing PM moves closer to securing second term",
@@ -218,11 +210,19 @@
      "published": "2026-11-29T19:25:47+00:00",
      "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers\u2019 titles but declines to say whenDowning Street has said it will bring forward legislation to str",
      "image": "https://i.guim.co.uk/img/media/de8fee41d0c0d6dc3756805716cd316e9bc2b4df/204_19_1626_1301/master/1626.jpg?width=140&quality=85&auto=format&fit=max&s=b63c0a2874f7d254f8edfeaaa618f416"
+    },
+    {
+     "title": "Saudi-led coalition urges Houthis to return to negotiations",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T19:14:13+00:00",
+     "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen\u2019s war could end \u201ctomorrow\u201d if the Houthis return to talks.",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T21:30:43.987078+00:00",
+   "fetched_at": "2026-11-29T21:30:56.631871+00:00",
    "stale": false,
    "items": [
     {
@@ -324,7 +324,7 @@
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T21:30:43.987080+00:00",
+   "fetched_at": "2026-11-29T21:30:56.631873+00:00",
    "stale": false,
    "items": [
     {
