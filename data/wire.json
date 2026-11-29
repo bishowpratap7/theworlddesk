@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-29T05:28:01.600264+00:00",
+ "generated_at": "2026-11-29T05:58:05.452601+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T05:28:01.600236+00:00",
+   "fetched_at": "2026-11-29T05:58:05.452572+00:00",
    "stale": false,
    "items": [
     {
      "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T05:17:43+00:00",
+     "published": "2026-11-29T05:37:39+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
      "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
     },
@@ -120,7 +120,7 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T05:28:01.600250+00:00",
+   "fetched_at": "2026-11-29T05:58:05.452585+00:00",
    "stale": false,
    "items": [
     {
@@ -204,11 +204,11 @@
      "image": ""
     },
     {
-     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+     "title": "Iran war live: Iran says US drone struck boat as fighting rages in Yemen",
      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-29T00:00:47+00:00",
-     "summary": "Iran&#039;s navy says an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+     "summary": "Iran&#039;s army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
      "image": ""
     },
     {
@@ -222,30 +222,22 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T05:28:01.600253+00:00",
+   "fetched_at": "2026-11-29T05:58:05.452588+00:00",
    "stale": false,
    "items": [
     {
      "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T05:17:43+00:00",
+     "published": "2026-11-29T05:37:39+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
      "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
-    },
-    {
-     "title": "Pauline Hanson claims she now has both sides running scared",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmdISzNMdFpPb1g5TDN4NXVTamd2SFJuZ0daZ2dVV1h6QVRjUllfNWxWQ0w4WU5lLTMwdWtKZWhfaEx1RHNpR3d2WDRIQ1JELWJrVXhCTGZYaFNuZnhRaWZLUVpVcWNyUDE4Q0tlQnBjZFUxQlZMT1pTTGRVREFNNGZXbGUyN3RTMkxQSTg0TV96eFprdmpaM1VnY1NHenpOU3E0TmJYN1BXeEt3TDJrcG41VnlxN0lR?oc=5",
-     "source": "AFR",
-     "published": "2026-11-29T05:16:25+00:00",
-     "summary": "Pauline Hanson claims she now has both sides running scared&nbsp;&nbsp;AFR",
-     "image": ""
     },
     {
      "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVVhbnRaUjRJRTBGa3hHNFRhTk9XSXhnMkRGbGdVWmFFQ3BSUmJtNWxQek1mSGlySnF2ekxWRC1GTnNNMWgwTGo2eVhPdzcybWhuWmVXWXNpNnZuNjJycWRCUlRTel9PT3ZubVdVOXF1dU45M1NGU25KdDJJLU1ENW9PQlYwWm40R2lnTXJLbmtVUlExQWlmMkRwVnlyMi1KUTJjUXBrOEVnY2wtVkhIaWRlTE1KQzFFSjVIS3AxaTBodC1ndG5PSXFaNndqLTlFZ2pQR2ZMdHZURUk?oc=5",
      "source": "The Washington Post",
-     "published": "2026-11-29T05:15:57+00:00",
+     "published": "2026-11-29T05:27:55+00:00",
      "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;The Washington Post",
      "image": ""
     },
@@ -258,27 +250,11 @@
      "image": ""
     },
     {
-     "title": "Spain\u2019s Far Right Could Break Through in Elections on Sunday: What to Know",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUpLUVlEa0pZYW5rNHBuOWhSSV9QeThZSzU1VXVwWHh2cWI3ODdocU50MXR4alhVdVlRczRQc2hlbGFQc0FOVTVUOUIzbGdiVkpOSk1DOUlmb1QyV3NqZkxHejRhaEJEb3ZfcXNwb01DeWY4eDVmYkhrcWNNRXZTbndkX2cwR1U?oc=5",
-     "source": "The New York Times",
-     "published": "2026-11-29T05:01:05+00:00",
-     "summary": "Spain\u2019s Far Right Could Break Through in Elections on Sunday: What to Know&nbsp;&nbsp;The New York Times",
-     "image": ""
-    },
-    {
      "title": "The 50 most memorable photos from Michigan's 2026 election | Insider",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnR3TEVnX0ZIc0xJVzVwM19XWURhWWh2eEp6czdXWXREQzNSVVBSWlBGdUJ0Z0RfZzVBdTFpUDk0NGs2QjIycFJSN01IT05jamZNNmc1Skg4cVlWUlkzNk9hOEEyUFlBSEpFU19iclNxTzlsMmpScUxlZFVucF9ka3g1anhtMFlmYWg3Z1Buc2pGODdGZGdNSHJFNkJtQUQwdUx3T1FJNHNsdmtTdkl4MmNWbFQwVGxPVVhtTV9BR1N6NFZUNHZDQWtvN29jaGo4VGZLYU9ZdksyS3JyTWs1czlfY2JLYkkwNmtWVGJUeC1VV0swVWxHV1lEalVfY3M?oc=5",
      "source": "The Detroit News",
      "published": "2026-11-29T05:01:00+00:00",
      "summary": "The 50 most memorable photos from Michigan's 2026 election | Insider&nbsp;&nbsp;The Detroit News",
-     "image": ""
-    },
-    {
-     "title": "50 memorable moments from Michigan's 2026 midterm election",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWE5UclJqN0U0d2lVTW55NXBpbWNlLTlnS1Myb2c2V0ZteGVlbUlMWWd0eEpWUDBQVjM1T3I0Rm9lOE9xWnBvWTZwWEV4MGhWUnBEYmNWcU05VmFEOGlUa0VVUXAtdERrZzJ4bms2ZC1zenladGVWdVBwcjF2OHFjUUlsN1JINkNBVjJpZnFaTlBKaUFjV05tQ3RsUzYwU2tUakNWdEZJQzhqRGY3cHhURHFn?oc=5",
-     "source": "The Detroit News",
-     "published": "2026-11-29T05:01:00+00:00",
-     "summary": "50 memorable moments from Michigan's 2026 midterm election&nbsp;&nbsp;The Detroit News",
      "image": ""
     },
     {
@@ -306,6 +282,14 @@
      "image": ""
     },
     {
+     "title": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHVMYlhrakJHaFU4cDBaTWRtNl9Zd1M2V0lZd0ZBdXBWdnUtN1BtUlhVMlNvbS03aGYtbGNQU3pRMkpaWTkxVVVKVlRsek16X25xTkpQSXJYWVpISUFTVEZvTXUtTWlFQWtKdklxZjEtdy1Xc2lpS3NiNHhoQ2xuMWphUFFtUGNzZUpyV0FzbXJwbG5uOWYyOGxEVmx1T2E2UlR5ZnZSZEZMZndhM1JteDE4Uk0xZTR2VWc?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-29T04:47:00+00:00",
+     "summary": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
      "title": "Eight European countries call on Palestinian Authority to hold elections",
      "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
      "source": "Al Jazeera",
@@ -320,11 +304,27 @@
      "published": "2026-11-29T04:39:00+00:00",
      "summary": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong&nbsp;&nbsp;Reuters",
      "image": ""
+    },
+    {
+     "title": "Spain goes to the polls in its most consequential election in decades",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHlfYkFIUmR5ZFlqaGtxMld6c3Q3enFMbzdpSGdGQi1icE4teEhfdGxtcDllVUZ6ZWc1anNFd2JqUTE2ejk3NlZpQ1l0UzNsbVlnaE44c1pWX2RSZ240RXZxLTVWWHppNVV1N29ZR0UyREhUVGJZZ254R1RkXzNveXhlcDBNYmRSRHlIQWRTQWlSRTR1NWJDdFF1b08tbFRPeEpad2tramotNWwyamZqNEZ1ZERIWlVIN1HSAc4BQVVfeXFMTTlNeXY0alJTYjZ0WmRNRkZDLUhkUy1YNGNTV0h6X1BQTkdhYnBRNnRTMlRfeE9ydEZtR0tjcHVZRkdmM3hPbmZhdXhUdjFYa2xuOTZrb05xVWVtQW5rcDZlTElJdkJzOXVnamxoX3E5TFFFRzVUY1dqclZvc2sxM0VZam5ad0tRdXJKNnY3dkRpX014dTBRVG5mcUxSTXF3c01OR0V5YXNLck5TNjk1bENjSzdFaVM1N0ZsZThjTEFMdTFtZU5aS1ZtcmxERGc?oc=5",
+     "source": "EL PA\u00cdS English",
+     "published": "2026-11-29T04:35:00+00:00",
+     "summary": "Spain goes to the polls in its most consequential election in decades&nbsp;&nbsp;EL PA\u00cdS English",
+     "image": ""
+    },
+    {
+     "title": "Spain's Early Election Risks Far-Right Government After 51 Years",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQajdEN0MwLTNtaGpOLVFmd2lVd0R1cG95bXBYUnZNcGh2WWxRX2FVOS10YUwtcXZJZXg3Vkl1bE40Y3MwMUY2Y0tEOFJYSnB2TWZUdWZ4eGs3U2cyeldEc25NWWEwNklYYkFaTDFLRXBlSmtIQjhPeUtJTDJVam9vM09yNS0?oc=5",
+     "source": "\uc870\uc120\uc77c\ubcf4",
+     "published": "2026-11-29T04:31:08+00:00",
+     "summary": "Spain's Early Election Risks Far-Right Government After 51 Years&nbsp;&nbsp;\uc870\uc120\uc77c\ubcf4",
+     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T05:28:01.600256+00:00",
+   "fetched_at": "2026-11-29T05:58:05.452591+00:00",
    "stale": false,
    "items": [
     {
