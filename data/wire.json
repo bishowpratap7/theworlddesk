@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T07:28:26.074319+00:00",
+ "generated_at": "2026-11-29T07:58:29.858558+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T07:28:26.074293+00:00",
+   "fetched_at": "2026-11-29T07:58:29.858527+00:00",
    "stale": false,
    "items": [
     {
@@ -70,7 +70,7 @@
      "image": ""
     },
     {
-     "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
+     "title": "Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019 \u2013 as it happened",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
      "published": "2026-11-29T06:39:26+00:00",
@@ -120,9 +120,17 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T07:28:26.074306+00:00",
+   "fetched_at": "2026-11-29T07:58:29.858540+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Ukraine is ready to declare a ceasefire along the current front line and move on to negotiations \u2014 Zelenskyy",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQW5ZRE03Nm8xb1ZBYkRpVXpxYU9YWHRGcTBGc0JTd2tJZV9Zc2hHZXYwems5ZklxQU11LTZiM0htY1REWGZNMmdMakZzUU9wMmpIMHpXeHJMZjBCdEtlNWhwczdoWWxlQ3dFVURqYVBjUHRuZk1pXzNMWk1NZjFBNlNDRFMwWkF3UmlrbGNEazE2bEZX?oc=5",
+     "source": "UkrMedia News",
+     "published": "2026-11-29T07:36:09+00:00",
+     "summary": "Ukraine is ready to declare a ceasefire along the current front line and move on to negotiations \u2014 Zelenskyy&nbsp;&nbsp;UkrMedia News",
+     "image": ""
+    },
     {
      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
@@ -130,6 +138,14 @@
      "published": "2026-11-29T07:19:21+00:00",
      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Russia loses another 2,479 soldiers in war against Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUdtMTJjckkxRjF3SlY0OHljd1I5SURCQjNKTFlfMmxCSFBaaXhsenFtMlAyeFVjWnR4NHBZSjBPR1J0T2tlanNqdDhhMVRSYm1nX1RIT01kbXg3M2pLT0hHWERmWDFsUS1lNTd5ZmRKQkZvQjZQVGlKcVJVVXZ3SmVHWTJoS2R1bmdFWDQ4RGhlRjdTcTF3cjF2SWRCbS1RckpIblI3VWNmbWPSAbABQVVfeXFMTV9RQTdMZ09MT2tyeGlXaVQ4QmdocWxiS29kcTZVc0czM2d6djJVemFQSHVDb1JVSmFTVkRMU2g5bGpOTXdxdkZGaUh6eE96bnNBcEZNdWlQeHRrOWlxMFh6RGZHcFBtU2xkWXp4enBuZUhYZTNjRzdLVjIxVVl4NGFtRV9UOGpuUjJidTFHZWl6aGt1azFiOEUtRFhCblo2YmoxSjlGSm1maHpUMWc2TTA?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-11-29T07:09:00+00:00",
+     "summary": "Russia loses another 2,479 soldiers in war against Ukraine&nbsp;&nbsp;Ukrinform",
+     "image": ""
     },
     {
      "title": "Teachers\u2019 pensions stopped as transfer to new administrator unleashes chaos",
@@ -172,14 +188,6 @@
      "image": ""
     },
     {
-     "title": "Russia gains an edge? How Elon Musk's Starlink's is complicating Ukraine's drone war",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZURTNDdNMm42WkJWX05sQVkwNmpiUk5WZllfR2NLdklOZjdZa2R5RlNsbE51aG01T2duZkpxSFN5X0UybDlrVlhra3FXN2VDSFZ0VWJ1eVM2dDducjdFLS1DWHFTZnhxQzRsemE0MUVVWjZuOTAwNE1GaHpldzlfaDFXUktfM3Nnb1MyNVlfQXZ3UGVCSWo0NXNSQUVBYllmVWtDRjJINk5sVnVZRG83WTNvT1drX05oUUpVcE5ycGoxbVNOLXhFblpoaEVFMkIxblhtWW4weVYzY1E1M0RxN20ydEl2VnVVRkY40gHwAUFVX3lxTE1QUU4tdmFCYU1HNktFaDRveFVaVGVHT1l1M19uSWpmY1A3UDE3TVZlaXBVa2RZRHFFV3k0MDdfUDBtTDBKTnVpZHhielZBSGFZU1lBYmFCbGx1T1k5S3BqWmRkYzZtMnRJdEhqc2M0YUdMZ3luRHJ4RzJJR2hpclVyVDViVmoxYklrdGl6TU8xQkdQbjZNeDBhY2F6MlQ2Zkx4cGpicXd6Q2tfVmItZkVMSVBxQnpZM0I0ZWxJT3hmVDV2LUpueE5mcnJtaVdKSkNveVBheUlxWjVhVU5ldzFiRnJxTC1sVWM3TzZsMjN5Ug?oc=5",
-     "source": "The Times of India",
-     "published": "2026-11-29T04:37:00+00:00",
-     "summary": "Russia gains an edge? How Elon Musk's Starlink's is complicating Ukraine's drone war&nbsp;&nbsp;The Times of India",
-     "image": ""
-    },
-    {
      "title": "Rodrigo Duterte\u2019s ICC trial to begin with former Philippine president facing crimes against humanity charges",
      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
      "source": "The Guardian",
@@ -210,21 +218,29 @@
      "published": "2026-11-29T03:07:13+00:00",
      "summary": "A proposal from Israel\u2019s caretaker prime minister Netanyahu to share Israel\u2019s premiership with Gadi Eisenkot.",
      "image": ""
-    },
-    {
-     "title": "Where\u2019s the Guernica of the Ukraine war?",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBubjRvZFNSVDZWMUtqRUlsdzdCeVMwUThzaVM0S05hNVlncndNd0xROTdUWmNBb0h2UlJIQUlSRVRUMlFhMjFOcWFaUlpHQ3RwektiSmRtZWtLdHY2WDBnZ0VVX3Y0U1hhdzR4ZXVLTlktcUQyMUZmcg?oc=5",
-     "source": "The Spectator",
-     "published": "2026-11-29T02:48:54+00:00",
-     "summary": "Where\u2019s the Guernica of the Ukraine war?&nbsp;&nbsp;The Spectator",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T07:28:26.074309+00:00",
+   "fetched_at": "2026-11-29T07:58:29.858543+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Iran\u2019s Thalassemia Association: 600 Patients Have Died Due to Medicine Sanctions",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEZmWlBBLTZPWFJlRmxJM1NQbXoyN0hPTzBBSHhBRldzSG5MRmRSaUV5eTdXMi11TFo5SmVxX3B5WTl4dVJxWXY1WWpyc0VBcE5CeEZmVHdlZW9JaVhxWmFnUjJqX280SllwRC1oalpKa0tRcEF0US1SQ3dHTlZrcHBvUTdEeURwdWRJNHNOQWxtV0pKU3Z2cFQxV1Y1OHM?oc=5",
+     "source": "WANA News Agency",
+     "published": "2026-11-29T07:47:39+00:00",
+     "summary": "Iran\u2019s Thalassemia Association: 600 Patients Have Died Due to Medicine Sanctions&nbsp;&nbsp;WANA News Agency",
+     "image": ""
+    },
+    {
+     "title": "General snap election in Spain",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFFuY29PaXlRUTBad25KcWlTbUlYZ3ctV2ZxU080RXY3VHNNUFM1QjRaRzRsWG5mTFVqYTFDdGlmejJaX0t3U0RrbUZTUVJNQVlqUGM0ZG9OUmI0TXhrR19Ca2pnUmFIcGZVcEVoRUlDNTBLbGc4Y3QtUTU4MkJMYjF6OEhSdUVfdFZvakV3U3BBdWQtMHZLOTIxREtyMjNfMVlfeTZaTWRtdjhrb3kzR0F3c09MaTNDS1BpRWdtS0pXamN0SXIw?oc=5",
+     "source": "The Lufkin Daily News",
+     "published": "2026-11-29T07:15:07+00:00",
+     "summary": "General snap election in Spain&nbsp;&nbsp;The Lufkin Daily News",
+     "image": ""
+    },
     {
      "title": "Israel\u2019s Netanyahu offers rival rotating premiership to break election deadlock",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS255OURlZ2E5MmJKdGlpamdIRHFSX3RjakhVMjhtMFZEXzdmX3pnbVh5eEcwczd4RkVkcVpDY2xjOW1QNmFYc213RzRTS09OSEhZbHhhY3E2ZFhfZ0xuMzRGRFZBYzQyWWotbWdUZy1QWmpMSUhGY3g3OTUzRU5RX2xQS0hsYUVzWWE5R3NUSzI2aUh6SFFfdkNCZVFhSm9QNzdqbTN4TGhqUkdBOXg4YTBWZm1SQVg0WUx2THlyRkMtV1JHdGc?oc=5",
@@ -234,11 +250,11 @@
      "image": ""
     },
     {
-     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-29T07:00:05+00:00",
-     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
+     "title": "Iran Beyond the Dollar: China and the Limits of U.S. Financial Sanctions",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUlBQUIteDJEb05mV1dvZDVxeGhZRUE5M0NoVnJCMFowSW1CZVQwbV9wNEhkLXZ4VERuQWpxeGtYT09rT2kzbGlrbjBUSkRQWU02WjJlTm1YQTZXVXRoMllVaEMtZUtNd0RWb0Ezc29hUHNKZVBMb1lfM2U4aVktcnZYRmtDYmhFNWZhN1BKLTdVX0l4YTBadXNDLVNQSjJieXFISE5OUTZ3bWpEMHc?oc=5",
+     "source": "Modern Diplomacy",
+     "published": "2026-11-29T07:00:18+00:00",
+     "summary": "Iran Beyond the Dollar: China and the Limits of U.S. Financial Sanctions&nbsp;&nbsp;Modern Diplomacy",
      "image": ""
     },
     {
@@ -282,7 +298,7 @@
      "image": ""
     },
     {
-     "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019; One Nation set to win two lower house seats",
+     "title": "Daniel Andrews, Jacinta Allan acknowledge \u2018tough time for Labor\u2019 \u2013 as it happened",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
      "published": "2026-11-29T06:39:26+00:00",
@@ -304,27 +320,11 @@
      "published": "2026-11-29T06:29:42+00:00",
      "summary": "Nigeria\u2019s 2027 elections: why an independent election body matters when campaigns turn ugly&nbsp;&nbsp;The Conversation",
      "image": ""
-    },
-    {
-     "title": "The Gambia\u2019s presidential election: who\u2019s running and what\u2019s shaping the vote?",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmlhX3BZVTIyUTFrR0lOZDh3VlV1Qi1XQzQySFlQOG9ZcGpURTZBMzJyT2ZDSmRSeU1Ta2h4M296X1RiMkFKVDBJVlNyTmJBdWdPRXhMWEw3X09nVm9FU0M1Z3d1LTFlOWlTVFVleXFydWFISDFncDNabkJUcmp3Mlp1TGJwTkpBaFVwLTVlYVVQTGo5Sms5Wmg5M3VNVkREN2VIS0VjZHR0STg2?oc=5",
-     "source": "The Conversation",
-     "published": "2026-11-29T06:29:28+00:00",
-     "summary": "The Gambia\u2019s presidential election: who\u2019s running and what\u2019s shaping the vote?&nbsp;&nbsp;The Conversation",
-     "image": ""
-    },
-    {
-     "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXVER3IwWWFVcU1aNDdwZmZ0aTNjQjdrcWVXbVBTN0ppZWNoc3dEam9HQ21QcjdMdXQtc2FFUmdObjV4SU1DWnE3QkFlTDhGN202X2tYb1VPTEFVNU1pM01rVmxXeVY1YzNCZmZJcVcyRDAtRUFMV21sSkJ3aEpEY3ZvN3djRklMSHpuNFliZWJHaWE4LTdlWGdUbkxmdXlaQ2ZBZnE5UXd5QdIBrwFBVV95cUxQRUtMYTRHNFZ6ZjEzMTF4MVlocjhsOVF0WTRHd19IUHlGakk2UEZWSDIzRXdvMlhtOEljVnRodGxtZ1BNY0dHTTlIWHNvb282UDB3TTNIUEhCc2JzaVkxNWR3WEN2SFd5QW4tdkFXaW5udWlSOHRmZkh5RXd6czhxb09PMnE2X0VlQXBLekZWWG5TN282Q0k4aGVZS2NZZnZkbHdrOE1JRUotMGxMZDQ4?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "published": "2026-11-29T06:26:12+00:00",
-     "summary": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T07:28:26.074311+00:00",
+   "fetched_at": "2026-11-29T07:58:29.858544+00:00",
    "stale": false,
    "items": [
     {
