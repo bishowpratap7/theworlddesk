@@ -1,17 +1,25 @@
 {
- "generated_at": "2026-11-29T00:27:13.050093+00:00",
+ "generated_at": "2026-11-29T00:57:17.166828+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T00:27:13.050067+00:00",
+   "fetched_at": "2026-11-29T00:57:17.166805+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Wilson win a \u2018catastrophic rejection\u2019 of Labor",
+     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Labor brand \u2018damaged\u2019 by federal budget, Paterson says",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T00:14:17+00:00",
+     "published": "2026-11-29T00:43:51+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
      "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+    },
+    {
+     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T00:25:48+00:00",
+     "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+     "image": ""
     },
     {
      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
@@ -108,19 +116,11 @@
      "published": "2026-11-28T21:47:53+00:00",
      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rainRivers overflowed across northern Peru and coastal Ecuador on Satur",
      "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f"
-    },
-    {
-     "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
-     "source": "The Guardian",
-     "published": "2026-11-28T21:47:15+00:00",
-     "summary": "Mohamed Yusuf passes away in hospital after passenger assaulted him in suburban Minnesota cityThe Somali American Uber driver who was the victim of a brutal attack earlier this mon",
-     "image": "https://i.guim.co.uk/img/media/29239b5d36bfc3becbfe379a9331bd3437005cae/184_0_1633_1306/master/1633.jpg?width=140&quality=85&auto=format&fit=max&s=71c1f49dea5190e4523ddb7c04894fd8"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T00:27:13.050080+00:00",
+   "fetched_at": "2026-11-29T00:57:17.166816+00:00",
    "stale": false,
    "items": [
     {
@@ -180,14 +180,6 @@
      "image": ""
     },
     {
-     "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
-     "source": "Euromaidan Press",
-     "published": "2026-11-28T22:13:59+00:00",
-     "summary": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support&nbsp;&nbsp;Euromaidan Press",
-     "image": ""
-    },
-    {
      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
      "source": "The Guardian",
@@ -218,13 +210,45 @@
      "published": "2026-11-28T20:20:41+00:00",
      "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
      "image": ""
+    },
+    {
+     "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "source": "The Guardian",
+     "published": "2026-11-28T20:04:23+00:00",
+     "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rivalThe Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjami",
+     "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T00:27:13.050083+00:00",
+   "fetched_at": "2026-11-29T00:57:17.166819+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Labor brand \u2018damaged\u2019 by federal budget, Paterson says",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-29T00:43:51+00:00",
+     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
+     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+    },
+    {
+     "title": "Fox News leads cable news ratings in weeks after election",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2dkTDhhakQ0TS1EZktSYkpkN25uOWtRY0NQMGJDbnE3bVdHZTBwNFNuZDdCNTZ0bzRhRGZ5Nk5WSVg2N3pOQ0RoWDNYcWxsQlVjUjF1WVZyeXltenpMVVFhb0R0b2xENklhVWhoUWY1ZGwzZ2tLb2wyT2VzVXR3bjJRSzI2VlU?oc=5",
+     "source": "TheDesk.net",
+     "published": "2026-11-29T00:27:05+00:00",
+     "summary": "Fox News leads cable news ratings in weeks after election&nbsp;&nbsp;TheDesk.net",
+     "image": ""
+    },
+    {
+     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-29T00:26:57+00:00",
+     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
     {
      "title": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0dJbVlTTkZaYTAzM05OMWR1aG5UMUl4bHRRMllxU0NGTjNwV0ZCWFBtampFTjM5VlhzYW10X2s0WWR2NkVfaHRsR28taUNQblc1YW5DOEJGb2phbVNtc3JwZWtkeWNzSUNEQkphRjZCMmlTZWpETnhHR0FXbDlLVmZ0MW52bE55cDlUT2JuTzJ5c3pJd0cwNzdEdkdoU0FuOWlXX2h1bHhSdHVmRGE3YkxFR1ltdw?oc=5",
@@ -234,19 +258,11 @@
      "image": ""
     },
     {
-     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Wilson win a \u2018catastrophic rejection\u2019 of Labor",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-11-29T00:14:17+00:00",
-     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
-    },
-    {
-     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-29T00:00:57+00:00",
-     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
+     "title": "Costco's generous return policy has a major catch",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHhrWGdRTlZyeVZTODNub1ozSjVrdmNXR1NoVnUxeHlxbTJJZFhSMTJCN2t2VFk4WVg4eGdHS0FWRlB4ek9EbVRETk5RclJ3dnhpbFpFQm5rMWVRNjZuU2x1Q3FEM0dFVXF6OHpGQmJwOTAwYV80RHprWlUwRmpGOTF5eU5Ia2RhMG5ZNWpKQk00VXZST1BKUDVTV3dTankyNGFn?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-29T00:17:00+00:00",
+     "summary": "Costco's generous return policy has a major catch&nbsp;&nbsp;Yahoo Finance",
      "image": ""
     },
     {
@@ -282,6 +298,14 @@
      "image": ""
     },
     {
+     "title": "Spanish voters reflect on their choices ahead of elections",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTRseW8wY25DMk9aNWhoT01zTWJrMmdGREtRUEZrcFEtSkJGb005c2VSSFZGUjZEemZxUElmeTRVeWt4Rm1RNWw3STdZRDZLMnN2aGRqcHZLcUd2a1BwNm9IWURNQi1TazlFSXAzZGZVeFd1OG5NM3l6MDdDYjBCbkt2dG5GSVRhV19hQw?oc=5",
+     "source": "CNN",
+     "published": "2026-11-28T23:04:17+00:00",
+     "summary": "Spanish voters reflect on their choices ahead of elections&nbsp;&nbsp;CNN",
+     "image": ""
+    },
+    {
      "title": "Cape Cod principal bans \u2018mainstream holiday\u2019 materials",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWlYyT2phcXRwX2NPYzlCbHl0azlKWG5jdGdBNmVFYXZta0RPa1d2X2RnSzZWWF9XWUNlTkVvYXo1VFZFSWxIR3lwQnVOeVpOZjRzdmI5S25QcmlRbzh2eDQ4QjZpWVoyenEyRHBpWW83cmFLS21RVjhHZFp5aUpWVGk5RHJtUFRJNXZXbXRDSUw4SGRWYXhIdEd5ZWJlQm5qbHRTY0haRFhpX2JPaDlRRFpDN2t1QkcxWEtwOWEtaw?oc=5",
      "source": "Boston Herald",
@@ -296,35 +320,11 @@
      "published": "2026-11-28T22:31:17+00:00",
      "summary": "Why Spain's upcoming election matters to the world&nbsp;&nbsp;NPR",
      "image": ""
-    },
-    {
-     "title": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Donnelly",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmh5dndKZjZKNDFHYnZaM3ljN21nSmpKdHBET1NxRjhHeWdmZndTc2N4TkZTdlN1VmV3Z1h2cExzblRqNVM1ZDlhdVN3eU54TTRtWV8wX1lnTC03b2laV3lVd29EWVY0TEtiaTk1ajlIVzVrRjBjbTloNHJzMDMzYlZFemNfejdjeWtOcXFJQW8wcUxROHJoWjJQMm9LX0tFZWszQkowb2wyWU42QzBONUNZcG5DYzZlNlZYakwzbmRlanBiamk2RFJ2c0d3VXJ0SzFvTEswY2o?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T22:31:00+00:00",
-     "summary": "If the Labor party ever wanted a case study in how best to lose an election, this was it | Stephen Donnelly&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions, Blockade Weigh",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTdrRmtubHlsYnVwWmptWTA5TUFwRjFRb1daVWQ4Q1BkME8tdHJXdHNPUVpQUWZpem9Pd2dNS0F0LTAwSHNXQy0wOTUyX3pvVExBcXZpbFpZOHR4LVlpVjNMZHJYMm5kYjlzT2luQ0ZRT2Z5a3hodFg3Q3g5NWlGMXY4QXRIZzZoeEQ0aFd5bDdacGNBRFN4TGFuaEFoMEhHeUp4Z2ZwMlF6QQ?oc=5",
-     "source": "ASHARQ AL-AWSAT English",
-     "published": "2026-11-28T22:27:15+00:00",
-     "summary": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions, Blockade Weigh&nbsp;&nbsp;ASHARQ AL-AWSAT English",
-     "image": ""
-    },
-    {
-     "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-     "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-     "source": "NPR",
-     "published": "2026-11-28T22:24:42+00:00",
-     "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T00:27:13.050084+00:00",
+   "fetched_at": "2026-11-29T00:57:17.166821+00:00",
    "stale": false,
    "items": [
     {
