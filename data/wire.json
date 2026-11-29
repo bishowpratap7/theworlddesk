@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T01:27:21.196749+00:00",
+ "generated_at": "2026-11-29T01:27:33.182834+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T01:27:21.196722+00:00",
+   "fetched_at": "2026-11-29T01:27:33.182790+00:00",
    "stale": false,
    "items": [
     {
@@ -120,7 +120,7 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T01:27:21.196735+00:00",
+   "fetched_at": "2026-11-29T01:27:33.182803+00:00",
    "stale": false,
    "items": [
     {
@@ -188,6 +188,14 @@
      "image": ""
     },
     {
+     "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
+     "source": "Euromaidan Press",
+     "published": "2026-11-28T22:13:59+00:00",
+     "summary": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support&nbsp;&nbsp;Euromaidan Press",
+     "image": ""
+    },
+    {
      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
      "source": "The Guardian",
@@ -210,19 +218,11 @@
      "published": "2026-11-28T20:35:00+00:00",
      "summary": "Give Russia\u2019s \u20ac300bn to Ukraine, ex-commanders urge West&nbsp;&nbsp;The Times",
      "image": ""
-    },
-    {
-     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-     "source": "The New York Times",
-     "published": "2026-11-28T20:20:41+00:00",
-     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T01:27:21.196738+00:00",
+   "fetched_at": "2026-11-29T01:27:33.182806+00:00",
    "stale": false,
    "items": [
     {
@@ -324,7 +324,7 @@
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T01:27:21.196740+00:00",
+   "fetched_at": "2026-11-29T01:27:33.182809+00:00",
    "stale": false,
    "items": [
     {
