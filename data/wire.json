@@ -1,10 +1,26 @@
 {
- "generated_at": "2026-11-29T08:58:38.012910+00:00",
+ "generated_at": "2026-11-29T09:28:41.526756+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T08:58:38.012871+00:00",
+   "fetched_at": "2026-11-29T09:28:41.526730+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Israeli leadership rivals begin talks to break election deadlock",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T09:15:55+00:00",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T09:05:49+00:00",
+     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production.",
+     "image": ""
+    },
     {
      "title": "The unlikely hobby bringing young people back into nature",
      "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
@@ -86,14 +102,6 @@
      "image": "https://s.france24.com/media/display/df0787c6-dae8-11f1-a815-a575454bc579/w:1024/p:16x9/5d39f8ff9e74768e230a4b8e626ad67a4501373a.jpg"
     },
     {
-     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T07:19:21+00:00",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
-    },
-    {
      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
      "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
      "source": "Al Jazeera",
@@ -108,21 +116,37 @@
      "published": "2026-11-29T07:13:27+00:00",
      "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
      "image": ""
-    },
-    {
-     "title": "Is there still hope for democracy in the Middle East?",
-     "url": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T07:11:21+00:00",
-     "summary": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T08:58:38.012896+00:00",
+   "fetched_at": "2026-11-29T09:28:41.526744+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Israeli leadership rivals begin talks to break election deadlock",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-29T09:15:55+00:00",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T09:05:49+00:00",
+     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production.",
+     "image": ""
+    },
+    {
+     "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbG51REtVOGVRVGZVMUNsbGVGd2VIajhBMnl1VlZqSWpHTFVjSlVjeTVKcXdjMHRyZGU3SDBNSm5IWXI4ci1QcVY0Nzd2eklCNUt5b0U3R2tzMFlXNzNmYm9nMTNlRFZDZXBTNGJKRkVKdlMybWsxZ1N5WFRFVzhqOWpzdFBoclMtS09qQ2dObWpxcVNhcU82aTJ2U2Jma0t0WUgtZWN6bw?oc=5",
+     "source": "Audacy",
+     "published": "2026-11-29T09:05:00+00:00",
+     "summary": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again&nbsp;&nbsp;Audacy",
+     "image": ""
+    },
     {
      "title": "Zelenskyy says Ukraine ready for ceasefire along current front line",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3dkZzRLbnl1WVFlalNDRjhldWdzYjJjZnBUQUdzSkptZU9KU0EtQnVWbjkyWXM1aEVOUUIzM3QxeFV2M3hFZzk5bGduZV9Ka0ZDYW9QMVpvR25jUVViX3JFRFNUM25TdlAwRkdzcnNEOVNId0Q0b0lnNktGcDJ4eGdXM3hGZVJTQXNTYm4xQS1xdEtzb1Bxb0gxVzRlTTRYbXEtZnF4NGRRcnBs?oc=5",
@@ -135,7 +159,7 @@
      "title": "Zelenskyy says Ukraine respects Libya\u2019s sovereignty after Russian ships hit",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeV9ydmQxUHNCcm9lRDlhTDg3ZzlDeUpoOHJDZWh2SlBvQ2NvcFg3Wlh2SUU2UnAtd1BYb2cyYTNMdXhmYl9YVUJzTUVVOHJZY0poMktXdWp0SGxpWXdNMENjZlpYOXdSODBIYlpNQ1lMZVBFdDZ1UndsdGl6VEdYX1pnRWtkQTdmZnNDRGJKa183SkZMeWkzNFotVUJUQ3hhZWJzS3prcHB2Q0JtMzBpdURLaW9OLXPSAbwBQVVfeXFMTUdXNkM3NE9YemdLQ2RobWFoVFd2TF9rMWM2cFItaTItaVhQTklHVzJCQm03MVpSWHBjOXpsbTBSMjM4aC15OWNBeVl1NDFNbGhlazFmQnFnNF9pYnlURjg4TDdVWk9nd0pSaFpqWXcxM1JuNmh6VDhLRnVtNTlYcTBMUFBGMFBCZ09LYTMxckFpRU1QV3drNTBfbER2N01TcF9SNnF3QVFVMy03ZVU1TFh4MFNRWWFwRmVYamg?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-11-29T08:30:46+00:00",
+     "published": "2026-11-29T08:32:45+00:00",
      "summary": "Zelenskyy says Ukraine respects Libya\u2019s sovereignty after Russian ships hit&nbsp;&nbsp;Al Jazeera",
      "image": ""
     },
@@ -148,20 +172,20 @@
      "image": ""
     },
     {
+     "title": "Zelenskyy: Ceasefire along front line is a major compromise, but we are ready",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yelFIMVF1dmk0WjF2ZFg5ZXAzOHdBb0tXTHBEdlFoV1JmOFU1NTFyajUyQ2d0QmoxZHNDNjltVEZhTUY2UEkzdnVULUFYcnFTT0JvbTRCcmpsUDVLNmQtY2pCQnHSAXBBVV95cUxPR1I1NnpTaWxrLVM0Q0lUd2UyR3RnSGZrYmZKYXlvU3dCRzFtMXROMFFyQm9wdFlEOGs3OXo3RUVrSTBVUlpPS004clk5TWgwRXBNcGhjejFzRjU5bkVNSXRYZ2E2VUE3TmlEVUw5b2lj?oc=5",
+     "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+     "published": "2026-11-29T07:43:00+00:00",
+     "summary": "Zelenskyy: Ceasefire along front line is a major compromise, but we are ready&nbsp;&nbsp;\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+     "image": ""
+    },
+    {
      "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
      "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
      "source": "\u00a9 Jewel Samad, Maya Levin via AFP",
      "published": "2026-11-29T07:41:15+00:00",
      "summary": "Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot me Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime mini",
      "image": "https://s.france24.com/media/display/df0787c6-dae8-11f1-a815-a575454bc579/w:1024/p:16x9/5d39f8ff9e74768e230a4b8e626ad67a4501373a.jpg"
-    },
-    {
-     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T07:19:21+00:00",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
      "title": "Russia loses another 2,479 soldiers in war against Ukraine",
@@ -188,43 +212,43 @@
      "image": ""
     },
     {
-     "title": "PH moves to extract Filipinos allegedly recruited for Russia-Ukraine war\n\nBy Darryl John Esguerra\n\nMANILA \u2013 Philippine authorities have identified the location of a group of Filipinos allegedly recruited for civilian jobs in Russia but later made to undergo combat training for possible deployment to the war against Ukraine, Malaca\u00f1ang said Sunday.\n\nPalace Press Officer Claire Castro said the government is coordinating efforts to assist the Filipinos through the Department of Migrant Workers (DMW), Department of Foreign Affairs (DFA), Department of National Defense (DND), and National Bureau of Investigation (NBI).\n\nCastro said President Ferdinand R. Marcos Jr. directed authorities to determine the situation of the Filipinos after a video of their appeal for help circulated online.\n\n\u201cNatukoy na po natin ang kanilang location pero hindi po natin babanggitin ang detalye o ang bansa na nasasangkot dahil maselan ang aksyon na pagtulong sa kanila na isinasagawa (We have already determined th",
+     "title": "PH moves to extract Filipinos allegedly recruited for Russia-Ukraine war By Darryl John Esguerra MANILA \u2013 Philippine authorities have identified the location of a group of Filipinos allegedly recruited for civilian jobs in Russia but later made to undergo combat",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkprYXV6RWc3cEZsWUVaTG45ZmFCVldKTHZvN0VWbnY4YkJEUHBSLXd2LTFMTnZQanhGeEVoaXF0QWNWNHdDcnFqMDA4RjQ3aUF6ZEtkamFST2Y2YWt3Z0otRWhxUDM3SVcxelo5d1R6WXlYSVhpcG12UFM5aHlYUll0UkFhWXduUmF4V0prR0dYSXVtazdPcWZPeWx3NjFKVlpPeTlwVDlmVFowM19XX3FDUVkxcDVWX3ZEQUtreGh3c2tmbk04bEJTYnZXWllYQVZ4eA?oc=5",
      "source": "Facebook",
      "published": "2026-11-29T06:50:35+00:00",
      "summary": "PH moves to extract Filipinos allegedly recruited for Russia-Ukraine war By Darryl John Esguerra MANILA \u2013 Philippine authorities have identified the location of a group of Filipino",
      "image": ""
-    },
-    {
-     "title": "Malaca\u00f1ang on Sunday (Nov. 29, 2026) says authorities have identified the location of a group of Filipinos allegedly recruited for civilian jobs in Russia but made to undergo combat training for possible deployment to the war against Ukraine.\n\nThe Palace is withholding the group's exact location and the country involved in the operation, citing the sensitivity of ongoing efforts.\n\nPalace Press Officer Claire Castro said the Department of Migrant Workers is coordinating with the Department of Foreign Affairs, Department of National Defense and National Bureau of Investigation to assist the Filipinos.\n\nThe government has also filed cases against five recruiters involved in alleged military-related job recruitment abroad. | Darryl John Esguerra\n\n#IntegratedStateMedia\n#ISM\n#PhilippineNewsAgency",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXliaUV2VmZiOE8zaUxiOVFZc3lQdG94WFhmXzNDYUZUVmNublRTd3RWencwbzF4OG13U1Q5TkxwMHQ0UmUtSE4tYW52RUhlTTI0SDFhNHR5eE5ETFkzTFc4dVpIT3BGa3RlQTNUZUxCLVpwM1dwb0hnalhIMERCX2xRSDRVV2Jfcl8xWEU2MUpFNEdpdHJQM3IycW56aHUwNjAtUk5fTzV3ekNmR1JFU2xOeDRybFdrcDdlVmZVRm9DRGNnZkhMdW5PSkpxWjVtSkhkdnNTbC01dTg?oc=5",
-     "source": "Facebook",
-     "published": "2026-11-29T06:18:30+00:00",
-     "summary": "Malaca\u00f1ang on Sunday (Nov. 29, 2026) says authorities have identified the location of a group of Filipinos allegedly recruited for civilian jobs in Russia but made to undergo comba",
-     "image": ""
-    },
-    {
-     "title": "Ukraine War shows no sign of easing",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTRlS0IyTFpPelFoWlRJRzcwNWVrNGZVdktvS3VKZVlRWmtkV3NKSHdjR045YmZhWjZ3QmJRakFheUZMb25MZHJtVm90dnlaTnQ2QTdKa0c1RjRzVy1Hb0lRZngtdFhsVXhuMUpWV0xXMXBKUGdGNWo0dThsVUJpeDdQM29jb21vRDAwaG5kWm5rTklHR0l5bnczWTNYWlNCeUJPc25JaHVNYkhOVWNYZ2owaw?oc=5",
-     "source": "news8000.com",
-     "published": "2026-11-29T04:43:00+00:00",
-     "summary": "Ukraine War shows no sign of easing&nbsp;&nbsp;news8000.com",
-     "image": ""
-    },
-    {
-     "title": "Rodrigo Duterte\u2019s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-     "source": "The Guardian",
-     "published": "2026-11-29T04:00:04+00:00",
-     "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his \u2018war on drugs\u2019, which killed thousandsRodrigo Duterte will on Monday become the f",
-     "image": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=bbd5c4ec64bdcb314e23d557ba797332"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T08:58:38.012901+00:00",
+   "fetched_at": "2026-11-29T09:28:41.526747+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-11-29T09:00:05+00:00",
+     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
+     "image": ""
+    },
+    {
+     "title": "From worn-out boots to golf diplomacy: Lee's Sunday outing",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vcGRibXdHZTRyY19FTVh6Tk5hQkZBT0tEOVlTYXFCQWMyR1BHNjRYZjcxOHA2NFV5d2w1Nk1mSHJ5bmZNSjJ3YVlnYTFWOGtDeno3SkZpZw?oc=5",
+     "source": "The Korea Herald",
+     "published": "2026-11-29T08:59:19+00:00",
+     "summary": "From worn-out boots to golf diplomacy: Lee's Sunday outing&nbsp;&nbsp;The Korea Herald",
+     "image": ""
+    },
+    {
+     "title": "Spain's election could bring the far-right to power for the 1st time since Franco",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUd0ckxXUkhUNnM4enQ2VENNYW9iT1BCNGtOaUxsY0tHNHhQRW9kemVnaUlOY1E3dEdmbkFvb3k1YlFOdjNEdVBCWTJzbzhZckY3cmNudEc3YjFQaFJvYUpBWFltTlV6QmJRSmZNRkxoSHNmUjV5ZktLRWRaYXBxbXpsNA?oc=5",
+     "source": "CBS News",
+     "published": "2026-11-29T08:52:19+00:00",
+     "summary": "Spain's election could bring the far-right to power for the 1st time since Franco&nbsp;&nbsp;CBS News",
+     "image": ""
+    },
     {
      "title": "Why Spain's election is so important",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53THVvUVhKM3laX2l3VlFzZEt3dF9NeUUwT1JjX3dIaVB1LTRjZXNpbTQ3Nk9selNUc3NkdkZKbWczbkpQdEI1MHVnV1JrVTk3QktUNU9YelU?oc=5",
@@ -234,19 +258,27 @@
      "image": ""
     },
     {
-     "title": "Spain goes to the polls as right-wing bloc eyes victory",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnZjd0JkME94RE9yNVNXcjNBOU00OWxGenpORUQyakZaZVhzdjBpTEF1blgxVkcwaW9aQWdETXUza3BSaTlaaThzMXVENHRvMElhaWFNczJ0Vm9WWkVPTERfWGEwMGVERm9wbGRSV0h3dEdPd1JCM0dqVWxiRXpVc0RGaVd5SWtCYTVKYXQ3N25DeXVGR1E?oc=5",
-     "source": "DW.com",
-     "published": "2026-11-29T08:32:36+00:00",
-     "summary": "Spain goes to the polls as right-wing bloc eyes victory&nbsp;&nbsp;DW.com",
+     "title": "Spain Election",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3BwQlBnbXRGYUxxdC1GOElvOU95UU1hQXhtaHg4U3lEVElGMXZ0NnlrUGdyNUVvUW5jNDh3OWxNUkREbWhReC13REt3NzkyNG1STzF6RWFzc3N1dFZOWENJS0RjdmpKSHdJMVRKYUw4bXhHaHh5VUJhWmxDeWMtQkR4cmY3ZmNTbzRNbGpkUXdYTGU3OC15cVAwSHNSNnhQZ2V3VldTakRmYV91TjFnMnJSUlhGTm13cXlV?oc=5",
+     "source": "Daily News-Record",
+     "published": "2026-11-29T08:41:11+00:00",
+     "summary": "Spain Election&nbsp;&nbsp;Daily News-Record",
      "image": ""
     },
     {
-     "title": "Taiwan polls: KMT holds Taipei, New Taipei but loses swing city Taichung",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGdPS05yaUVfZGhWM2d3YlpKd1VmZ0dLSlYwdmxEMzNoUTlyMHdFOHZOMVV5akpiV244d09hSGFGZVRxMXpkTV92dEt5WTZmdm4xd2E0TmNXRFZQRFkwSmZHWVVQbkdXZ1YtdlN0NXVyQ3dNOG02NXBhekJXUkRDeGp3RFZXZG9OWlZOV0tMVFc3ZE9JcG1KYTBLY0pOaFdwaVRIcElRdUdtZ0tpdnkwZGlneWlxaXU1NWFUX3JFTDJoeE5YbW1qRU9lSzDSAcwBQVVfeXFMUG5FMTA4eURjWnEwOVhCS2RaaHh1RnBzWlVndlhwVWppcGd4TFlETS1OSkNlUFlJR0MwNHNsRFp1MWluVC1lNk1CWnZiVjRDdGR2YlFOMzdmSHZ3S2p2Q2JEeVlxelRyNlhGZG5xZ1FmUmlvNVNnWkkxbl9YMGpZbHkyVm1DY3cyZFc5Y0pyX2pJZzNwSmpsSnQwZmRLZjVYamtLSExnMVRaLWJxRFJ4dGhwdUNwOUdZdGhUUjNzZWVKYTdrajROR1lpN2Nw?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-11-29T08:31:01+00:00",
-     "summary": "Taiwan polls: KMT holds Taipei, New Taipei but loses swing city Taichung&nbsp;&nbsp;South China Morning Post",
+     "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+     "source": "AP News",
+     "published": "2026-11-29T08:35:00+00:00",
+     "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;AP News",
+     "image": ""
+    },
+    {
+     "title": "Spain goes to the polls as right-wing bloc eyes victory",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnZjd0JkME94RE9yNVNXcjNBOU00OWxGenpORUQyakZaZVhzdjBpTEF1blgxVkcwaW9aQWdETXUza3BSaTlaaThzMXVENHRvMElhaWFNczJ0Vm9WWkVPTERfWGEwMGVERm9wbGRSV0h3dEdPd1JCM0dqVWxiRXpVc0RGaVd5SWtCYTVKYXQ3N25DeXVGR1E?oc=5",
+     "source": "DW.com",
+     "published": "2026-11-29T08:34:48+00:00",
+     "summary": "Spain goes to the polls as right-wing bloc eyes victory&nbsp;&nbsp;DW.com",
      "image": ""
     },
     {
@@ -258,27 +290,19 @@
      "image": ""
     },
     {
+     "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa0FpcTV5R05hbTNlMV80dnA1ZjVXVGl1amU4R2p6NXlrOWZIT0FDOEExRDBYblNWc0VpVnNpU1F3X0hIbHhLa0ItdVI1Z3l0b2ZNUy05VjJ1WVFUc1RoZnJyNVRZcUFqZmJfSk11MlpwQW5DcUpJNVZsd2ZUUXNHSkM0NUlqTm1xd1UyRGdGcXAyUmduT1lSM0JRNF9tOFA4TlhicUZHR2hxUGpKOG94Q25GQUdaWVVQZkVkYTkwR2NuLWFPYklHeEM2Um1BempMUzQ5MFIyVWFzSjQ?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-11-29T08:22:51+00:00",
+     "summary": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
      "title": "\ud83d\udd34 Polls open in election that could see Spain's far right enter government",
      "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
      "source": "France 24",
      "published": "2026-11-29T08:16:20+00:00",
      "summary": "",
-     "image": ""
-    },
-    {
-     "title": "Spain Election",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1VlR0NVS0MwOVBtYnBUcC1iMHZjNUFnbS1Ed2REZklYMUhmRzdZMXVCOFkySHBxQU11VWl1UEFCVDFNN3RzZDE0ZF9vQ2NxckNJb1dtTWZFZG4yWkM0bU45Q0JJYXNYY21BS29LZWdNeEl0SGFWcG44RmFJMmNKVkJwWGJQemkwb2VvUjJPaDFJSF9idHJhZ0VFRXJGOG1pTGc?oc=5",
-     "source": "WV News",
-     "published": "2026-11-29T08:11:35+00:00",
-     "summary": "Spain Election&nbsp;&nbsp;WV News",
-     "image": ""
-    },
-    {
-     "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa0FpcTV5R05hbTNlMV80dnA1ZjVXVGl1amU4R2p6NXlrOWZIT0FDOEExRDBYblNWc0VpVnNpU1F3X0hIbHhLa0ItdVI1Z3l0b2ZNUy05VjJ1WVFUc1RoZnJyNVRZcUFqZmJfSk11MlpwQW5DcUpJNVZsd2ZUUXNHSkM0NUlqTm1xd1UyRGdGcXAyUmduT1lSM0JRNF9tOFA4TlhicUZHR2hxUGpKOG94Q25GQUdaWVVQZkVkYTkwR2NuLWFPYklHeEM2Um1BempMUzQ5MFIyVWFzSjQ?oc=5",
-     "source": "The Washington Post",
-     "published": "2026-11-29T08:10:07+00:00",
-     "summary": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency&nbsp;&nbsp;The Washington Post",
      "image": ""
     },
     {
@@ -296,35 +320,11 @@
      "published": "2026-11-29T08:04:28+00:00",
      "summary": "Polls open in Spanish general election&nbsp;&nbsp;BBC",
      "image": ""
-    },
-    {
-     "title": "Spaniards vote in general election with PM Sanchez in tight race",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-29T08:04:28+00:00",
-     "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
-    },
-    {
-     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-29T08:00:05+00:00",
-     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "Spin Control: With final election numbers in, more voters used drop boxes and fewer ballots were rejected",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWNDb0JkMll6a01NeXc5Q0ZXaF80VkY3NjdvN2NKS0J5OUNBcVFzM0NSd1VBd3NJTG9RMWFRREd4SHdzYnFSVmpCdUdVTmtIVWxaQ3pnZDlTdkVmMHdKUy1UNU10UGM0UmpNMFJQa1dKM3ZmaWNGMHRpTUxtSkdUc3VwaWdsbjZXeWJjUmZvOThMN1cxbURkTUlKdGo1Zw?oc=5",
-     "source": "The Spokesman-Review",
-     "published": "2026-11-29T08:00:00+00:00",
-     "summary": "Spin Control: With final election numbers in, more voters used drop boxes and fewer ballots were rejected&nbsp;&nbsp;The Spokesman-Review",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T08:58:38.012903+00:00",
+   "fetched_at": "2026-11-29T09:28:41.526748+00:00",
    "stale": false,
    "items": [
     {
