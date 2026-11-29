@@ -1,17 +1,41 @@
 {
- "generated_at": "2026-11-29T01:27:33.182834+00:00",
+ "generated_at": "2026-11-29T01:57:36.893397+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T01:27:33.182790+00:00",
+   "fetched_at": "2026-11-29T01:57:36.893370+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Police officer set on fire during Albania protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T01:47:57+00:00",
+     "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+     "image": ""
+    },
+    {
+     "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
+     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+     "source": "The Guardian",
+     "published": "2026-11-29T01:41:18+00:00",
+     "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger BeijingTaiwan\u2019s ruling party secured its best result in a decade in Saturday\u2019s local electio",
+     "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6"
+    },
     {
      "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Labor brand \u2018damaged\u2019 by federal budget, Paterson says",
      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
      "source": "The Guardian",
-     "published": "2026-11-29T01:11:15+00:00",
+     "published": "2026-11-29T01:36:17+00:00",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
      "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+    },
+    {
+     "title": "Electric scooter interrupts Polish football match",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T01:32:06+00:00",
+     "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+     "image": ""
     },
     {
      "title": "Men in Vienna rally against violence towards women",
@@ -92,35 +116,11 @@
      "published": "2026-11-28T22:31:17+00:00",
      "summary": "Spaniards go to the polls on Sunday in one of most contested \u2013 and polarized \u2013 elections in recent memory.",
      "image": ""
-    },
-    {
-     "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-     "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-     "source": "NPR",
-     "published": "2026-11-28T22:24:42+00:00",
-     "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-     "image": ""
-    },
-    {
-     "title": "\u2018GTA: West Bank Edition\u2019 shows reality of life for Palestinians",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T22:01:23+00:00",
-     "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing \u2018Grand Theft Auto: West Bank Edition\u2019.",
-     "image": ""
-    },
-    {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T22:00:22+00:00",
-     "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T01:27:33.182803+00:00",
+   "fetched_at": "2026-11-29T01:57:36.893383+00:00",
    "stale": false,
    "items": [
     {
@@ -188,14 +188,6 @@
      "image": ""
     },
     {
-     "title": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTEzQnRicXJVNDV2VXlGVjBQSDJJOWRpX0t2SUFkNHNhdzdIWHF2d0JLX0dFaElZcVZabHQxeU9Sb0VJQzRNUFJOZ2VBUDJIRDEyYndlNHV2b3F2VVRudnJpb3NvSW82R0FtdFJnMWV2UjhXcGJ2QVppMGZXSTBQZ2tNVDNNNWJINXlydmpIeUIxWjhQUDJpT01lLWtyOUtFWHhhTE9DZUxDbWQyRFRWY0h6X0syM3c?oc=5",
-     "source": "Euromaidan Press",
-     "published": "2026-11-28T22:13:59+00:00",
-     "summary": "Russo-Ukrainian war, day 1738: Germany, EU, and Hungary move on Ukraine\u2019s support&nbsp;&nbsp;Euromaidan Press",
-     "image": ""
-    },
-    {
      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
      "source": "The Guardian",
@@ -218,13 +210,61 @@
      "published": "2026-11-28T20:35:00+00:00",
      "summary": "Give Russia\u2019s \u20ac300bn to Ukraine, ex-commanders urge West&nbsp;&nbsp;The Times",
      "image": ""
+    },
+    {
+     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-28T20:20:41+00:00",
+     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T01:27:33.182806+00:00",
+   "fetched_at": "2026-11-29T01:57:36.893387+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-29T01:56:57+00:00",
+     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Australia\u2019s Labor suffers landslide defeat in Victoria state election",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFU2NVlDQ29JcUpHLUxrYzl4azVLdTdfekI1c0FydFpES25XYjAyTWkwSmY2TGtIS3JOMWdVbk4zYkhBUHJQRVEwYnZEWE00SURvbVlsQVRkTWhtNVVFQV9JRl8tZEVXNWtBbF9VS3ZaMFVHWWVTSFBOb0ZUUENnblQ0NEFmaVdUVG1RR19ybGpaeUlCTkNrWUdieTM2YlB4S3Fqb01ad2VWSzdKWmNB0gG0AUFVX3lxTE9hRFYyQkUzek56bFJRMGVhVU95c2p3TWlyWnBid3B4SjdSYmtGSU8tUWl4dWxlXzBCWjFZTlpoTkszUlB2N0J4aHZYVUhQcFEyb1ZnVVZzRHhvSEJyTEpIMm9FbThCQ195YmRYT0ZQd3ZQUlJEd01KMkFwR3hMNmVNYWQ2M0xMeXBjUzNkY0dlU1lZODZRZEhfVVdfOFFZTEYwaXNSM0F5Y3FiSGN5SVoyNmphVA?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T01:54:26+00:00",
+     "summary": "Australia\u2019s Labor suffers landslide defeat in Victoria state election&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "Police officer set on fire during Albania protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T01:47:57+00:00",
+     "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+     "image": ""
+    },
+    {
+     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Labor brand \u2018damaged\u2019 by federal budget, Paterson says",
+     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+     "source": "The Guardian",
+     "published": "2026-11-29T01:36:17+00:00",
+     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
+     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
+    },
+    {
+     "title": "Opinion | A pivotal election for Hong Kong\u2019s future",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGVDQ29oeXdSS2lKdXNIWFBJRmpFNERIN01hR3JKM3ZDWlpKbUNNMFB6OV9EOEFFTFhlUnQ4ZHJhcnlOWS00Ymt0MjFSYkVOUG44ZGZoNTcyV0d5TWwtTk85ZHBHb0p0Z1lpTXl0aHhkMzFWVUJZY2dfNVd6MnFMNTluWGpBX0NSdUthMG1jM3BGZzl4dkRiTy1NX1Y0QdIBngFBVV95cUxQV2x2UEtNUmxzVy1fSG10MWgyeW5KdUJvQkdnRUdSenp3MjV1SC12TXNfQ29mTjhzYkx3TW91SUs1SXhFQ0gxckpPT1BJb3dYcmNFWUgzdzlWbThpcUg5RmJVVE42MmMxN1ZaaUVySEp6UE9yN0ZmRXpqbkZZWjlfWE5YcDRlZGJuWlpsWDl6UXpoaGFIWjdHX3Njd1g4Zw?oc=5",
+     "source": "South China Morning Post",
+     "published": "2026-11-29T01:30:08+00:00",
+     "summary": "Opinion | A pivotal election for Hong Kong\u2019s future&nbsp;&nbsp;South China Morning Post",
+     "image": ""
+    },
     {
      "title": "China says 'reunification' cannot be stopped, after Taiwan election",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
@@ -234,19 +274,11 @@
      "image": ""
     },
     {
-     "title": "Victorian election 2026 live results: Greens leader says \u2018historic\u2019 result could make them opposition; Labor brand \u2018damaged\u2019 by federal budget, Paterson says",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-11-29T01:11:15+00:00",
-     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts\u2018Worse than anyone feare",
-     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440"
-    },
-    {
-     "title": "Share your mana\u02bbo during consultation session about homestead policy priorities",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSE5vb0lJU1M1YkhKWTJrWWR0VWVqTHJ6LWoxcGhrX25WNGt5cWVFLVBXd1RFTk0xZk5zUkhZM1A3OF9ic09ic3pXYnp5LTQ4Q0MzQ1VZSHdDNU1tZGFTRy1MVUV2ZnVrRHlQbkdOX3NWbWROY3VLbHpKeUgyZ0hselF1NV9QUTd0S0pGR2FXSnhid3RVZTk4cDItM3lWZnk5Z3AxOUd3azJ6eDFuaHJXX2t0ZmE1U3cwX1Y2RmFn?oc=5",
-     "source": "Big Island Now",
+     "title": "Annual consultation session for homestead policy priorities scheduled; attend to share your mana\u02bbo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcXVBcktwVUN3aUJKZ3BRU0pvQ3MtZDFxS0VCdVFvbHF6NV9iNm0zcGFyeHJOcGFoRFhZbU5IZzdvN2JPOHRXWlhhc2ZyQ1RIbjhMQXM0NVBmcWdXU0RMcWtMSTFKdGtsNjRfMGFPekh4dWdkWk43OWFVVnVIRDVUWE5rRUx0cVNKT1VRbDNZZGNjQ1ltcnFLODlObVlsNU45TlN0OWpvY0JzenE1czZlbGYxQmFmR1RBRW1NVl9xS2lHeXJQVFNzWW1lWXR5QVVKX2FtSkJB?oc=5",
+     "source": "Kauai Now",
      "published": "2026-11-29T01:00:00+00:00",
-     "summary": "Share your mana\u02bbo during consultation session about homestead policy priorities&nbsp;&nbsp;Big Island Now",
+     "summary": "Annual consultation session for homestead policy priorities scheduled; attend to share your mana\u02bbo&nbsp;&nbsp;Kauai Now",
      "image": ""
     },
     {
@@ -255,6 +287,14 @@
      "source": "chronicleonline.com",
      "published": "2026-11-29T00:56:09+00:00",
      "summary": "Algeria Election&nbsp;&nbsp;chronicleonline.com",
+     "image": ""
+    },
+    {
+     "title": "What the Victoria election result means for Labor, One Nation and the rest of Australia \u2013 video",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQamhJby1EcFNySlN5TkZsOE1JNnFxOThlbndfcXc1Zkp1UzYyV182T1lrczRkLUt4VWxSQWQ1LWFUQmVYa0dhdFFFclRaSHpGY2FGRU5BNVlIcW9ucWowQ3FKRl9qRmZjamRidjByeUo1Zml1dy1yNmJxTzdrYnVjWUt5cC05NE5mNFBIMEJjbzlPTTUtWlRyRHoxY1J5SDJBVXM3MHppT1RIajJzLXdiT0J6VnZKdlFzdHFaSzZmTEpfNjZkQkctdGIwZThic25iVHdpMlBNdm55ZmR3NlBZZU9pWWc1eTJG?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-29T00:56:00+00:00",
+     "summary": "What the Victoria election result means for Labor, One Nation and the rest of Australia \u2013 video&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -274,57 +314,17 @@
      "image": ""
     },
     {
-     "title": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-29T00:26:57+00:00",
-     "summary": "Confused about who to vote for in the Victoria election? A guide to each party\u2019s key policy promises&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
      "title": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0dJbVlTTkZaYTAzM05OMWR1aG5UMUl4bHRRMllxU0NGTjNwV0ZCWFBtampFTjM5VlhzYW10X2s0WWR2NkVfaHRsR28taUNQblc1YW5DOEJGb2phbVNtc3JwZWtkeWNzSUNEQkphRjZCMmlTZWpETnhHR0FXbDlLVmZ0MW52bE55cDlUT2JuTzJ5c3pJd0cwNzdEdkdoU0FuOWlXX2h1bHhSdHVmRGE3YkxFR1ltdw?oc=5",
      "source": "CEPR",
      "published": "2026-11-29T00:25:49+00:00",
      "summary": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies&nbsp;&nbsp;CEPR",
      "image": ""
-    },
-    {
-     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DUmlLRm9sT0Z1M3l5aDdvQy13bG9XSmFxbGpWWE00M09YMDk2UG0zSmJGelFXZDQzX2FGZ3ZoTVp5SXRId0dxU0xIOTg4U3dGMFdvVHFQak1FVWVhV09fcGhXdDZUYi1Lb0lCV3VtWUhyOWItZU5mQzNMSmVWZw?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-29T00:00:05+00:00",
-     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "Suisun Council Election: Not so fast, says challenger",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2lhdzlRX0g0Q2NiRVFtbV9VdDlqUTlEcUhnT1NHbExPNGJ1dGFycmlySHFqZkxnRmlxcWNVb2dCWVphOUtHMkg5UnRTZ1F2MnJ4Q01jZVVRcE90ZXQxcm44OEprQm5FYUlhSWpYRmEwY0ZTNW04SkU5LW16WGJWZzdFX0ZkVldneURRVkhHTjFDTm9fUFE?oc=5",
-     "source": "The Vacaville Reporter",
-     "published": "2026-11-28T23:49:34+00:00",
-     "summary": "Suisun Council Election: Not so fast, says challenger&nbsp;&nbsp;The Vacaville Reporter",
-     "image": ""
-    },
-    {
-     "title": "Winning but heading out: Spain\u2019s election is likely to topple Europe\u2019s last major left-wing government",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wdVRseU9xYW5Ja0hGVnN0a3k1Yk51eHFHbG1uVmpPTGU3YzRMOTIyYlZDemt5bFMxYlZJZE44cFJnRERibWM4ZHZXYUdsZjU0?oc=5",
-     "source": "https://theins.press/en",
-     "published": "2026-11-28T23:23:36+00:00",
-     "summary": "Winning but heading out: Spain\u2019s election is likely to topple Europe\u2019s last major left-wing government&nbsp;&nbsp;https://theins.press/en",
-     "image": ""
-    },
-    {
-     "title": "From rock bottom to triumph: the Liberal party\u2019s Victorian metamorphosis \u2013 and the blueprint it sets",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWM4NHBfRXJLWGxaLXJpbVExRGJLOFkwR0xuOFRob25mSGlSRGdxZUM2bEJUcmY1RkVZbDZpeXRqZF84d2dhMUpwV1FNZGNVcFo1SjY4QkxuM2cxak5tTEdlVzV2ZGFUUFEzNzdDcHZzZEx0aGhMUzFKNmVidVl4WV81bUp2ek0yNmNiTk5JUWNvdWhWUUFVbW80YW00S0hCaklVLXBsblRLQktscHZuZ19kTWpHWjdpRmF5R0owV1hQT19GS0JGV3Z5U2pkT29McVlXOUhFWUFJQkNY?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-28T23:13:00+00:00",
-     "summary": "From rock bottom to triumph: the Liberal party\u2019s Victorian metamorphosis \u2013 and the blueprint it sets&nbsp;&nbsp;The Guardian",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T01:27:33.182809+00:00",
+   "fetched_at": "2026-11-29T01:57:36.893389+00:00",
    "stale": false,
    "items": [
     {
