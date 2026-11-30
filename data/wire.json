@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-11-30T06:02:20.414771+00:00",
+ "generated_at": "2026-11-30T06:32:23.607758+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-30T06:02:20.414740+00:00",
+   "fetched_at": "2026-11-30T06:32:23.607726+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+     "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:14:53+00:00",
+     "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cardsNorth Korean leader Kim Jong-un will travel",
+     "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a"
+    },
+    {
+     "title": "Spain's far right eyeing role in power for first time in 51 years",
+     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T06:03:19+00:00",
+     "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+     "title": "Hear the eerily human AI bots cold calling Australians about their super",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:30+00:00",
+     "summary": "Alex sounds like a helpful call centre worker \u2013 but is in fact AI encouraging people to make \u2018significant decisions about their retirement savings\u2019Get our breaking news email, free",
+     "image": "https://i.guim.co.uk/img/media/8927bc290c53320f2de9687553135bb35435d8cf/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=f652f81aca79e979d4dd13e8d217e388"
+    },
+    {
+     "title": "UK house prices forecast to hit 25-year low relative to incomes",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:30+00:00",
+     "summary": "Zoopla figures reveal ratio to fall to 5.5 by end of 2027 \u2013 but interest rates and energy bills still impacting ability to buyHouse prices in the UK are expected to hit a 25-year l",
+     "image": "https://i.guim.co.uk/img/media/f257e3430a7393ebdc20637ea637e3568fcde384/898_0_7202_5760/master/7202.jpg?width=140&quality=85&auto=format&fit=max&s=282c2b2f9b34815bf71032b7c507d885"
+    },
     {
      "title": "Spain election exposes deep divisions over Sanchez\u2019s legacy",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
@@ -38,12 +70,20 @@
      "image": ""
     },
     {
-     "title": "One Nation, a Greens-Labor bloc and a socialist? What the Victorian election results mean for the upper house",
+     "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
      "url": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
      "source": "The Guardian",
      "published": "2026-11-30T05:41:31+00:00",
      "summary": "Pauline Hanson\u2019s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to departVictorian election results: live",
      "image": "https://i.guim.co.uk/img/media/614ef733359e4277c28a8023999907172b08202f/591_0_5906_4725/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=d00fc9940611b9ca4b726fd4713fc7eb"
+    },
+    {
+     "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+     "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T05:19:34+00:00",
+     "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b4/live/98a1a5f0-ec77-11f1-99b6-a35a62fa4264.jpg"
     },
     {
      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -76,53 +116,37 @@
      "published": "2026-11-30T04:51:01+00:00",
      "summary": "Coleen Lamarre allegedly told witness in son\u2019s murder trial \u2018let\u2019s get my son a shorter sentence\u2019, court hearsGet our breaking news email, free app or daily news podcastBeau Lamarr",
      "image": "https://i.guim.co.uk/img/media/0f31e1c4a2f4d59f563f537b72ac2b938720525c/792_0_7851_6282/master/7851.jpg?width=140&quality=85&auto=format&fit=max&s=57493f50ab1117497dda50483e2bfe67"
-    },
-    {
-     "title": "PNG leader says he closed Taiwan office to win China\u2019s UN backing",
-     "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T04:47:46+00:00",
-     "summary": "James Marape also ties the move to Bougainville\u2019s push for independence, ahead of a parliamentary vote on Wednesday.",
-     "image": ""
-    },
-    {
-     "title": "Spain swings to the right, handing Vox kingmaker role",
-     "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T04:34:32+00:00",
-     "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
-     "image": ""
-    },
-    {
-     "title": "Copper thieves target Japan\u2019s temples and shrines as metal prices surge",
-     "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-     "source": "The Guardian",
-     "published": "2026-11-30T04:11:36+00:00",
-     "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that som",
-     "image": "https://i.guim.co.uk/img/media/60d3b54c0e4f4e857f7e7184ab54f3d47341222b/497_0_5006_4004/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=3285bbfc40dc27e9b1811cc141830b44"
-    },
-    {
-     "title": "Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says",
-     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T03:57:40+00:00",
-     "summary": "Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.",
-     "image": ""
-    },
-    {
-     "title": "Indonesians demand justice after teen dies in alleged bullying attack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T03:56:57+00:00",
-     "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-30T06:02:20.414755+00:00",
+   "fetched_at": "2026-11-30T06:32:23.607742+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a \u2018very big compromise\u2019",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0ZleFBEWU1Ld2hzTWJuWnYyM2ZYMEJJNFdvT1oxU096MEhnTGtsMThPZjNZUzdhaDVEdTBUODdhZXI2c0dwdHg4dkFkNXZYcS0yemRyWTBMbkRtR0JkaGNHVzVPTlZYQkJpQXBCd3lKZzZ6NmcySml3aHdyT2tmYVJ0aXRDQjZHRmFoc3JmRnlwZDVXZ0xCWENaTC15Q3lHRzlNRmM1V01sTEdXOVdXdG45aUJPaDl5REl4b0JLUVZERnh0b0ZuRzBKWHdmbDEtNVdv0gHYAUFVX3lxTE9scjNKc0ZzYko1YkswNWs3VFk1WHRQUTdrTGJUN3NrZzdVTVhsdDV2NHdrYVpDazV6aE4tSjI2TlNlRUxuOXlkUXo4aUJxZTdaWFpCcjdJRjdMUWhWR2lSeW43a18xNko0WnZ1aVZOT05kT0VBdTB3OUQ4SWRXX0Q4NVQ3NzRkU0Qwa3JrTExVUzZlSWZqaWFtdl9qSzJsb0NOOE45X3hxdVNaSUp6ODZ3c0FPX1pwZDd6aHdGNHdtTERjcGY3NUp0dVRqUUZobndOdVFUZVVtSQ?oc=5",
+     "source": "Meduza",
+     "published": "2026-11-30T06:16:00+00:00",
+     "summary": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a \u2018very big compromise\u2019&nbsp;&nbsp;Meduza",
+     "image": ""
+    },
+    {
+     "title": "Russia\u2019s war casualty toll in Ukraine up by 2,878 over past day",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3pNdkExQW9IZ1pFbkFEQVRKWU1UWFF1QzJ0TmNXSWxtaFJ5dk9KckN3aWw5MGpCV2xuUmJBdHExR0xUM18wR0dxWHNJSjRXaWxCenlrbTQyME9JVFkyNGluUmpDXzBTa0ctb0hrSjJITXY4bXNPb1laNVBKSlM2d21TN1VUTzNDRUxWNEUzTllHeC1qOFdjOHNnY0N5MDg5Y01BalNPRHBEb3Z4RXkzWtIBtgFBVV95cUxOR0RINVVwTmVLZ3FoczBMR3JabjM1a052eHJNSXFseXJSZ1pIdmdZTDN5M3hjczFZZVZqSnM4b3ZTd2IzakFia1NXaU5QNFJ5MEhhM05rM1lIcTdNa1BNNXZkYXN2bWN6QnFSUGl6NDVwYjVTbXVlaWxPTm1MZEZjVGZEeXVnSUxadkJuZzVRSTBiaHZlN3ZxcGdVTlBQMGdFcUhTV05UNy1Kdm5tMlpram8tY0d2QQ?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-11-30T06:10:00+00:00",
+     "summary": "Russia\u2019s war casualty toll in Ukraine up by 2,878 over past day&nbsp;&nbsp;Ukrinform",
+     "image": ""
+    },
+    {
+     "title": "Kremlin hopes for trilateral talks on Ukraine by end of year",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TTUdKSGFmcHJVR2dLdUEwdzNiTEJTanRtMjNyN18wUTRZeEdIMF9wcy1fWUk3M1B3eE1xM1E0RDBoODRlYWoxUFNTdDQ0Qjl6bmxjUS1pWnQ3QmU4N0NRaEp3aTnSAXBBVV95cUxPeU4yUVAybWI1ZXkyMEwtem5teXFndTFZTHlHSnVvQ3VucnA4S1V0aEIyVFhZdHRvMS1zdkttZnJZS1h0TFhEREJQQTh1b3VmYmVGMXdjbEF4NU0xYnFCLXlrZDltaVk2STBiSG80UVlq?oc=5",
+     "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+     "published": "2026-11-30T05:49:00+00:00",
+     "summary": "Kremlin hopes for trilateral talks on Ukraine by end of year&nbsp;&nbsp;\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+     "image": ""
+    },
     {
      "title": "Yemen president to continue military operations \u2018until Houthis defeated\u2019",
      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
@@ -188,48 +212,24 @@
      "image": "https://s.france24.com/media/display/13c60f24-e114-11f1-9b5e-29048b396e03/w:1024/p:16x9/AP25285374646326.jpg"
     },
     {
-     "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat of drone attacks",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlQwek1VTXV5cl9hTWRNcVBXYUFkOWtHNTNrWVNGRWRVcHgtbG8zekJISEZiQjE3ZWszMUpoZGpKTi16d0Q1YjM0cE9xV3RUNjA5bjhSNHVDWk5oSlpCVUUxLW81dlVoWjY2SjZKdTNacTM2NWlYR1pKckJiZUNEZjhWREl5NEttTTNrMlZPQlNrcXlZZ1UzaWhQclFaQQ?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-30T02:31:00+00:00",
-     "summary": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat of drone attacks&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
      "title": "Victoria Ivleva, the Russian photographer who documents the war from Ukraine",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWG1Xbk95VHZDb19IMUtCNnQ3NExudC1hMjBDbjBlWlgyU2RadENQNDc2NEtVdldMSlNrZjdmZmp1U3duZ2s5SWY5YjJ2X1NSeXJpaUc1LXdCT25zZFRPbmt3U0p0WWQ1UkpFdkRKRVFvd1phdEdiSnRrZjhTb3pWVzM3NWd2Tl9vb0NmRlJNcHN6SXpFbE83VzFmTTBuaUhiX2NVYy1BYkpFX2RHRlhsTVRvRTRMclZ3N3hpNGhUNl9lM2VrYzhsS19ra1QzRXdrbTlIaHVXSVlTckJKaE93?oc=5",
      "source": "Le Monde.fr",
      "published": "2026-11-30T02:30:56+00:00",
      "summary": "Victoria Ivleva, the Russian photographer who documents the war from Ukraine&nbsp;&nbsp;Le Monde.fr",
      "image": ""
-    },
-    {
-     "title": "Snowy Hydro warned government of \u2018significant pressure\u2019 on cost six months before blowout disclosed, inquiry told",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
-     "source": "The Guardian",
-     "published": "2026-11-30T02:26:21+00:00",
-     "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project\u2019s cost issues in March 2025Get our daily political email, free app or daily news ",
-     "image": "https://i.guim.co.uk/img/media/f80a67ee3d6d93fda75cbcd20a2509059a8dea24/733_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=07364cb4b871bf0b47da0755c3a847d1"
-    },
-    {
-     "title": "Israel to seek death penalty for Palestinian in first case under new law",
-     "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T02:04:11+00:00",
-     "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T06:02:20.414760+00:00",
+   "fetched_at": "2026-11-30T06:32:23.607746+00:00",
    "stale": false,
    "items": [
     {
      "title": "Trump calls results of Spain\u2019s snap election \u2018great news\u2019 as Israel hails right-wing victory",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3Z5ejVDMThUa0s5ZTZiV3lOVFBwMlBrLTlXSmtmaUNSSjFua1prbGNnbUp3MS0yOVZHQzJ6cE1pUjFMa3VROWRjeFFFWk5zbmV3Q2hCZzA2R3lLR01JNjNlcVp2U3NfMUxpZjBVMDEyTnhMOGlnbXZodEhrQlNzQWRxaTFlejdSS251c2NiVEkyYU1TS29yX2hRSHJCQWw3SGVLb3NGM1dmRDg1d2tXRnJJOGRXSlpVUVdVbm9Xd2pYMmJkdGNRejhn?oc=5",
      "source": "Anadolu Ajans\u0131",
-     "published": "2026-11-30T05:59:14+00:00",
+     "published": "2026-11-30T05:58:54+00:00",
      "summary": "Trump calls results of Spain\u2019s snap election \u2018great news\u2019 as Israel hails right-wing victory&nbsp;&nbsp;Anadolu Ajans\u0131",
      "image": ""
     },
@@ -237,7 +237,7 @@
      "title": "Spain election exposes deep divisions over Sanchez\u2019s legacy",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzRfbFRwdFpEYmRuRXZvWVBsQXlTQWhQMmlPYmFuREZwS0FUdmlPM1E3ODhFZ0VJbVlPdDM1ZTZON01Nek5GV05Ed0o0ZHA0TnNqSm1DOXpKVjdOcmRYTEExYWQwZjZZalNfQnNQQ3hqaEdhVi11TGYtX21kN00wOWxXVmR1UVV3elNqazRfVVBDOVFVTWlNakRXWXNQOVBnejY3U0laQTVqd3pxWVRB0gG0AUFVX3lxTE9XWWQ2aG5wdWVPTGpmUkdQZndRQTNRdkVJZUJBV0I1NHFoVGY1ZFI2VkdtS05SSGFQRGFDMkVLSWY5eE11S0V0UHNzSTRMRXBhX25HR0czTWxma1Fvb1BHaGh1NmhGX1ZYUHhsOWN1a2Q4OWFfNWFYdTFWY2FJQmlvLTNMQURRTmV6ekpjeXM3QXNNbkVWVWN6UUJiT2txaGxOeGhSYVQ5WVhvd0tFRXBiakVqUw?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-11-30T05:48:45+00:00",
+     "published": "2026-11-30T05:50:36+00:00",
      "summary": "Spain election exposes deep divisions over Sanchez\u2019s legacy&nbsp;&nbsp;Al Jazeera",
      "image": ""
     },
@@ -267,11 +267,11 @@
     },
     {
      "title": "One Nation, a Greens-Labor bloc and a socialist? What the Victorian election results mean for the upper house",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcGpFUnJZRUVvQTRybzNGODJmdG9GYUlYX3ppZ1RwWjREWVNZR2lxeHBhSmVFMmNHWElZbjZLZ3ZEeEtiUFkwSTY4WnBPbXJKQ2o1dHZIRmlpeURUUWlhWmc4RXdLZW9ZVS04VUlxdkF5UHhIWE8wT2RtUzFTV2FjanNpd0xGUWE3YkZhMXNFbDE4N29jMERHa0R2ZmNaWXNwTFVneXZmeG85THNaakVpcHhBMHQxTml2MGZENEd2SFpjc3pudE5VQ0tfUlprcW1VSjlYUWJacnVLa0JFVXc?oc=5",
      "source": "The Guardian",
-     "published": "2026-11-30T05:41:31+00:00",
-     "summary": "Pauline Hanson\u2019s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to departVictorian election results: live",
-     "image": "https://i.guim.co.uk/img/media/614ef733359e4277c28a8023999907172b08202f/591_0_5906_4725/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=d00fc9940611b9ca4b726fd4713fc7eb"
+     "published": "2026-11-30T05:41:00+00:00",
+     "summary": "One Nation, a Greens-Labor bloc and a socialist? What the Victorian election results mean for the upper house&nbsp;&nbsp;The Guardian",
+     "image": ""
     },
     {
      "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting",
@@ -287,6 +287,14 @@
      "source": "BBC",
      "published": "2026-11-30T05:19:34+00:00",
      "summary": "Spain's conservatives celebrate election result, but can they govern with far-right Vox party?&nbsp;&nbsp;BBC",
+     "image": ""
+    },
+    {
+     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GX2YtdFlLVWx3cjlab0tmbmxZdGdDUnZseUphNm1KV0VhVW1sMlI5S2ZFeXNDbzFQNnE0ZVppTUU4NzY0Qy1VS1NES0owMGhyWVMyOWdRWllnQnVaajZvblV1dmYtWHFvVzJycWtPTzlSVG5BMjBNUUEtRWYxUQ?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-11-30T05:00:05+00:00",
+     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
      "image": ""
     },
     {
@@ -312,28 +320,20 @@
      "published": "2026-11-30T04:34:32+00:00",
      "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
      "image": ""
-    },
-    {
-     "title": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-     "source": "AP News",
-     "published": "2026-11-30T04:25:00+00:00",
-     "summary": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez&nbsp;&nbsp;AP News",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-29T23:01:10.223239+00:00",
-   "stale": true,
+   "fetched_at": "2026-11-30T06:32:23.607749+00:00",
+   "stale": false,
    "items": [
     {
-     "title": "Canadian FM: We\u2019re entering this new world in a position of strength",
-     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T16:04:53+00:00",
-     "summary": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
-     "image": ""
+     "title": "UK house prices forecast to hit 25-year low relative to incomes",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+     "source": "The Guardian",
+     "published": "2026-11-30T06:00:30+00:00",
+     "summary": "Zoopla figures reveal ratio to fall to 5.5 by end of 2027 \u2013 but interest rates and energy bills still impacting ability to buyHouse prices in the UK are expected to hit a 25-year l",
+     "image": "https://i.guim.co.uk/img/media/f257e3430a7393ebdc20637ea637e3568fcde384/898_0_7202_5760/master/7202.jpg?width=140&quality=85&auto=format&fit=max&s=282c2b2f9b34815bf71032b7c507d885"
     }
    ]
   }
