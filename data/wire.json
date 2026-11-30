@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T12:33:24.216317+00:00",
+ "generated_at": "2026-11-30T12:33:42.891656+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-30T12:33:24.216290+00:00",
+   "fetched_at": "2026-11-30T12:33:42.891637+00:00",
    "stale": false,
    "items": [
     {
@@ -22,7 +22,7 @@
      "image": "https://i.guim.co.uk/img/media/3997e4185036c6620eb0e6f8a6b2c73d3e89dda8/249_0_4449_3560/master/4449.jpg?width=140&quality=85&auto=format&fit=max&s=c6f91e5cdb6593aa7a9605ea5d99040d"
     },
     {
-     "title": "Spain's conservative party wins election. And, Congress has And, Congress has 2 weeks to avoid shutdown",
+     "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
      "source": "NPR",
      "published": "2026-11-30T12:20:11+00:00",
@@ -44,6 +44,14 @@
      "published": "2026-11-30T12:16:41+00:00",
      "summary": "S\u00e1nchez lost majority to rightwing parties in snap election after eight years in officeSpain\u2019s rightwing parties win majority, ending S\u00e1nchez eraS\u00e1nchez also repeated his upbeat me",
      "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b"
+    },
+    {
+     "title": "New trend in climate policy: Every country for itself?",
+     "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-30T12:08:41+00:00",
+     "summary": "Despite the disagreements at the recent COP31 climate summit, are there positive signs for the environment globally?",
+     "image": ""
     },
     {
      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine \u2018war on drugs\u2019",
@@ -108,19 +116,11 @@
      "published": "2026-11-30T11:42:03+00:00",
      "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the latest government data ",
      "image": "https://s.france24.com/media/display/91a0f4b0-ecb1-11f1-a386-f9cf020caef6/w:1024/p:16x9/EN-20261130-111250-111435-CS.jpg"
-    },
-    {
-     "title": "A look back at Duterte\u2019s \u2018war on drugs\u2019 as ICC trial begins",
-     "url": "https://www.france24.com/en/video/20261130-a-look-back-at-duterte-s-war-on-drugs-as-icc-trial-begins",
-     "source": "France 24",
-     "published": "2026-11-30T11:40:41+00:00",
-     "summary": "The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users an",
-     "image": "https://s.france24.com/media/display/6092ede8-ecb0-11f1-8b6a-f3f429403790/w:1024/p:16x9/EN-20261130-110224-110430-CS.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-30T12:33:24.216303+00:00",
+   "fetched_at": "2026-11-30T12:33:42.891645+00:00",
    "stale": false,
    "items": [
     {
@@ -162,14 +162,6 @@
      "published": "2026-11-30T11:40:41+00:00",
      "summary": "The trial of the former President of the Philippines Rodrigo Duterte at the ICC in the Hague opens this Monday. He's accused of orchestrating mass killings of alleged drug users an",
      "image": "https://s.france24.com/media/display/6092ede8-ecb0-11f1-8b6a-f3f429403790/w:1024/p:16x9/EN-20261130-110224-110430-CS.jpg"
-    },
-    {
-     "title": "Weekend Round-Up War in Ukraine Brief \u2013 Europe",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2xBTXNXX2NaQTh5UHEyYWlHc05rSkhSYkRmMTRRMDJldzdidDVLZHdaT05BWnIzdUNZaVAzZHo3dXRIeVdnUHFISTNMVi1DTFdnc3RMLUdwZHdzZU1FRnNyLWo3eWxPWEtLVjhGR21Dc3NYU0NNcVZ4LWNtQ2J3SDBvZWhmSmM?oc=5",
-     "source": "Eunews",
-     "published": "2026-11-30T11:40:34+00:00",
-     "summary": "Weekend Round-Up War in Ukraine Brief \u2013 Europe&nbsp;&nbsp;Eunews",
-     "image": ""
     },
     {
      "title": "Trump to Gaza: How will Spain\u2019s right-wing win change its foreign policy?",
@@ -218,11 +210,19 @@
      "published": "2026-11-30T11:19:28+00:00",
      "summary": "Lavrov Says Russia Will Consult Europe on Ukraine, Rejects Ceasefire and Warns of NATO Risks: 8 outlets compared&nbsp;&nbsp;NewsCord",
      "image": ""
+    },
+    {
+     "title": "Buckle up: escalation is inevitable. Russia\u2019s war is spreading across Europe and beyond. Blame the Kremlin, not Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdHIwSklyakh0ZS01dFNxN212enFGMnM2RlUzZUFXQi1qaldIeS1ZSTR1bTdQTVhKMVIyRmg2Y2ROSlRXUmhSb2ZRV1R0cER3SHVLdUlGdFRLdzJWOU1XOUJ4aDJSYm45a0Z5Y1RDdHc3bkFpNjFzNVI0OEZ1TmZSVVotOFJlMXNHZjVQeUhNblhxemdaVWd6NWNXbFkxQVpPWjMtQ1NMbWlkZmtyVUdWNGFBUEREZjdPcDlpUUJTeHl3WjBDdk9oUTBNMkF4SHoyVnlWR3JfY1NrNHZuQmc?oc=5",
+     "source": "EUobserver",
+     "published": "2026-11-30T11:12:14+00:00",
+     "summary": "Buckle up: escalation is inevitable. Russia\u2019s war is spreading across Europe and beyond. Blame the Kremlin, not Ukraine&nbsp;&nbsp;EUobserver",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T12:33:24.216306+00:00",
+   "fetched_at": "2026-11-30T12:33:42.891648+00:00",
    "stale": false,
    "items": [
     {
@@ -263,6 +263,14 @@
      "source": "Persuasion | Yascha Mounk",
      "published": "2026-11-30T12:15:49+00:00",
      "summary": "How Spain\u2019s Left Bungled the Election&nbsp;&nbsp;Persuasion | Yascha Mounk",
+     "image": ""
+    },
+    {
+     "title": "New trend in climate policy: Every country for itself?",
+     "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-30T12:08:41+00:00",
+     "summary": "Despite the disagreements at the recent COP31 climate summit, are there positive signs for the environment globally?",
      "image": ""
     },
     {
@@ -312,19 +320,11 @@
      "published": "2026-11-30T11:54:00+00:00",
      "summary": "Beaufort Middle School to enforce new phone policy starting Monday&nbsp;&nbsp;WTOC",
      "image": ""
-    },
-    {
-     "title": "The election campaign ended for Diego Morales, but not the campaign spending",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQeDUxOWpXSGVSVXBLU1dIV0xKU0Z6RFRZeTd4alVPMEtwWC1BZi1qdEo2TXpmcTd5cWJMQVRDcmhaNzBzaXg4aGFUWUJucURfVkFYNzFlaFhNRjg2NF9rR3JnZHhLLU1wWTFXcGNnUUFHNDZIS2RXVE1UbkVNMFBjNkhEQ1ZvcEhFcU5hb0xjYzk5ZDdGTEEwZnVnRHNPRVFaakRZT2pLdWJxS2kzMDhaM0cwRUgyeXlKQWhzRk1zMWMtSC03b1EwWmJZVUpkR2o4U1U5dDNuWnUxVUN0WnVmcm9vVndTVC05TWZ4ay03dHF6aUdrMHV0bklka2hrcjBFU0s1cmVpTVAyNHBTb0FvVE9zUDRxUUFldi1xWlJLLVltRDcxbXZRUURmT2ZiSExhTlRfVkxjXzRZZw?oc=5",
-     "source": "WTHR",
-     "published": "2026-11-30T11:49:00+00:00",
-     "summary": "The election campaign ended for Diego Morales, but not the campaign spending&nbsp;&nbsp;WTHR",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-30T12:33:24.216308+00:00",
+   "fetched_at": "2026-11-30T12:33:42.891649+00:00",
    "stale": false,
    "items": [
     {
