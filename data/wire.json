@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-11-29T23:31:14.853346+00:00",
+ "generated_at": "2026-11-30T00:01:19.265609+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-29T23:31:14.853322+00:00",
+   "fetched_at": "2026-11-30T00:01:19.265584+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "S\u00e1nchez says it is a \u2018sad night\u2019 for Spain as he concedes defeat to rightwing parties \u2013 as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-11-29T23:47:35+00:00",
+     "summary": "PP and Vox clear 176 seats required for majority, ending S\u00e1nchez\u2019s eight-year rule as Socialist prime ministerFollow official results on our interactive toolin MadridMeanwhile, our",
+     "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
+    },
     {
      "title": "Spain\u2019s conservative People\u2019s Party celebrates election victory",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
@@ -12,14 +20,6 @@
      "published": "2026-11-29T23:19:13+00:00",
      "summary": "Supporters of Spain\u2019s conservative People\u2019s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
      "image": ""
-    },
-    {
-     "title": "S\u00e1nchez says it is a \u2018sad night\u2019 for Spain as he concedes defeat to rightwing parties \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-29T23:17:13+00:00",
-     "summary": "PP and Vox clear 176 seats required for majority, ending S\u00e1nchez\u2019s eight-year rule as Socialist prime ministerFollow official results on our interactive toolin MadridMeanwhile, our",
-     "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
     },
     {
      "title": "Formula 1 fans say it\u2019s \u2018worthwhile spending the money\u2019",
@@ -38,7 +38,7 @@
      "image": ""
     },
     {
-     "title": "SPAIN ELECTIONS",
+     "title": "Voters in Spain cast ballots in hotly contested elections",
      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
      "source": "NPR",
      "published": "2026-11-29T22:23:49+00:00",
@@ -78,7 +78,7 @@
      "image": ""
     },
     {
-     "title": "Spain\u2019s rightwing parties win majority as S\u00e1nchez faces end of eight years in power",
+     "title": "Spain\u2019s rightwing parties win parliamentary majority, ending S\u00e1nchez era",
      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
      "source": "The Guardian",
      "published": "2026-11-29T21:49:11+00:00",
@@ -120,9 +120,25 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-29T23:31:14.853333+00:00",
+   "fetched_at": "2026-11-30T00:01:19.265596+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Russia awaits Europe's stance before considering broader Ukraine negotiations",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1hfZGNRdFl6Y3BRMjhocVJFUFBUekhCZGYySFd3SEs2aEM4RFBqblFVdzNZRmZGaWxMMkNlUndOV1FIZDNGRzFEOEN0bWFDeDM2akx4SVVKM2lKY3dHZzF5dnlQWkpoMExUeW1kTHNYM0NSR0QxUC1LY1Z6UXNkVVBIYzVabzNndW9YNml3aUR2aU5HVzN0XzZ1VE1GcXJzMHBuakhRbFpfUERZbHZqRnB0S3Mya19MRlBlQzA5azE4NHlZQ1Br?oc=5",
+     "source": "Anadolu Ajans\u0131",
+     "published": "2026-11-29T23:42:30+00:00",
+     "summary": "Russia awaits Europe's stance before considering broader Ukraine negotiations&nbsp;&nbsp;Anadolu Ajans\u0131",
+     "image": ""
+    },
+    {
+     "title": "Almost half of Poland backs severing diplomatic relations with Russia",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUoyRDY3ZUxqLTJrQy16NmdNbDFKbE1PbmZNNTduSnFsaW9aOHdaWUNhNUt2NHRZYkhNc09obDk1Zzc5T0NTLTVIUFBZR05BVlJiNE1aSTJEdGFRanJXWDktNzZCOFRrTG5vSjd2b3NrOXh4LXZ6TTBDTC1VQlBfZFZvRUN1Zl81WXc?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-11-29T23:27:34+00:00",
+     "summary": "Almost half of Poland backs severing diplomatic relations with Russia&nbsp;&nbsp;The Jerusalem Post",
+     "image": ""
+    },
     {
      "title": "Bukele threatens Haitian gang members if they do not surrender",
      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
@@ -202,35 +218,91 @@
      "published": "2026-11-29T19:55:00+00:00",
      "summary": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat of drone attacks&nbsp;&nbsp;The Guardian",
      "image": ""
-    },
-    {
-     "title": "Former colonel arrested for alleged atrocities during Guatemala\u2019s civil war",
-     "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T19:34:45+00:00",
-     "summary": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-     "image": ""
-    },
-    {
-     "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T19:32:45+00:00",
-     "summary": "Israel\u2019s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T23:31:14.853336+00:00",
+   "fetched_at": "2026-11-30T00:01:19.265599+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Right-Wing Bloc Wins Spanish Election, Defeating S\u00e1nchez",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-29T23:57:58+00:00",
+     "summary": "Right-Wing Bloc Wins Spanish Election, Defeating S\u00e1nchez&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "Conservatives, far-right on track to oust incumbent Sanchez in Spain's election",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUd0ckxXUkhUNnM4enQ2VENNYW9iT1BCNGtOaUxsY0tHNHhQRW9kemVnaUlOY1E3dEdmbkFvb3k1YlFOdjNEdVBCWTJzbzhZckY3cmNudEc3YjFQaFJvYUpBWFltTlV6QmJRSmZNRkxoSHNmUjV5ZktLRWRaYXBxbXpsNA?oc=5",
+     "source": "CBS News",
+     "published": "2026-11-29T23:57:17+00:00",
+     "summary": "Conservatives, far-right on track to oust incumbent Sanchez in Spain's election&nbsp;&nbsp;CBS News",
+     "image": ""
+    },
+    {
+     "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGdTZWFjSV9yZnpxQllDTTMyMWsyU3N0V2NZQ1Mtb3hKeEFla3VkODZ3TFhDMEFsb1V0WjVoYi1ERjdYRE83VzNnVlJmXzRwb3FmRUVRVHdzOTU3TDRnNE1HdFMxTi1oME5TRzlZbV9BUHpFUWhKMTJuQ2llS2JlMS1ReFd6WHplZlNQNWR2bw?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-29T23:56:59+00:00",
+     "summary": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "S\u00e1nchez says it is a \u2018sad night\u2019 for Spain as he concedes defeat to rightwing parties \u2013 as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-11-29T23:47:35+00:00",
+     "summary": "PP and Vox clear 176 seats required for majority, ending S\u00e1nchez\u2019s eight-year rule as Socialist prime ministerFollow official results on our interactive toolin MadridMeanwhile, our",
+     "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
+    },
     {
      "title": "Pedro S\u00e1nchez, Spain\u2019s left-wing anti-Trump, is ousted in national election",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3lqWkRraWNJM18xZVJKYmx3ZTBXUzhqQVIzT1NoN3pZRHQyaXBoLWdEVGV1cTRiTDNNeGlfaUMyVWpoVHZ0MmNTczlPamIzZnhmeEhKLWVCM2hqSWphVVFqYTBndmZPay04RGJrMFhaUk5ZQktUR0FwZVpqV3F5SkdQUE1BdVRPZ1U1RlNKMEFUTjNMUUUtVHNrcXdCcF9PRVNSTkVPa3ppOXItT2pNNV8zbWRLVW40NHc?oc=5",
      "source": "The Washington Post",
-     "published": "2026-11-29T23:29:47+00:00",
+     "published": "2026-11-29T23:46:55+00:00",
      "summary": "Pedro S\u00e1nchez, Spain\u2019s left-wing anti-Trump, is ousted in national election&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "McKenzie County finalizes 3,347 general election ballots ahead of December board transition",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRTU3MGlVSVd4eHVFZWJxdXRKYVhJNUVsS293allVQXFBaTBwU0VlN3FXdGR3U0J0TFQzRS1nUVllS1E1cnd2R0ZZQS1SeFY5aC10RFltNjExZGFCOFdta3VjNWt4dlM3RDI0YnJ2Vl8tczFMaEVwV0hFN1JJLXd0WTR0U0FlNHlyVHVRTHMzQ1BDLVd2WmczMjVZZ0lLQkk4dWVSZVBjSlJLRXRrVkJ4T01Xd1MtUGttSDVTN3JST2NMbEtHRHh0alkzbFA?oc=5",
+     "source": "McKenzie County Farmer",
+     "published": "2026-11-29T23:42:21+00:00",
+     "summary": "McKenzie County finalizes 3,347 general election ballots ahead of December board transition&nbsp;&nbsp;McKenzie County Farmer",
+     "image": ""
+    },
+    {
+     "title": "Reaction to Spain's People's Party winning the election",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmJjc3BzZE0tSkVMUDZ1VUp0UDgxMXdpV0p0cXVPZk4tajF4ZDJteC1kTWFLeUxPSTFpX3VmRmxvUWQtSGgteG5lMkdGR0UwdUpOTW90Q29GSFY0WFg1VGRSa3pMcUY1ajkxc0NGZmxNSFczaC1KVVJoN0FlTWE3TVR2dW5sZmZWOElxRFgySFB5MDhKcVRuR2RqZw?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-29T23:39:51+00:00",
+     "summary": "Reaction to Spain's People's Party winning the election&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
+    {
+     "title": "Analysis \u2022 Eisenkot is making the best of a weak hand of cards",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSk4wNjNXTTdLY1RUb0s5T1o5Z0NtSEtRTEk1TDA2OS1qdTVVeUVmYkpXV3IxVGFUZTVjV0VjdjZibnlJOVVSU25vcTYxSlhwMlpFVDBlM0tPTTVWd3FfZWI1bGIyQnZmbUtjVTh4T0gxVjhXQmpmTG4yRmxkMXUtNC1hcGtGQVhweTQwOHJmbnJVOFNBNHBFalJOd2dBa1VqUTV2cEMtV1FtVEdCajNoOW5hT1g4SE1SY3dEX2JOblg3dlI2RmZKc1R4Q1FsZ3hDYVpUUDNUenJBcUpncjdPdlpHZ1FQTlRqeUpjQUNPRDdoZWFFZDVFeUczQnozQXVv?oc=5",
+     "source": "Haaretz",
+     "published": "2026-11-29T23:28:00+00:00",
+     "summary": "Analysis \u2022 Eisenkot is making the best of a weak hand of cards&nbsp;&nbsp;Haaretz",
+     "image": ""
+    },
+    {
+     "title": "Right, far-right parties set to win Spain\u2019s elections",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb29jM2Z1WUZKZXpFcHpibk5Zd3pQUEZVZVUzZmcwNEcxWTY5Q1VlTFIzNTBLTUdLT0tGRGx5VGVJWFZkS1NoWWtGR3NOeEVUcWRhY2dmWFZJVkphN0RGZ2FzWWxieE1ZT1E5V3Vvc0tnbnFQWHRITGYwM2xKLWFmb0tlRE5PMnBKREdRbmI1NG1DdFNQQ2o3RVhBRWl3el9DdVp0bVN2amxVM1R6SkpQaHRxMHVET1HSAbwBQVVfeXFMT3JnaVFPVXhkZ3E1QUpLVUFaeVJaY1NUcWVxWlR0cEtlbjc4eWFiSDUwUDQzTS1OMkFhdVFOOWx1dzhoWWIzSFBuYWtVSmdhc2ZCb0c1cUYwTmxmTlJLUnpVOXFxRlpDTGVzR2theWJtX0hKNUlCeFlycDd4T2FVWFVpc1pQZmY0NFFDWkd4eXBjc2NVUUl0TUV5dldfOGF0aWxzMVRISlpXNXVnaUJCdzExTFRpUW80NTFPVDE?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T23:27:02+00:00",
+     "summary": "Right, far-right parties set to win Spain\u2019s elections&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "What happens now after Spain's general election?",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
+     "source": "Reuters",
+     "published": "2026-11-29T23:20:48+00:00",
+     "summary": "What happens now after Spain's general election?&nbsp;&nbsp;Reuters",
      "image": ""
     },
     {
@@ -242,83 +314,11 @@
      "image": ""
     },
     {
-     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-11-29T23:20:04+00:00",
-     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "Pedro S\u00e1nchez and PSOE Lose High-Stakes Snap Election to Right-Wing PP\u2013Vox Bloc",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGJmS0lpY2ZTdUdrczlRR1E1Z04wZ2FxcTc2SVYzV3JqRUpTMDg0d2hPalIyMDcwNy0zRHhtaG11UG9ULWMxNGtVY2V4UzZ6V1k2ZGRMX0lqdGRJS0wwYWk3d0hjOGhSOEtNQmNWdFQ1OUM3dTFzZTZORUJMU2kwb3UxMWZud3dEVE85SlVucW9nMjFHaFFDZFJWcDE?oc=5",
-     "source": "Hungarian Conservative",
-     "published": "2026-11-29T23:19:00+00:00",
-     "summary": "Pedro S\u00e1nchez and PSOE Lose High-Stakes Snap Election to Right-Wing PP\u2013Vox Bloc&nbsp;&nbsp;Hungarian Conservative",
-     "image": ""
-    },
-    {
-     "title": "S\u00e1nchez says it is a \u2018sad night\u2019 for Spain as he concedes defeat to rightwing parties \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-29T23:17:13+00:00",
-     "summary": "PP and Vox clear 176 seats required for majority, ending S\u00e1nchez\u2019s eight-year rule as Socialist prime ministerFollow official results on our interactive toolin MadridMeanwhile, our",
-     "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a"
-    },
-    {
-     "title": "Explainer: What happens now after Spain's general election?",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-29T23:12:10+00:00",
-     "summary": "Explainer: What happens now after Spain's general election?&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "Trump hails Spanish PM Sanchez\u2019s election defeat as \u2018great news\u2019",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXhneE5LdzhBd2RvNXBCNDcxeW1yNm10dDhmYm5OODBlVGpJM3E0Vmlxd1pzVG1FdjhwSzQ4T29ZdFdDMGMtZUo0bnEyZ0lNNVIwdDN4S3FFdFFCalhKWlJsRDdxNkRWZ2V3QVptQVFybGFBY0x1OU1hTUJPOEtBbmVMMXg3MGhFcXBjRFQwRG9lNlltZ0FmZUNSUXBqZEJYRWZTLVVpSkRjRm5v0gGyAUFVX3lxTE92S1pMU1RRQmd5YW91QkROZGpTdlYtRnJUcV9mZXdvMUlmcXM4U3NQRFB4YlRuTHl6NEk0eG10ZWplczFoUFJpRDNzd1FUb0RYM2FQTXFUZDQxaDZvNTJMZ3FYclQ5czBmOWVzazNIMnNFck5uUUV6RXRGYjN5YzktaVhfZlZCVWhUR2VRRGpGU3EwRWdaR25WeXBpSWZfYW9CcS1JVE5kdDl0cFFoRzdBZUE?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T23:08:33+00:00",
-     "summary": "Trump hails Spanish PM Sanchez\u2019s election defeat as \u2018great news\u2019&nbsp;&nbsp;Al Jazeera",
-     "image": ""
-    },
-    {
      "title": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNTk3TWNvVDVVMDgwSW5OUU1mcy1MRGhRbVZ2ZDE3NFYwbC03U3VHdHpXN1k4LUdobVdVc1VlazRvZkRRMTlMUmtEYzJMSk5jMlpVeVY1UzNHbF9nc3dDWW9rQ1M2bFhiMGI1ZVBrOFpKWnFXRDZOalZLX1lDblJFN1g5a0EtWTlLWXFNc2xFa1VUdE5CbHA5MWc3b09wWGdQRDIzTXdFV3BncGEtUkZjQlBDbjB1VzNwVXpsZWlNdGE1ai1JaF8zLTFuUUpER3dhQzJvSjQ4MGFMVlNBNVpQS3JqUTZUTlNlWEFiNllBbVJxQTRQazM2RVl5U3E?oc=5",
-     "source": "KTVN",
-     "published": "2026-11-29T23:06:49+00:00",
-     "summary": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez&nbsp;&nbsp;KTVN",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s Election Could Oust S\u00e1nchez, a Left-Wing Hero Abroad",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEx4ZFJtQ29abU82T0JRdzZncVpsZWE5ZmJnbFJsR0otLWJqUXJhdlJqelAyM191ZzJ0ZnQtMkh6SmJycTk1M2ptSzNxSTZDekl0OW12bHF5bXNPbGhlMVd0aTBEaFdTTjF4a3ZzNlJuZFg2Rmo4MXo0V1pFN3dyeXpzd0xpeEx1V2VaTmwxZ2lJWTU4azg1WFluaw?oc=5",
-     "source": "The New York Times",
-     "published": "2026-11-29T23:04:45+00:00",
-     "summary": "Spain\u2019s Election Could Oust S\u00e1nchez, a Left-Wing Hero Abroad&nbsp;&nbsp;The New York Times",
-     "image": ""
-    },
-    {
-     "title": "Spain's Record 79% Turnout Could Not Stop the Right: Historic Night Ends S\u00e1nchez's Eight Years in Power",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2RDRW1vUnQ3OWFlcHI1ZnkxUExvbmx6NHVGWXFKeklla0hNLVBzSEY2Q25EQ3F1Tnh4LU1ycDREeGNGejg0RzlPWTFlZGVXLWlNTjk2d28wd29RZ0VuMDFvS09yZ3U3alBBSXFweFZaNllxMnVUTlhfTXl5Qk9CV2ZB?oc=5",
-     "source": "Latin Times",
-     "published": "2026-11-29T22:49:03+00:00",
-     "summary": "Spain's Record 79% Turnout Could Not Stop the Right: Historic Night Ends S\u00e1nchez's Eight Years in Power&nbsp;&nbsp;Latin Times",
-     "image": ""
-    },
-    {
-     "title": "Spain's Sanchez calls conservative leader Feijoo to congratulate him on election victory",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFhHWHdKRmctT25nMzdoZS12VGNWdFo4MTJuUGlZNFBqQUpMVi1tcGE2OVQwNE9hLW5JcGV2Y1RwdXp6MW5OeTRnaDJsblhDeThKdlcybkljQTZNWHlWZW1SNEhXQ0hRMHZNcENScGVENHNPLXBkblFRb2R5TU1FLS0xYmM0V3VsbHZzUmRhLUhIeElMX2xHcGZ4RG51ME81cVpJbU1vRFQ3SDZ0eWhaYzBCVUs2cy1IYllMLXliQVNvMEltSmc?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "published": "2026-11-29T22:46:46+00:00",
-     "summary": "Spain's Sanchez calls conservative leader Feijoo to congratulate him on election victory&nbsp;&nbsp;Anadolu Ajans\u0131",
-     "image": ""
-    },
-    {
-     "title": "Reaction to Spain's People's Party winning the election",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmJjc3BzZE0tSkVMUDZ1VUp0UDgxMXdpV0p0cXVPZk4tajF4ZDJteC1kTWFLeUxPSTFpX3VmRmxvUWQtSGgteG5lMkdGR0UwdUpOTW90Q29GSFY0WFg1VGRSa3pMcUY1ajkxc0NGZmxNSFczaC1KVVJoN0FlTWE3TVR2dW5sZmZWOElxRFgySFB5MDhKcVRuR2RqZw?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-29T22:42:09+00:00",
-     "summary": "Reaction to Spain's People's Party winning the election&nbsp;&nbsp;Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3UxY0dIdUxPOXpNblNObUZvcFFXV3hOTnlkVUFRNGZlbURUZFNMLXB0YXZLRERUNHBPRjNFZ3VveGtMNWctczJkS3kwZm5xSFloN21xemdlRGJ5bTRfSDJCb2JIaERHMFJQbHk2VEIzU0FzRVowdklGbDVCR1F1Y3JOdU5Zc3Y3Y0poMnRWQ2ktRFhneTlXTzVQVnlCUjFQNjJ1M2l0RzREUnhmTmRTd05ZNHZOTkdKdHdKVm5mN3U?oc=5",
+     "source": "Chicago Tribune",
+     "published": "2026-11-29T23:19:10+00:00",
+     "summary": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez&nbsp;&nbsp;Chicago Tribune",
      "image": ""
     }
    ]
