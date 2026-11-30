@@ -1,10 +1,34 @@
 {
- "generated_at": "2026-11-30T19:04:35.760276+00:00",
+ "generated_at": "2026-11-30T19:34:39.838173+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-30T19:04:35.760250+00:00",
+   "fetched_at": "2026-11-30T19:34:39.838148+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "What Spain's election means for Europe",
+     "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-11-30T19:23:04+00:00",
+     "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+     "title": "House Democrats plan to ban US officials from prediction market betting",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+     "source": "The Guardian",
+     "published": "2026-11-30T19:21:58+00:00",
+     "summary": "The proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and PolymarketTwo congressional Democrats are ",
+     "image": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=2f4bcb10d30ac4ede6856eb49f3ee040"
+    },
+    {
+     "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-11-30T19:07:22+00:00",
+     "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrowSign up for the Breaking News ",
+     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
+    },
     {
      "title": "\u2018New settings, new stakes\u2019: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
      "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
@@ -78,14 +102,6 @@
      "image": ""
     },
     {
-     "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-30T18:19:02+00:00",
-     "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and SenateSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming ch",
-     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
-    },
-    {
      "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
      "source": "Al Jazeera",
@@ -100,35 +116,59 @@
      "published": "2026-11-30T18:10:34+00:00",
      "summary": "The latest move in a back-and-forth brawl between the access to each other&#039;s media content.",
      "image": ""
-    },
-    {
-     "title": "Verdict due in trial of Emilie Konig, one of France\u2019s most prominent female jihadists",
-     "url": "https://www.france24.com/en/video/20261130-verdict-due-in-trial-of-emilie-konig-one-of-france-s-most-prominent-female-jihadists",
-     "source": "France 24",
-     "published": "2026-11-30T18:07:26+00:00",
-     "summary": "Emilie Konig trial reaches its final day today, Monday 30 November 2026, in Paris, with the verdict expected later today. K\u00f6nig became one of France's most prominent female jihadis",
-     "image": "https://s.france24.com/media/display/e681abd2-ecd9-11f1-8e09-2196f73d5710/w:1024/p:16x9/EN-20261130-170721-170909-CS.jpg"
-    },
-    {
-     "title": "Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?",
-     "url": "https://www.france24.com/en/video/20261130-sarkozy-guilty-of-criminal-conspiracy-what-does-ruling-mean-for-former-french-president",
-     "source": "France 24",
-     "published": "2026-11-30T18:06:23+00:00",
-     "summary": "A Paris appeals court on Monday upheld former President Nicolas Sarkozy's criminal for conspiring to raise campaign funds from Libya, \u200bhanding him a five-year \u200cjail sentence that h",
-     "image": "https://s.france24.com/media/display/7408f0d8-ecd9-11f1-8981-f9cf020caef6/w:1024/p:16x9/EN-20261130-170220-170641-CS.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-30T19:04:35.760263+00:00",
+   "fetched_at": "2026-11-30T19:34:39.838160+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-11-30T19:25:49+00:00",
+     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "Bringing Ukraine war to Mediterranean would be \u2018 mistake,\u2019 Italian premier says",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUNyZ0N6UjRwQl9VVXAtcFpEaV9UdC1XZWNNMXNkczFySXBOM0FmbkJDckZzZ1ZQdVJuZ25jell6Tl8zeldCbUJzSVJ5U3ZvTXVjY2ozVGFNWTdYaWtCUEFKc3JwT2xVODhrZGxCZVhPR2s0MDREbVY0SjNzWHE1SFFZUXpPYTlsVzhkcVAxLV9senVESWJCQ2JfVkozbVRXT1lLNWdWc1A2am9FSktWUWZrNFlkQQ?oc=5",
+     "source": "Anadolu Ajans\u0131",
+     "published": "2026-11-30T19:06:04+00:00",
+     "summary": "Bringing Ukraine war to Mediterranean would be \u2018 mistake,\u2019 Italian premier says&nbsp;&nbsp;Anadolu Ajans\u0131",
+     "image": ""
+    },
+    {
+     "title": "Merz: We Do Not Want the Russia-Ukraine War to Spread to the Baltic or Mediterranean Seas",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGJobUtHeW5YQkVSa0lkYlhkUTl1azhHZ1IzamE2ZVd6Zjd2Q2NEQjBldGVfNEZ3eHdjazNRUVBJbG9TdDRvRm1XazFNekF5ejVadjdNdVFBM3VYdUNZZ2tlYTRJb2o3VEoyRDdFODN0NUlNeDlPSXN3cUFOYjFEZFh5OVhLYjl1UFFLdF9GaUVyVHRSZ3duLVpQRXNDTUVPZGVSLXo5WUlpX2xKdDBhSg?oc=5",
+     "source": "8AM Media",
+     "published": "2026-11-30T19:03:33+00:00",
+     "summary": "Merz: We Do Not Want the Russia-Ukraine War to Spread to the Baltic or Mediterranean Seas&nbsp;&nbsp;8AM Media",
+     "image": ""
+    },
+    {
+     "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUzA4V21DcmN6VmlHeEF0ck44SUNURGl6WHgzdjdzRktyOGk1QWh6Y0FMYmpabHluSXhNVzhFS3NpaHVNMFUwcVlickhkbmhjSnFKSlYxZER1OVdneDVpeXZfaEllZnUyaTloZUY1ZlNOMFhIeUpkek1BdW9DSUl3dHZaWG56bHl4WFUxTzJ2eGNGaDZlWC1paGxPOEItMkkxTGNGdzBkdUpWNUNyQWI2dWQ0NGl4ZTUwTHJrNQ?oc=5",
+     "source": "The Kyiv Independent",
+     "published": "2026-11-30T19:03:18+00:00",
+     "summary": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says&nbsp;&nbsp;The Kyiv Independent",
+     "image": ""
+    },
     {
      "title": "Opinion | Putin\u2019s missiles hit Poland. Go shoot them down.",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3EzMzJVZUR0WTNBaTBvMEpqcktBZmtpTzZRZWlBVDllSmFYR21pTy1yUS1RUzdsOHlUR1JvSDc1ay1iZ0EtU1dYY19QZThrcTVUQk56SXROemV6UmxmZXNjcDlGRkxJWFZWNGhzb0YxRjR6amUyWm1tUF94enZidVVMOVlZVVlzTDZqc2tOaU52VDFQbjBvNEpxV0gtVWMtNFNoTGQteHI0em12bFlFUXVoZw?oc=5",
      "source": "The Washington Post",
      "published": "2026-11-30T19:02:13+00:00",
      "summary": "Opinion | Putin\u2019s missiles hit Poland. Go shoot them down.&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE1sTmczM29KOThqVlkteHhLUDc5eDVYLWFfenp1QUg0QXdUVXUzTVVaTHY2RW5zRlpONDBVZzMycWNmZHNMVERUaU1hVzk4Zjc1T21QTVZvTHQxVDd4cDhxbkhnb3ZaOXROT2pPRFBVYmJBMF94U0hDM1JDLW1vR0ZCSzhhM0cyRWxpMUs4aExaanJVaDZydw?oc=5",
+     "source": "AP News",
+     "published": "2026-11-30T18:59:00+00:00",
+     "summary": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv&nbsp;&nbsp;AP News",
      "image": ""
     },
     {
@@ -178,53 +218,69 @@
      "published": "2026-11-30T18:13:33+00:00",
      "summary": "US-backed body&#039;s envoy Nickolay Mladenov says Israel has approved the move to stand up Gaza &quot;Stabilization Force&quot;.",
      "image": ""
-    },
-    {
-     "title": "Residents claim victory as \u2018monster\u2019 UK warehouse is blocked from expanding",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/30/astley-whistl-warehouse-blocked-expanding-operations-greater-manchester",
-     "source": "The Guardian",
-     "published": "2026-11-30T18:00:00+00:00",
-     "summary": "Whistl faces restrictions on Greater Manchester hub after campaigners said noise was causing \u2018catastrophic\u2019 impactResidents who fought a legal challenge against a \u201cmonster\u201d warehou",
-     "image": "https://i.guim.co.uk/img/media/6f2cb4a2b83ba66663bcf75969ce8f31a104fac8/1543_83_7097_5677/master/7097.jpg?width=140&quality=85&auto=format&fit=max&s=ba6309db0b17d681b22349bb8ff7da1e"
-    },
-    {
-     "title": "Ukraine says it is ready to compromise, but Russia\u2019s Putin is not",
-     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T17:58:57+00:00",
-     "summary": "Ukraine&#039;s President Volodymyr Zelenskyy says he&#039;s ready for compromise, but Russia&#039;s Vladimir Putin is not.",
-     "image": ""
-    },
-    {
-     "title": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXFOMlJGcHRHVF9CYkcyTXRfZkYzc0dDMXBGT0VVc0c1UHJrZlNsVktWaE9CWHY1TEhOSG1kMi1Kam5MMXBRUHBKRmlsV3ZwUUk4dFcwTHVLeXlmalBIVWhsTkN2YWU2TWxDMHc5Sy01S3FJMFRicXRrM29FOFVGTFY5aG1NMW9qakRiODdKd3pmUFBqckFKWnlfeGVsNUlCTzdkaG5wUTZZUEpnS21BTXlsUG9ZMGU3NzVjanAxajhJdDVoclpNNQ?oc=5",
-     "source": "The Guardian",
-     "published": "2026-11-30T17:55:00+00:00",
-     "summary": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing \u2013 as it happened",
-     "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-30T17:46:08+00:00",
-     "summary": "PM is answering committee questions on domestic and global challenges for first timeAndy Burnham will use his debut appearance before the Commons liaison committee this afternoon t",
-     "image": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=140&quality=85&auto=format&fit=max&s=4f878aee0bd40f26c1e5d198488db0a5"
-    },
-    {
-     "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTRVM25XNGpxYWswT2RzMEplcnZGbF81NGhBdGI2aGEtcGhQcWFoOWlQY1ZqbVBHRXI3QnRoY1cwUnZld2pRWFdaTEFLQmdoUUo1ZDVNdmJkMGk0TzE5Mmp2TThDUldEOUZtaG9rcTRuOW5yUDlrLTBoaEE4cDY2ZGdOS2JSMGNmVVFiYVZXT3B3SVJwcWhBRlR1YkZaSFFLMUdLV0pzSGw4OGFhTFFqQU8xMS1aN0M5Mm1PR1oxeXhhV0pJOFU3QtIByAFBVV95cUxPX2kwSlhZMHU1T0hfUlZQOEVCOVFHeFlHbk16VWJYNlk2alBndDZMMlpZTXY0dlB5RW9JSDNoeFJ2dW5ZVDIyM2h0SjZnZC05b25oZ1NzdWJHanhKVDhtS2JBZTVmY2FyR1ByTFVyNDN1a3IzV2s1aHdmRDY2Q1NvdGF0eXBIMnNRUzQtcWlLclFHRjlHU2l6X2RxQ3JSUHZzTDc1eF8ycE83UE1IdXVkRDNEbFJ3T0FiVjBDT0t5UUFfeG50dlpJUw?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-11-30T17:45:15+00:00",
-     "summary": "Estonia closes Russia border over Ukraine war, alleged sabotage&nbsp;&nbsp;South China Morning Post",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T19:04:35.760266+00:00",
+   "fetched_at": "2026-11-30T19:34:39.838163+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "What Spain's election means for Europe",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeUpCSUhzVUN1Q2tXa1NLb2J3eE1kVVJ1NmV4Q2MzRV9qdlZVWUdRVGI0M05lSm84WjRTSXhHUGZneFBLdWJOWU1hdDhTeVV5eWpwLWV2NWhyaVU?oc=5",
+     "source": "BBC",
+     "published": "2026-11-30T19:23:04+00:00",
+     "summary": "What Spain's election means for Europe&nbsp;&nbsp;BBC",
+     "image": ""
+    },
+    {
+     "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
+     "source": "KFF",
+     "published": "2026-11-30T19:22:28+00:00",
+     "summary": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy&nbsp;&nbsp;KFF",
+     "image": ""
+    },
+    {
+     "title": "House Democrats plan to ban US officials from prediction market betting",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+     "source": "The Guardian",
+     "published": "2026-11-30T19:21:58+00:00",
+     "summary": "The proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and PolymarketTwo congressional Democrats are ",
+     "image": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=2f4bcb10d30ac4ede6856eb49f3ee040"
+    },
+    {
+     "title": "Board votes 4-1 to certify election results",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdGFkVWlrTk43bGR1WTdmbTJ3LWttS3A5czFLZ2xyek9PVG9LcjRMbmhMUUp4cFVYY1REYjVaMjV6QXdUWUxBZm5sY3F3UENZOVpCN2NxdTNIbjBGejBDNnJybUdJR09UNzV5RERhcWtVTzZQMnBsNFhzVk9kSXdVNjR6eUJQdlZVeFd3V2s0RnA5Q2tadEtQSjd3Y2poa0E?oc=5",
+     "source": "Nebraska Public Media",
+     "published": "2026-11-30T19:14:34+00:00",
+     "summary": "Board votes 4-1 to certify election results&nbsp;&nbsp;Nebraska Public Media",
+     "image": ""
+    },
+    {
+     "title": "BPI and ABA Comment on FTC\u2019s Platform Impersonation Scams Notice",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGk2MUp3bnVxRWpwS0ZoTjBsSDJNU1VXZVhvbEFDWklDcGlCMVNHNmRTUUlCLWIwNERFS3IzSXhRLWhZbGlVeGdBdWVEaGxLamE1eFFOalg1QjlGdC11YmQ4TGowd045a2ZSY3dNVVJWMWxIZEFQdFdpRWp2LThEcWFValctSkE?oc=5",
+     "source": "Bank Policy Institute",
+     "published": "2026-11-30T19:12:27+00:00",
+     "summary": "BPI and ABA Comment on FTC\u2019s Platform Impersonation Scams Notice&nbsp;&nbsp;Bank Policy Institute",
+     "image": ""
+    },
+    {
+     "title": "CD-1 election recount begins Monday",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSTFXajNFNUJ0ajJYelRfYTZReUZ0a09wLU9aZGFMbF9HUEJESG1hWlZSend3Nk83YzBORmZ4b2F3dTgwTmRaUFAxdEVEaEMyQ2RoRTZnTTVyLWRlNHpGckhKdlJWbUlVc2JjTzRtOEFHdDlHQkdPNkU0WS1nOU0?oc=5",
+     "source": "KTTC",
+     "published": "2026-11-30T19:09:00+00:00",
+     "summary": "CD-1 election recount begins Monday&nbsp;&nbsp;KTTC",
+     "image": ""
+    },
+    {
+     "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-11-30T19:07:22+00:00",
+     "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrowSign up for the Breaking News ",
+     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
+    },
     {
      "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GX2YtdFlLVWx3cjlab0tmbmxZdGdDUnZseUphNm1KV0VhVW1sMlI5S2ZFeXNDbzFQNnE0ZVppTUU4NzY0Qy1VS1NES0owMGhyWVMyOWdRWllnQnVaajZvblV1dmYtWHFvVzJycWtPTzlSVG5BMjBNUUEtRWYxUQ?oc=5",
@@ -242,89 +298,33 @@
      "image": ""
     },
     {
+     "title": "Democrats win the Senate in 2026 election",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRmRQdFdvSGU3d3ZOSG1NYW00b2ZXeWpOTElTUkJwZFVIdXBoVEVMdUJ5RldIcUVRNnFVN25KWmRPbEZPXzh0R3pBYnhkbWJwc1lQNllqTC1FZ2ZEbU5TaE5OMEllZmNKWHM1Ui12eWkyLXRITGFOMnFuaFJvU3FvdHBOdmlLYUFkMkNfb2JWR2lGcGVfeEpHa05oWGNHUGhaUGw4eUhic3pac010bl83bkVpdVgtYzNHUHBZZXJvYlFoRWtIZGU3QmhVNmp3Qm84NXp5UVM1MXE5ZHhjQkdSalpwYkNHWTRVNHVZZ0tiVlMzOTlKQlhQSjB2WUpWLWRIT0dxU1VRRnd4SEQ2ZVB3bDN5dXp2N1NCR3dXLWVUNm40cnhzOFk3cHpJbw?oc=5",
+     "source": "Eagle Eye TV",
+     "published": "2026-11-30T18:30:06+00:00",
+     "summary": "Democrats win the Senate in 2026 election&nbsp;&nbsp;Eagle Eye TV",
+     "image": ""
+    },
+    {
+     "title": "How the State Legislatures were affected in the 2026 election",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQ1A4YTIwNUdUdFdNbWRUNlF1Wm9fY3hMcmdla053YmZDUFlFbkdyTjBjZzhOa21IdXdCRnRqX2ZVNEJVckdHT3VMeXZmZHZLVEpaLW9KWFN4M3lGSGI4c2o4T2U0dWhRY19vR0RDYzBpU1RPdmwtRHNBOFFtMEVYaHJWRDlHUjc3UENDQ0pWRXhhalRyQ0dqS0VaMTNRUW1qTEM2SHI3TWVwa0R1R2N6Smpya3UxUURqOG5mUzg2NXRkUG8yMVc3cVpZd3o0a0QzZktHQU1Kd0RnNWZsRFZqUEV4U0ZLY01uWmVKWnI5QnlHVDVoVGRoQTVxbTY2NW9Na3ptT1pXNW5xWUg5SHUzVVJoLVJublZzWWVJRmFn?oc=5",
+     "source": "Eagle Eye TV",
+     "published": "2026-11-30T18:30:06+00:00",
+     "summary": "How the State Legislatures were affected in the 2026 election&nbsp;&nbsp;Eagle Eye TV",
+     "image": ""
+    },
+    {
      "title": "Michael Owen targets Tampa election overhaul, Sports Authority reforms in 2027 Legislative Session",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTUpTeVpQWC1memJjUDBicDAxZ1VaSjlkVl92Z3VSczlJZFFkZXQzMnZwenFrSEJ2VDVXOXQ4NEhYSFJjQnpZX01sUFlrY3JLVGtfcXhuMjhfcDRXQUV1eURGZ0gtc3VPbFF5WnRtRlljLWhfVU1xRTJaMlVkTWdEdE1WNlBMTGJ3U2tSazBzdkRXR3RqdXNTM19DaVVYcm1iV01fLVM2a1hwZFJjUUlhajJTdlpWaW9KNk1DRU4wODZocEYtaEFTc0hJVDdGWnZJQmNDLU9yRGw2UQ?oc=5",
      "source": "Florida Politics",
      "published": "2026-11-30T18:29:12+00:00",
      "summary": "Michael Owen targets Tampa election overhaul, Sports Authority reforms in 2027 Legislative Session&nbsp;&nbsp;Florida Politics",
      "image": ""
-    },
-    {
-     "title": "Anthropic delays AI model release to focus on safer technology",
-     "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T18:21:19+00:00",
-     "summary": "Anthropic advocates for regulations allowing the US government to halt development of overly powerful AI models.",
-     "image": ""
-    },
-    {
-     "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-30T18:19:02+00:00",
-     "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and SenateSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming ch",
-     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f"
-    },
-    {
-     "title": "Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?",
-     "url": "https://www.france24.com/en/video/20261130-sarkozy-guilty-of-criminal-conspiracy-what-does-ruling-mean-for-former-french-president",
-     "source": "France 24",
-     "published": "2026-11-30T18:06:23+00:00",
-     "summary": "A Paris appeals court on Monday upheld former President Nicolas Sarkozy's criminal for conspiring to raise campaign funds from Libya, \u200bhanding him a five-year \u200cjail sentence that h",
-     "image": "https://s.france24.com/media/display/7408f0d8-ecd9-11f1-8981-f9cf020caef6/w:1024/p:16x9/EN-20261130-170220-170641-CS.jpg"
-    },
-    {
-     "title": "Trump lauds Spain election results, says Pedro S\u00e1nchez \"deserves to lose,\" but what might come next?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVo3SjRuWlhGNzdnNWZGczVGSFFScGtzdnJ0bUxoZGdVMUtUZzNXTTcybHB4ejZZQjlfV3NYaUUtTzN1WlpIdWdnSndTRlh1MHAwT0ZFeWhWcWY2Rk1ZbEFGdThhLTFST3UwUFVFM0dDRjctWFNpV3QxcHJoNUxfUHpRODFBWUFFVXI5aVdYbVUxY1haalE?oc=5",
-     "source": "CBS News",
-     "published": "2026-11-30T18:01:40+00:00",
-     "summary": "Trump lauds Spain election results, says Pedro S\u00e1nchez \"deserves to lose,\" but what might come next?&nbsp;&nbsp;CBS News",
-     "image": ""
-    },
-    {
-     "title": "NC elections board adds two to its election security team",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1VvSUs4M1hoVmJDQ25rWUFGcFB6WEt5X3hKWGRkOVg2Y0ZYNUlFQ3d2aTRmQ290ajJBTmxObzJRbXY1TjJFdGR4RzhEcUZVdjhoendzZHE5QTJ3NmJmRnNudHBlTk9Yc19UTWNSaktMQjVSX0lVeDlIWmk5bEROcmtyOXdtMXJYeXNxNVJpOFFpem5y?oc=5",
-     "source": "Carolina Journal",
-     "published": "2026-11-30T17:41:15+00:00",
-     "summary": "NC elections board adds two to its election security team&nbsp;&nbsp;Carolina Journal",
-     "image": ""
-    },
-    {
-     "title": "After election loss, Spanish prime minister resigns as leader of the Socialist Party",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
-     "source": "AP News",
-     "published": "2026-11-30T17:39:00+00:00",
-     "summary": "After election loss, Spanish prime minister resigns as leader of the Socialist Party&nbsp;&nbsp;AP News",
-     "image": ""
-    },
-    {
-     "title": "Oleshky: Russia\u2019s Destructive Occupation Policy in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnJYaHZ2ZnZoQllwUWJKTmU1aHBpQ0RpZ3FLNFZ3bER3WUNwbWZBTWE5ZWYzYXdlZkdfY1pLRVdhNEI1ZV9qaE92WldDbzAtTUtzS0V3eFllS2VpWU9iQlV1SmR6UDVvQ3lVODJVYW5LejZDMElFUnNRdFEwSS1QSVUtc1NrRHpBVlQzMmE5djJwRGxUNXRiQ3lmUGZ3bTlWV0E0dW53V2QxM00wUi1N?oc=5",
-     "source": "Institute for the Study of War",
-     "published": "2026-11-30T17:36:51+00:00",
-     "summary": "Oleshky: Russia\u2019s Destructive Occupation Policy in Ukraine&nbsp;&nbsp;Institute for the Study of War",
-     "image": ""
-    },
-    {
-     "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
-     "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T17:36:41+00:00",
-     "summary": "Lawmakers set to probe reinstated tech giant CEO&#039;s affair with alleged Chinese spy later this week.",
-     "image": ""
-    },
-    {
-     "title": "Shrinking Beaches in the Time of El Ni\u00f1o",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BTmdwWDZaZ2gwYnRnbGlEdGFQcDEyS1NnaDR6SEhXVlVNVWtuYU8zSUxYcVM4YmwwQTNPb3luaDd5cnZoZlIyczJpRjRtUUdYSXd4R3NPYnpBUW9jOVZLdU5qTXZzck9hakRvNUlFNG55aHZtNVE?oc=5",
-     "source": "Public Policy Institute of California",
-     "published": "2026-11-30T17:34:34+00:00",
-     "summary": "Shrinking Beaches in the Time of El Ni\u00f1o&nbsp;&nbsp;Public Policy Institute of California",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-30T19:04:35.760268+00:00",
+   "fetched_at": "2026-11-30T19:34:39.838165+00:00",
    "stale": false,
    "items": [
     {
