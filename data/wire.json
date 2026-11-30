@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T17:34:12.103620+00:00",
+ "generated_at": "2026-11-30T17:34:23.515478+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-30T17:34:12.103594+00:00",
+   "fetched_at": "2026-11-30T17:34:23.515449+00:00",
    "stale": false,
    "items": [
     {
@@ -38,7 +38,7 @@
      "image": "https://s.france24.com/media/display/116aceda-ece1-11f1-9ef4-1991d4929b54/w:1024/p:16x9/AP26331446611177.jpg"
     },
     {
-     "title": "Did Netanyahu avoid clearing International Stabilization Force?",
+     "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-30T17:14:24+00:00",
@@ -120,11 +120,11 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-30T17:34:12.103608+00:00",
+   "fetched_at": "2026-11-30T17:34:23.515462+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Did Netanyahu avoid clearing International Stabilization Force?",
+     "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-11-30T17:14:24+00:00",
@@ -222,9 +222,17 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T17:34:12.103611+00:00",
+   "fetched_at": "2026-11-30T17:34:23.515464+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "What a wobbling stock market means for Fed rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+     "source": "Axios",
+     "published": "2026-11-30T17:24:58+00:00",
+     "summary": "What a wobbling stock market means for Fed rate hikes&nbsp;&nbsp;Axios",
+     "image": ""
+    },
     {
      "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
@@ -266,14 +274,6 @@
      "image": ""
     },
     {
-     "title": "Spain Blocked Polymarket. Its Traders Still Called The Election Right",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0QyaE94QUFhNVUzV3Z3czdud1YwWm1Nb1BUSldudkZZemxfWjYwODhpM0RYUXFTQmI1UnBrMUI4UEl2QmVYemtHdkd3U01jd2VvQWRwXzB1TVB2bzdwWGNHd1NnMG5oamNyV1pUMEstZ2xKOWljdGFTQ1FocmtfczBwY3hEZlh6eUQ3Sy1LSkNvNmFaRlgtM01Rd3VralE1dGFfN2FweW5QdG56Q2Q5OXRzNGF1RV9FcHZUOTktSXE3UQ?oc=5",
-     "source": "Forbes",
-     "published": "2026-11-30T17:01:44+00:00",
-     "summary": "Spain Blocked Polymarket. Its Traders Still Called The Election Right&nbsp;&nbsp;Forbes",
-     "image": ""
-    },
-    {
      "title": "Mississippi\u2019s 2026 General Runoff Election set for Dec. 1",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHZjWUljZ1NkdV9teU9uLUU5X1BxRkhISzFmdDJ2cTRhV0kyME40ZHlXckRZZUJCemg4enhZb3pRNTlPYzFkeFVWeDhHUlVTQXdlY3FBYTBobk9jZHJyeVNOSFNNb3ZTWVNWUnRZMnRtVzhWVkpHVkVET1k4UmZKTmFOV0JKV3J6SzJmdjBXZlRMUVh0UFHSAZsBQVVfeXFMTTdFblpEU2hvWjlYQzgwY2RqS3Jmd0pjV1dtSlJtUEF0WFlLUnFMbU80c0FGVlhQcEMtOFg0NFBNWDhqNnFaOUxtX3N0Ymo2Vklwd25oRkY2ZG0tQ2JrUVZMT1p0YXNBODVhQUQ3S2p0c1lDLXJOZ2NLc0lqVGltaVRYclBWajh4X0QwZ1o1bGhOYUlhbHQxeGdobnM?oc=5",
      "source": "WJTV",
@@ -287,6 +287,14 @@
      "source": "WCAX",
      "published": "2026-11-30T16:59:00+00:00",
      "summary": "Ballots from 7 Vt. towns to be hand-checked in post-election audit&nbsp;&nbsp;WCAX",
+     "image": ""
+    },
+    {
+     "title": "City Council District 5 seat to be filled by special election, incumbent von Wilpert takes leave for Congress",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdHlsRU4wWC0tYTdyMld4TElscVBPQTctN0VJaVlyQ0w1T0E1RTA0ZnE2ZVA0b1JyMUtKVk5ZRF9tQzB3U1JkNnI0TXZYdmRJcFhINm5Rdk1sZmV3clZmRXlVb3ZqUDhDcHVRd2Q4N0RReFZUUmNZM2Y2b0dGSEFLTEZnLW10VHpMaF9MV0lmdkRUeDhLT09LZW84Nk5RSS1iYnNqUTBTcnM5WkctaEloWUUzeF9JckxEVDA4M3J3RnRNT09wZllHQjBveWJtb0NIdUhZSFU2TW9FXzB4SGc?oc=5",
+     "source": "The UCSD Guardian",
+     "published": "2026-11-30T16:58:55+00:00",
+     "summary": "City Council District 5 seat to be filled by special election, incumbent von Wilpert takes leave for Congress&nbsp;&nbsp;The UCSD Guardian",
      "image": ""
     },
     {
@@ -312,19 +320,11 @@
      "published": "2026-11-30T16:49:28+00:00",
      "summary": "The Paris \u200bCourt of \u200bAppeals on Monday sentenced former French president Nicolas \u200bSarkozy \u200cto five years \u2060in jail \u2013 though \u200che will not start \u2060his sentence immediately. The court u",
      "image": "https://s.france24.com/media/display/ec24443e-ecdc-11f1-a6b2-7f8fe5b7a3f8/w:1024/p:16x9/minisarko.jpg"
-    },
-    {
-     "title": "Trump lauds Spain election results, says Pedro S\u00e1nchez \"deserves to lose,\" but what might come next?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVo3SjRuWlhGNzdnNWZGczVGSFFScGtzdnJ0bUxoZGdVMUtUZzNXTTcybHB4ejZZQjlfV3NYaUUtTzN1WlpIdWdnSndTRlh1MHAwT0ZFeWhWcWY2Rk1ZbEFGdThhLTFST3UwUFVFM0dDRjctWFNpV3QxcHJoNUxfUHpRODFBWUFFVXI5aVdYbVUxY1haalE?oc=5",
-     "source": "CBS News",
-     "published": "2026-11-30T16:42:43+00:00",
-     "summary": "Trump lauds Spain election results, says Pedro S\u00e1nchez \"deserves to lose,\" but what might come next?&nbsp;&nbsp;CBS News",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-11-30T17:34:12.103612+00:00",
+   "fetched_at": "2026-11-30T17:34:23.515466+00:00",
    "stale": false,
    "items": [
     {
