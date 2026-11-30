@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-11-30T01:01:28.590372+00:00",
+ "generated_at": "2026-11-30T01:31:33.263494+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-11-30T01:01:28.590344+00:00",
+   "fetched_at": "2026-11-30T01:31:33.263464+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-30T00:47:55+00:00",
+     "summary": "Demonstrators led by Buddhist monks accuse the ICJ&#039;s ruling on Rohingya genocide of being anti-Buddhist.",
+     "image": ""
+    },
     {
      "title": "Pakistani astronaut returns to Earth after landmark mission to China\u2019s space station",
      "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
@@ -46,7 +54,7 @@
      "image": "https://i.guim.co.uk/img/media/326da76f36fac20fdd12e5d3f17068b1f27d1cae/838_0_4255_3404/master/4255.jpg?width=140&quality=85&auto=format&fit=max&s=10d104f812bb69542d2a41b47b452a97"
     },
     {
-     "title": "Harry Styles fan hospitalised after fall from balcony at Melbourne concert",
+     "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
      "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
      "source": "The Guardian",
      "published": "2026-11-30T00:17:27+00:00",
@@ -108,27 +116,35 @@
      "published": "2026-11-30T00:00:00+00:00",
      "summary": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
      "image": ""
-    },
-    {
-     "title": "Pedro Sanchez concedes defeat in Spanish election",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T23:57:36+00:00",
-     "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-11-30T01:01:28.590358+00:00",
+   "fetched_at": "2026-11-30T01:31:33.263480+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjc2eXN3eUJuNFl1VGZHc245VVVoTHFsblNkZDJ2T0hveWVWak9KN3ViV08tNk1Jb3pYM1Yydi1uTVZuQU5IMzJuYzMxYnRWcmRySTRwYzJ1Q3dZbjBBQWMyNVFQeE1qSkpvNzBlVXRwc2tvZFdtcWxZR1RkNUJSU2lrcTcxd0xPWWNiRG8xR2dlaEtkV2IzVU9ENDRsWEpGRFM4SnVZaFhBNGZ5c1V1VVR2QVp3dUxKaFJCLUJfUXdnbXd6VXFBSG13V3BQdVdVdl9Ba0pNeG5mcTIyTEJtSXI0M2FtV0E?oc=5",
+     "source": "Anadolu Ajans\u0131",
+     "published": "2026-11-30T01:07:15+00:00",
+     "summary": "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war&nbsp;&nbsp;Anadolu Ajans\u0131",
+     "image": ""
+    },
     {
      "title": "Ukraine War Crossroads: Trump\u2019s Warns Both Russia And Ukraine, And NATO's Dilemma - OpEd",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSm9FUS1ZdWV4Y2liQ1gzME5ZWWo5OGlTOWstWUh4emZXNnFPaThmbWZqNXRQSi1tR1ViMlJFdi1DS0o5TjBtZkNkajhhVGZSaDRfeTRYUDQ0NFZhTloxa1RxeGZMSGdkVUxISTZQd1pveU9ob0N4OHdBWGdteDMtb091X3pzY1c3X2ZMekxRVUU3QnB3RnhyV2N4VXZuQjUwN3lmTEQxM1k0SHctNmViRGxuWjB5VFNXY0RHX084RQ?oc=5",
      "source": "Eurasia Review",
      "published": "2026-11-30T00:54:34+00:00",
      "summary": "Ukraine War Crossroads: Trump\u2019s Warns Both Russia And Ukraine, And NATO's Dilemma - OpEd&nbsp;&nbsp;Eurasia Review",
+     "image": ""
+    },
+    {
+     "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-11-30T00:47:55+00:00",
+     "summary": "Demonstrators led by Buddhist monks accuse the ICJ&#039;s ruling on Rohingya genocide of being anti-Buddhist.",
      "image": ""
     },
     {
@@ -202,35 +218,51 @@
      "published": "2026-11-29T22:18:21+00:00",
      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.",
      "image": ""
-    },
-    {
-     "title": "Italy\u2019s Meloni warns Ukraine as Russia-Ukraine war escalates",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wckZuQUJESGxzZUhBZ1hQSVZ5aVRWck9oYy1ub2tLcS1URVpJakVDeWRmdUtzcFMyVVFZZ09qcGVLWnB0andRM0djZnVDXzlKQ2d6ZGNB?oc=5",
-     "source": "Fox News",
-     "published": "2026-11-29T22:05:37+00:00",
-     "summary": "Italy\u2019s Meloni warns Ukraine as Russia-Ukraine war escalates&nbsp;&nbsp;Fox News",
-     "image": ""
-    },
-    {
-     "title": "Drone attacks surge on Russia and Ukraine: multiple dead",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHkzckZiZjIxbWRsM0tJWWJSMkhPX3lDaWhqdmlNWG5jSUVDQnNmS2hPQmdCSlhMQ2I3RnV2dkNTTzhxM2poMFRiLWNfVjRGX01mN3FKWVc5a19SdDFCVl83dGdvaDJpU2ZyNkhUa3lsY2twVTRvelhwN3hmSW1POGVEcExnc2l5ZGFv?oc=5",
-     "source": "Ticker News",
-     "published": "2026-11-29T21:36:58+00:00",
-     "summary": "Drone attacks surge on Russia and Ukraine: multiple dead&nbsp;&nbsp;Ticker News",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T01:01:28.590362+00:00",
+   "fetched_at": "2026-11-30T01:31:33.263483+00:00",
    "stale": false,
    "items": [
     {
+     "title": "Core Medicare for All",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55aHRJNnZrcE1RZ3B5bEV5WFZpeHFGQi15VERwMlNTdWgyWFR1a1h2WDlaUHd5LVk3OU51dU14LVFBZWpHTG9lQ25YekFtNUtBT1RKR051a3NhS1ZQclV2S2RVeHZfUFJxNC1hM0xVdHRKb0Jja0E?oc=5",
+     "source": "People's Policy Project",
+     "published": "2026-11-30T01:24:33+00:00",
+     "summary": "Core Medicare for All&nbsp;&nbsp;People's Policy Project",
+     "image": ""
+    },
+    {
+     "title": "Pedro S\u00e1nchez, Spain\u2019s left-wing anti-Trump, is ousted in national election",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3lqWkRraWNJM18xZVJKYmx3ZTBXUzhqQVIzT1NoN3pZRHQyaXBoLWdEVGV1cTRiTDNNeGlfaUMyVWpoVHZ0MmNTczlPamIzZnhmeEhKLWVCM2hqSWphVVFqYTBndmZPay04RGJrMFhaUk5ZQktUR0FwZVpqV3F5SkdQUE1BdVRPZ1U1RlNKMEFUTjNMUUUtVHNrcXdCcF9PRVNSTkVPa3ppOXItT2pNNV8zbWRLVW40NHc?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-11-30T01:16:55+00:00",
+     "summary": "Pedro S\u00e1nchez, Spain\u2019s left-wing anti-Trump, is ousted in national election&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "Conservatives in Spain Declare Victory in Parliament Election",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3cxY2pZWWtCN3pwTXFTWHJMV2VMdWthWkttaHhwRmdqdG9aUW4zZjViampvVEdVbFhTdFBaRVJ2TlluV19vR2RrMllyUmd6ald4dnhrYXBwYzRXMExLekRrYnNTSG9FWlBDVG1XZm5PY3FyMUc3NGZjTHE4dkp6Qm1FYVhzRi1GUnVkZDEwWWJ6VUV5YldRaURYSTV6dUVPcFBpOHZkOXJ5Vm03dGZOTVV6b19qem4zU1lYenJmdFlCdw?oc=5",
+     "source": "WSJ",
+     "published": "2026-11-30T01:06:10+00:00",
+     "summary": "Conservatives in Spain Declare Victory in Parliament Election&nbsp;&nbsp;WSJ",
+     "image": ""
+    },
+    {
      "title": "Early voting begins Monday November 30 for El Paso runoff election",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0xnLVhmT3B5blRkZDhKV0VxZTNQYW9zTGZteW1ST09NUGliXzBjQkhncXZtS1pieFVYWVpFRVBCeURXUW44U0MwYlhQU2drSUdwUGNrX2Y5RmtjRjRZSE94OEM0akJTZ25TVmd1V3gzSV9DclhCa0kzb2V5SEdMMUhnQ3hVNU14bjVpSk1Hcm01OEtmRDhhMkxjaDQyRDRaVkk0eWtnMmg?oc=5",
-     "source": "KDBC",
-     "published": "2026-11-30T00:58:30+00:00",
-     "summary": "Early voting begins Monday November 30 for El Paso runoff election&nbsp;&nbsp;KDBC",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hYM0RzVWh0Wm1HTzVMMXBEX2dIZ1BQMkQ3U1lhUzBFRllXWVFRSXJwMjFJQW5LYmR3WUhUNDdaZTVFQmtCTWJCbmZyWUtDeHpXaER4eXdWUHpTSTg1dEVLeWlSdWZBcUpGWDVXbWRXTThMRklFc2VYWGFnYU56dm9GYXd0eV9qTzZmeTU3Z3pNZWNud3Q0S2ZRTS0?oc=5",
+     "source": "KFOX",
+     "published": "2026-11-30T01:01:08+00:00",
+     "summary": "Early voting begins Monday November 30 for El Paso runoff election&nbsp;&nbsp;KFOX",
+     "image": ""
+    },
+    {
+     "title": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+     "source": "AP News",
+     "published": "2026-11-30T00:45:00+00:00",
+     "summary": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez&nbsp;&nbsp;AP News",
      "image": ""
     },
     {
@@ -258,6 +290,14 @@
      "image": "https://i.guim.co.uk/img/media/326da76f36fac20fdd12e5d3f17068b1f27d1cae/838_0_4255_3404/master/4255.jpg?width=140&quality=85&auto=format&fit=max&s=10d104f812bb69542d2a41b47b452a97"
     },
     {
+     "title": "\u2018A financial existential crisis\u2019: Victorian Labor to pay back millions to electoral commission after election disaster",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRk9zZFJtc2dqNTJNdVlMakUwUTlYVUstdF9ULWZtb3N1Z1BvNE85VExBSm9lOVNHeDU1azlsOTd5NFhjcWdaU0tEZkNYNWJXckFZa09IN0xGNEhqa1pMTHhCOVlIOUhrRTBxbjZ2Mjh1bEJCbl96RFZlOFl3U2dUTF90eXFPcUgzeURqWHZBSFFMMUVmdVhFd1BTUjFQVW5LdENjMWtJTmNSdWQ0RWtnS3JlcDJEczRTRVhHS0NCU0lmbDRHcVF0YnRUUEhXdVBrUXA5VzJ1OGh2UEdNYS1N?oc=5",
+     "source": "The Guardian",
+     "published": "2026-11-30T00:19:00+00:00",
+     "summary": "\u2018A financial existential crisis\u2019: Victorian Labor to pay back millions to electoral commission after election disaster&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
      "title": "Trump taunts S\u00e1nchez over Spanish election defeat",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelRPVDVZa2Jjc09WZ2dtcHNCbzdmUS03cnJpN1c2c2MxV01vcjQtTmxWUl9fRUQySDlKUWxRWlQ1MEU4VnF1b2hNaEVERVF2VkVxR2lxQlFlOWFOamthS05BcmFBQUI1eHhleEJqaXZuak5CbVQxc0g1SmJVVFJHTWRfTzQ2enNyb2NHWm9hSmFVMDJ3bl92R2psUWV3c2c?oc=5",
      "source": "POLITICO.eu",
@@ -279,46 +319,6 @@
      "source": "Al Jazeera",
      "published": "2026-11-30T00:14:34+00:00",
      "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez\u2019s election defeat shortly after the prime minister conceded.",
-     "image": ""
-    },
-    {
-     "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
-     "url": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
-     "source": "\u00a9 Francisco Seco, AP",
-     "published": "2026-11-30T00:02:36+00:00",
-     "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challeng",
-     "image": "https://s.france24.com/media/display/2bbc7bf2-ec51-11f1-a111-77d069279b82/w:1024/p:16x9/AP26331828563546.jpg"
-    },
-    {
-     "title": "Spain\u2019s right celebrates election victory as Sanchez laments \u2018sad night\u2019",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEt5WjZ5T1I5cGdSSzZ5TnhVMFM1WlRwZWVxQ0tzWDhwMXd6bzAzdFpQbXlfUHUxdU9OM2Y3MFpUMzhQWlRKOWkzUjlkSWtqQnlfaUZrQ1d5eUhuWkxiT2NTTTVxRTBZMmI2ZHhodU5SXzU4WUdTdm56ZnV4NFc3RFhUZlk3ZFJXU1REMm00Wkl4dmtRUkY5THhZT09fS0FsU3hxRThiLWpwWlVYMFB3ZQ?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "published": "2026-11-30T00:02:24+00:00",
-     "summary": "Spain\u2019s right celebrates election victory as Sanchez laments \u2018sad night\u2019&nbsp;&nbsp;Anadolu Ajans\u0131",
-     "image": ""
-    },
-    {
-     "title": "Triumph of the right in Spain will send shockwaves across Europe",
-     "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
-     "source": "The Guardian",
-     "published": "2026-11-30T00:00:22+00:00",
-     "summary": "The defeat of Pedro S\u00e1nchez\u2019s Socialist party will embolden conservatives in elections in other EU member statesPeople across Spain turned up in record numbers to vote on Sunday, s",
-     "image": "https://i.guim.co.uk/img/media/2b1e71c9bb7964c91c0c070e1a62fa22b05f381d/563_42_2952_2361/master/2952.jpg?width=140&quality=85&auto=format&fit=max&s=b5f46a94bc67386bf08e1fd591653f40"
-    },
-    {
-     "title": "Pedro Sanchez concedes defeat in Spanish election",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUtSSVI2anoyRXBPXzc2Ums4ZDZyb0tNVTZhbmRfOFhqa2FhQUpMdUhSVlYzemhwRTJ6S09RZTN5ZkgzTVkzLWlIakh3bzh0OTk2WlJuNFpxUFB4QVlYRWhob0ZnSkVZajZlOWhlRGk3Y0dtYmxCYmJDSnRNZWlhMDUzRk5hbXQ4QmdoWmtjX0Nzbmg0QWI0a3V0a2ViOV9wazd30gGoAUFVX3lxTFA4UVZCTzhDVUpha0ptdnRobmZzWUhkVmhvcEhNaU1RSklsMEZYVE5DVENSenVpSGtLRFFZa0hFeHVCS2RwV3VHazNLaGIwNzZOLWxKV2hnVUNkUXNXRkVrQTBRZEhlOThtRDA2S21zbDV0U0tSOHlFQlN5Uzd6Z0xWS2p1ZmJSUXhOSk0yVU9HdGhkZm4xYWl3N0M1WDh3MFJDQ2dKYUlpUQ?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-11-29T23:58:09+00:00",
-     "summary": "Pedro Sanchez concedes defeat in Spanish election&nbsp;&nbsp;Al Jazeera",
-     "image": ""
-    },
-    {
-     "title": "Spain ousts Trump\u2019s nemesis in Europe, elects right-wing government",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQURuOU85ODlfZEFob2ZCVHFzbFdDYXc2NzRlM0x5ZnVuQTBnOTA4ZU9rckkydkt3VkJwbDVXdmxpQ2ljdV9aRU1uV3hhMklEcFcxYW5wMHNrajZlanJIQlpsdjNWbmFNYlR4SmotcEk3Mk5SUGdoNV81ZUh4bW9KU3ZCRWIxNklzSTRJcUpRbzFINUgtM1pRR2NwSl8?oc=5",
-     "source": "USA Today",
-     "published": "2026-11-29T23:57:00+00:00",
-     "summary": "Spain ousts Trump\u2019s nemesis in Europe, elects right-wing government&nbsp;&nbsp;USA Today",
      "image": ""
     }
    ]
