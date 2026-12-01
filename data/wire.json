@@ -1,10 +1,98 @@
 {
- "generated_at": "2026-12-01T11:38:22.770690+00:00",
+ "generated_at": "2026-12-01T12:08:26.849890+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T11:38:22.770665+00:00",
+   "fetched_at": "2026-12-01T12:08:26.849864+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Rutte warns Russia, but where is NATO's 'red line'?",
+     "url": "https://www.france24.com/en/video/20261201-rutte-warns-russia-but-where-is-nato-s-red-line",
+     "source": "France 24",
+     "published": "2026-12-01T12:07:48+00:00",
+     "summary": "Holding a press conference in Brussels on Tuesday NATO chief Mark Rutte warned Russia against continuing a \"campaign of hostile action\", saying that while the alliance was \"not a t",
+     "image": "https://s.france24.com/media/display/b17e9960-ed7c-11f1-9cde-f9cf020caef6/w:1024/p:16x9/EN-20261201-122910-123525-CS.jpg"
+    },
+    {
+     "title": "REPLAY: 'We are more powerful than you' NATO's Rutte tells Russia at press conference",
+     "url": "https://www.france24.com/en/video/20261201-replay-we-are-more-powerful-than-you-nato-s-rutte-tells-russia-at-press-conference",
+     "source": "France 24",
+     "published": "2026-12-01T12:07:15+00:00",
+     "summary": "NATO chief Mark Rutte warned Russia against continuing a \"campaign of hostile action\", saying that while the alliance was \"not a threat\" to Moscow it was \"more powerful than you\". ",
+     "image": "https://s.france24.com/media/display/8faed906-ed7e-11f1-aa79-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261201-115002-122829-CS.jpg"
+    },
+    {
+     "title": "Israeli settlers set fire to three churches in West Bank",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T12:00:20+00:00",
+     "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
+     "image": ""
+    },
+    {
+     "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:54:33+00:00",
+     "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars univers",
+     "image": "https://i.guim.co.uk/img/media/c8d250cd561ebdaf6c344195748c25ec86a89e46/333_229_2620_2095/master/2620.jpg?width=140&quality=85&auto=format&fit=max&s=06409dafb21b5b72d02a85ef164c2ee3"
+    },
+    {
+     "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities \u2013 Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:54:32+00:00",
+     "summary": "Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six monthsRutte claims that Russia is \u201cnot doing well\u201d in its war against Ukraine, saying ",
+     "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=140&quality=85&auto=format&fit=max&s=28ecc14d2cf36e3e4b3e8f0a7f625c7a"
+    },
+    {
+     "title": "India and Pakistan have a new battlefield: Netflix",
+     "url": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T11:44:16+00:00",
+     "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
+     "image": ""
+    },
+    {
+     "title": "Our reporters look back the Notre-Dame fire \u2013 FRANCE 24's 20th anniversary",
+     "url": "https://www.france24.com/en/video/20261201-our-reporters-look-back-the-notre-dame-fire-%E2%80%93-france-24-s-20th-anniversary",
+     "source": "France 24",
+     "published": "2026-12-01T11:43:28+00:00",
+     "summary": "\"It was a surreal, a dramatic experience.\" On April 15, 2019, the world watched as Notre-Dame cathedral went up in flames. Crowds gathered along the Seine, powerless, as the spire ",
+     "image": "https://s.france24.com/media/display/4beccb1e-ed7a-11f1-a0ea-f9cf020caef6/w:1024/p:16x9/NDPARIS-EN.png"
+    },
+    {
+     "title": "Nvidia\u2019s Jensen Huang to appear on Capitol Hill as hearings begin \u2013 US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:38:30+00:00",
+     "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today Sign up for the Breaking News US emailDemocrats, who are about to take control of the Hous",
+     "image": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=939ad66dfdd24817212c20683824f6f8"
+    },
+    {
+     "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:38:22+00:00",
+     "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the chance to t",
+     "image": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=140&quality=85&auto=format&fit=max&s=83ea5a9502e87c1c88f3d296dfc4ed6c"
+    },
+    {
+     "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T11:36:02+00:00",
+     "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+     "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:33:37+00:00",
+     "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimesThe UN human rights body has said that it has \u201creasonable ",
+     "image": "https://i.guim.co.uk/img/media/a7e71e72e3b43da49a949cfb54bf16092912b2ff/38_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=8e44e70bf938dbca01dfbaf392d31161"
+    },
     {
      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
@@ -22,107 +110,83 @@
      "image": "https://s.france24.com/media/display/7441fd8e-ed78-11f1-82c2-7f8fe5b7a3f8/w:1024/p:16x9/PARISATTACKS-EN.png"
     },
     {
-     "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:22:26+00:00",
-     "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019AI data scientists will be embedded around the country to desi",
-     "image": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=140&quality=85&auto=format&fit=max&s=83ea5a9502e87c1c88f3d296dfc4ed6c"
-    },
+     "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+     "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T11:28:32+00:00",
+     "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
+     "image": ""
+    }
+   ]
+  },
+  "wars": {
+   "fetched_at": "2026-12-01T12:08:26.849877+00:00",
+   "stale": false,
+   "items": [
     {
-     "title": "Our reporters look back at the war in Ukraine \u2013 FRANCE 24's 20th anniversary",
-     "url": "https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-war-in-ukraine-%E2%80%93-france-24-s-20th-anniversary",
+     "title": "Rutte warns Russia, but where is NATO's 'red line'?",
+     "url": "https://www.france24.com/en/video/20261201-rutte-warns-russia-but-where-is-nato-s-red-line",
      "source": "France 24",
-     "published": "2026-12-01T11:20:33+00:00",
-     "summary": "\u201cWhen Vladimir Putin gave that speech, I realised he was going to attack. \" On February 24, 2022, Russia launched a full-scale invasion of Ukraine. Since then, #FRANCE24 teams have",
-     "image": "https://s.france24.com/media/display/8e8e5a12-ed77-11f1-a972-7f8fe5b7a3f8/w:1024/p:16x9/UKRAINE-EN-1.png"
+     "published": "2026-12-01T12:07:48+00:00",
+     "summary": "Holding a press conference in Brussels on Tuesday NATO chief Mark Rutte warned Russia against continuing a \"campaign of hostile action\", saying that while the alliance was \"not a t",
+     "image": "https://s.france24.com/media/display/b17e9960-ed7c-11f1-9cde-f9cf020caef6/w:1024/p:16x9/EN-20261201-122910-123525-CS.jpg"
     },
     {
-     "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-     "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T11:19:10+00:00",
-     "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
-    },
-    {
-     "title": "Haiti's gangs 'living in fear' as Salvadoran troops step in",
-     "url": "https://www.france24.com/en/tv-shows/the-observers/20261201-haiti-gangs-fear-salvadoran-troops",
+     "title": "REPLAY: 'We are more powerful than you' NATO's Rutte tells Russia at press conference",
+     "url": "https://www.france24.com/en/video/20261201-replay-we-are-more-powerful-than-you-nato-s-rutte-tells-russia-at-press-conference",
      "source": "France 24",
-     "published": "2026-12-01T11:18:57+00:00",
-     "summary": "Deployed to Haiti in late October at the initiative of El Salvador's President Nayib Bukele, Salvadoran troops have been welcomed in Port-au-Prince. Residents interviewed by our ed",
-     "image": "https://s.france24.com/media/display/3fcc2f76-ece1-11f1-8008-f3f429403790/w:1024/p:16x9/Screenshot-2026-11-26-155217.png"
+     "published": "2026-12-01T12:07:15+00:00",
+     "summary": "NATO chief Mark Rutte warned Russia against continuing a \"campaign of hostile action\", saying that while the alliance was \"not a threat\" to Moscow it was \"more powerful than you\". ",
+     "image": "https://s.france24.com/media/display/8faed906-ed7e-11f1-aa79-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261201-115002-122829-CS.jpg"
     },
     {
-     "title": "French mother sentenced to 16 years for role as IS propagandist",
-     "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T11:16:35+00:00",
-     "summary": "\u00c9milie K\u00f6nig admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c6/live/2a02a2b0-ed6d-11f1-ae3c-8f16736f1535.jpg"
+     "title": "Israeli settlers set fire to three churches in West Bank",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T12:00:20+00:00",
+     "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
+     "image": ""
     },
     {
-     "title": "Nvidia\u2019s Jensen Huang to appear on Capitol Hill as hearings begin \u2013 US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-01T11:56:17+00:00",
+     "summary": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
      "source": "The Guardian",
-     "published": "2026-12-01T11:16:34+00:00",
-     "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today Sign up for the Breaking News US emailHello and welcome to the US politics live blog.Nvidi",
-     "image": "https://i.guim.co.uk/img/media/ceb80f0c98ca568192f20919fd57e8bd01d8d1da/0_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=939ad66dfdd24817212c20683824f6f8"
-    },
-    {
-     "title": "Wildfires pose high risk to a third of England\u2019s critical infrastructure, research shows",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:16:03+00:00",
-     "summary": "Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homesA third of England\u2019s critical infrastructure including roads, railways and p",
-     "image": "https://i.guim.co.uk/img/media/40bece1ecb20dbf63ebcb4341ea2940a3782bea6/218_0_5029_4024/master/5029.jpg?width=140&quality=85&auto=format&fit=max&s=e88f61225f7bd2909831fbf8a9385102"
+     "published": "2026-12-01T11:54:33+00:00",
+     "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars univers",
+     "image": "https://i.guim.co.uk/img/media/c8d250cd561ebdaf6c344195748c25ec86a89e46/333_229_2620_2095/master/2620.jpg?width=140&quality=85&auto=format&fit=max&s=06409dafb21b5b72d02a85ef164c2ee3"
     },
     {
      "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T11:13:19+00:00",
+     "published": "2026-12-01T11:54:32+00:00",
      "summary": "Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six monthsRutte claims that Russia is \u201cnot doing well\u201d in its war against Ukraine, saying ",
      "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=140&quality=85&auto=format&fit=max&s=28ecc14d2cf36e3e4b3e8f0a7f625c7a"
     },
     {
-     "title": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine",
-     "url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
-     "source": "France 24",
-     "published": "2026-12-01T11:10:56+00:00",
-     "summary": "On December 6, France 24 will celebrate its 20th anniversary - twenty years of international news, covered extensively by our network of 200 correspondents around the world. We ask",
-     "image": "https://s.france24.com/media/display/e83025ac-ed75-11f1-b5c3-2196f73d5710/w:1024/p:16x9/EN-20261201-104212-104345-CS.jpg"
+     "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:38:22+00:00",
+     "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the chance to t",
+     "image": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=140&quality=85&auto=format&fit=max&s=83ea5a9502e87c1c88f3d296dfc4ed6c"
     },
     {
-     "title": "Democrats to pick Senate leader as Chris Van Hollen challenges Chuck Schumer",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:00:51+00:00",
-     "summary": "Senators make their pick in behind-closed-doors vote, in first major test of party unity since blue midterms waveNearly a month after their sweeping victories in the midterm electi",
-     "image": "https://i.guim.co.uk/img/media/ac0ddd7ad657bd5a2e35035d09809eebce24312a/2196_351_3775_3020/master/3775.jpg?width=140&quality=85&auto=format&fit=max&s=24d60f378edd3f316337c71623c425f6"
+     "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T11:36:02+00:00",
+     "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
     },
-    {
-     "title": "Powerful storm threatens \u2018significant flooding\u2019 across southern California",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:00:51+00:00",
-     "summary": "Los Angeles region braces for heavy rain and evacuations as officials warns residents to take storm \u2018very seriously\u2019A powerful winter storm was expected to bring heavy rainfall and",
-     "image": "https://i.guim.co.uk/img/media/ed06469073f2b01a5e6c4b88393b43de444068d1/0_330_2332_1866/master/2332.jpg?width=140&quality=85&auto=format&fit=max&s=51f83f52b5b01287107405013fe5afcb"
-    },
-    {
-     "title": "Ohio teen hailed for saving life of man pinned underneath SUV",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/ohio-teen-raylan-drake-saves-man-pinned-suv",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:00:50+00:00",
-     "summary": "Jake Williams pays tribute to Raylan Drake, 15, and parents for intervening when vehicle rolled on to him on drivewayAn Ohio man says he was saved from being fatally pinned underne",
-     "image": "https://i.guim.co.uk/img/media/6c5e689af0abb3e30b694c99bb0e2eebf26470c3/336_0_3328_2662/master/3328.jpg?width=140&quality=85&auto=format&fit=max&s=2d5879c9faa1c2fcd1e9b3c82878a0a4"
-    }
-   ]
-  },
-  "wars": {
-   "fetched_at": "2026-12-01T11:38:22.770678+00:00",
-   "stale": false,
-   "items": [
     {
      "title": "APTOPIX Russia Ukraine War",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzRFM1dOMnFlNzVNVTdqdGt5eU4zR3F6N3VyWUluUXRGRUFMVlJfZ3JjX3Q1TGNYY0gwNDgtTG5hT01ZRmFXX29HRjQxbVUyc3VybnplMWlWb0xxSVZkaWRndzhQbjR5R0ZYNGNadmJGaDJCajlidXdfVGF5aTltRGtQVW9FSDVJOC1KUkt3NklVQzNITkhpd2haeG8?oc=5",
@@ -132,99 +196,99 @@
      "image": ""
     },
     {
+     "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+     "source": "The Guardian",
+     "published": "2026-12-01T11:33:37+00:00",
+     "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimesThe UN human rights body has said that it has \u201creasonable ",
+     "image": "https://i.guim.co.uk/img/media/a7e71e72e3b43da49a949cfb54bf16092912b2ff/38_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=8e44e70bf938dbca01dfbaf392d31161"
+    },
+    {
+     "title": "Our reporters look back at the war in Ukraine \u2013 FRANCE 24's 20th anniversary",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Sc0tMTVA1NDZoN1ZaY2NWRnJZWkQ0U3BVRkxqSDBzQWNRVkk1VGpvekl2TVpHWC0xeG5BcjRORWNLNDFzLUduSTdWbS1OU0NNYWI2c21xM3E0QzBONEVpeU43YWYtQdIBXEFVX3lxTE1vUGhuRnB4RzdQWXAwMDE5M21yNy1pVUJKdzBHTmlFcS03LTFwc0Q0YzFjZ0ZSMmEyUklLcGIxcnNDZEhJZW1LUVJLQ3JGQTk4Qm5Xd2QtX3p3TzlD?oc=5",
+     "source": "Modern Ghana",
+     "published": "2026-12-01T11:30:00+00:00",
+     "summary": "Our reporters look back at the war in Ukraine \u2013 FRANCE 24's 20th anniversary&nbsp;&nbsp;Modern Ghana",
+     "image": ""
+    },
+    {
      "title": "Our reporters look back at the November 2015 Paris attacks \u2013 FRANCE 24's 20th anniversary",
      "url": "https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-november-2013-paris-attacks-%E2%80%93-france-24-s-20th-anniversary",
      "source": "France 24",
      "published": "2026-12-01T11:29:17+00:00",
      "summary": "\"That night, I felt like I was in a city at war.\" On November 13, 2015, Paris and Saint-Denis were struck by the deadliest terrorist attacks in French history. From caf\u00e9 terraces t",
      "image": "https://s.france24.com/media/display/7441fd8e-ed78-11f1-82c2-7f8fe5b7a3f8/w:1024/p:16x9/PARISATTACKS-EN.png"
-    },
-    {
-     "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:22:26+00:00",
-     "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019AI data scientists will be embedded around the country to desi",
-     "image": "https://i.guim.co.uk/img/media/ff433c4bb333e8881edc2d0d0584e06bed513970/592_0_1808_1447/master/1808.jpg?width=140&quality=85&auto=format&fit=max&s=83ea5a9502e87c1c88f3d296dfc4ed6c"
-    },
-    {
-     "title": "Our reporters look back at the war in Ukraine \u2013 FRANCE 24's 20th anniversary",
-     "url": "https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-war-in-ukraine-%E2%80%93-france-24-s-20th-anniversary",
-     "source": "France 24",
-     "published": "2026-12-01T11:20:33+00:00",
-     "summary": "\u201cWhen Vladimir Putin gave that speech, I realised he was going to attack. \" On February 24, 2022, Russia launched a full-scale invasion of Ukraine. Since then, #FRANCE24 teams have",
-     "image": "https://s.france24.com/media/display/8e8e5a12-ed77-11f1-a972-7f8fe5b7a3f8/w:1024/p:16x9/UKRAINE-EN-1.png"
-    },
-    {
-     "title": "Haiti's gangs 'living in fear' as Salvadoran troops step in",
-     "url": "https://www.france24.com/en/tv-shows/the-observers/20261201-haiti-gangs-fear-salvadoran-troops",
-     "source": "France 24",
-     "published": "2026-12-01T11:18:57+00:00",
-     "summary": "Deployed to Haiti in late October at the initiative of El Salvador's President Nayib Bukele, Salvadoran troops have been welcomed in Port-au-Prince. Residents interviewed by our ed",
-     "image": "https://s.france24.com/media/display/3fcc2f76-ece1-11f1-8008-f3f429403790/w:1024/p:16x9/Screenshot-2026-11-26-155217.png"
-    },
-    {
-     "title": "French mother sentenced to 16 years for role as IS propagandist",
-     "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T11:16:35+00:00",
-     "summary": "\u00c9milie K\u00f6nig admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c6/live/2a02a2b0-ed6d-11f1-ae3c-8f16736f1535.jpg"
-    },
-    {
-     "title": "Russian daytime attacks kill four people in Ukraine\u2019s capital, Kyiv",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pFek1BOHl1SGw4dFBHSU1DSlVqcFVwamhvQ19tRXdDS0tUWEc1Mnk1Y0FLd0g1Z1NlV3BsZE5PV1FTdUwzLVJkWUJXU01ld2FsbXRoVUFjcnBaNkdkTEZSTFFhcWJ2S1BHVGZraGRrRVg1c3ViNy1JRlVpdlB5V0kzWjhyckpuMWhTMDZneTBXcE9wOFVHdUtGU1hCMkxBRGJ3MnpkYk84Z9IBrwFBVV95cUxQZ3VGbWI1R1dsQU9EMWJiMFlLSUtkeHM4dDFJZDRjcUZIc2VqSllGS0llVm11MFRMTHNKYUw1WTMxaXdyVXdiTFphSTZGZHdHXzVRT0k3SGs1MU9VejhuMmMtS0RMNTNOenNCNG9IMGxWYUlhUi1kaXIzblc1RjRhR3V2U2duQ0M5NFdIazZRMzhsV1phcVVqbzVrV2lsNUkwcXowa1E4Z1hsemJPM2tV?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T11:16:17+00:00",
-     "summary": "Russian daytime attacks kill four people in Ukraine\u2019s capital, Kyiv&nbsp;&nbsp;Al Jazeera",
-     "image": ""
-    },
-    {
-     "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:13:19+00:00",
-     "summary": "Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six monthsRutte claims that Russia is \u201cnot doing well\u201d in its war against Ukraine, saying ",
-     "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=140&quality=85&auto=format&fit=max&s=28ecc14d2cf36e3e4b3e8f0a7f625c7a"
-    },
-    {
-     "title": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine",
-     "url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
-     "source": "France 24",
-     "published": "2026-12-01T11:10:56+00:00",
-     "summary": "On December 6, France 24 will celebrate its 20th anniversary - twenty years of international news, covered extensively by our network of 200 correspondents around the world. We ask",
-     "image": "https://s.france24.com/media/display/e83025ac-ed75-11f1-b5c3-2196f73d5710/w:1024/p:16x9/EN-20261201-104212-104345-CS.jpg"
-    },
-    {
-     "title": "Demanding reforms from war-time Ukraine \u2018most-difficult\u2019 but necessary part of job, says EU enlargement chief",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT3lfLUhGSDZlT01fT2tKRFdLV2xSNzZUVW96U1M5M3hoZ21majdJazlKMnhMODNZZmJLZWhzZ0NCRERwS0NQZngwYlYzM21sTi1BT2hpY01iWG9xdGhyeUV3WnZ4aktsaTlldThTWUZ4dXZyVGtObDhadWFjUjFxX2JfeTVvbzh6UmY1WVZmVzBMTTQ5RHNKR1I0M3N3VTRua0NueGdXb3A5dDFkcWhUOVFTajNUZEthc1M1c2F4eG5qVTlLS0QtZkpISV9GWGU1?oc=5",
-     "source": "The Kyiv Independent",
-     "published": "2026-12-01T11:05:21+00:00",
-     "summary": "Demanding reforms from war-time Ukraine \u2018most-difficult\u2019 but necessary part of job, says EU enlargement chief&nbsp;&nbsp;The Kyiv Independent",
-     "image": ""
-    },
-    {
-     "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-01T11:03:39+00:00",
-     "summary": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "Democrats to pick Senate leader as Chris Van Hollen challenges Chuck Schumer",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
-     "source": "The Guardian",
-     "published": "2026-12-01T11:00:51+00:00",
-     "summary": "Senators make their pick in behind-closed-doors vote, in first major test of party unity since blue midterms waveNearly a month after their sweeping victories in the midterm electi",
-     "image": "https://i.guim.co.uk/img/media/ac0ddd7ad657bd5a2e35035d09809eebce24312a/2196_351_3775_3020/master/3775.jpg?width=140&quality=85&auto=format&fit=max&s=24d60f378edd3f316337c71623c425f6"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T11:38:22.770680+00:00",
+   "fetched_at": "2026-12-01T12:08:26.849880+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Rosas: Why Did Pedro S\u00e1nchez Lose the Election",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm1hUjZvQ041MS1QMEZ3bnQ2bjhQckZaX2FsZ2RJY3NYckFxX3RPMWstNHl1bFFiMEdPUHVsYVZOc09Bc19lZy1oZnBEX01waTBxajBzTlVRc3N6WHJuZk1JZGFuOVQwcVpuY2RPNVhUY1hibDNLNmFVblJTRS1FOXZBaDRPal9ldTlKQXl5R2ZTZw?oc=5",
+     "source": "Rio Grande Guardian",
+     "published": "2026-12-01T12:05:47+00:00",
+     "summary": "Rosas: Why Did Pedro S\u00e1nchez Lose the Election&nbsp;&nbsp;Rio Grande Guardian",
+     "image": ""
+    },
+    {
+     "title": "Greg Hinz: Chicago\u2019s pension crisis is getting worse. Where are the mayoral candidates?",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2NRVktjbXFQdEUwYnlDXzdvV1dvNTYzZURFbWxoaV9FQVpOSHY0OWZsU1FGMjIxeGFpeVpKSHpVSmFzQmFKM2VUeFdpb01xNnJLNk1BS1c4TkZIbVVHTjg4UmhfZExQQWF4c0tlU0hSTEEtVHBjMnJiUGVaY29hcjNmQlUtZFU4WFhocWphRDZoTDdaMVRIY3h6VQ?oc=5",
+     "source": "Crain's Chicago Business",
+     "published": "2026-12-01T12:03:35+00:00",
+     "summary": "Greg Hinz: Chicago\u2019s pension crisis is getting worse. Where are the mayoral candidates?&nbsp;&nbsp;Crain's Chicago Business",
+     "image": ""
+    },
+    {
+     "title": "Santa Cruz County 2026 election results: See all certified winners",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2QzMGFyNVBfUmV6SVhiOUYydzNtRE5OVmJGMlJBTE1HLUFJckp5V2RzQlRfejhiaV9YclBMY1JHZkVxWVUybHo4R1BJVWxnNmlYXzluMDYwNmJjbTJLcmRLM1NSRDk4b1dQbml6Z2k4TEpaMW9ySXZlWENNZFFvUVBTaWhwNUFtOXBJblpZaENHUzlh?oc=5",
+     "source": "Lookout Santa Cruz",
+     "published": "2026-12-01T12:00:00+00:00",
+     "summary": "Santa Cruz County 2026 election results: See all certified winners&nbsp;&nbsp;Lookout Santa Cruz",
+     "image": ""
+    },
+    {
+     "title": "The Return of the Living Blob",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbWwxUFpTNF83VmZZQ3BqVVlaR1JpOVRCRXkwam9fVU0wZ0pELUVSUjI3UVpiVDlaMV83ME5MRDY3c2NSR3BPQ3duUG5hdnlmS1p4RG9rcUJ6TFR1ZFV0Vjl4ZGdnN05nUmhCSXpIR2d6TmJqd0kzV2R5dzBESi1jWG40Y2JJM0xFbFBSYV9Gekl2VlZhdEE?oc=5",
+     "source": "The Atlantic",
+     "published": "2026-12-01T12:00:00+00:00",
+     "summary": "The Return of the Living Blob&nbsp;&nbsp;The Atlantic",
+     "image": ""
+    },
+    {
+     "title": "Stockbridge sets special election as questions remain over former Mayor Jayden Williams' eligibility",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUnF5Sy1MS21ONUtfRW1POUdLQzZNYXhXd2pXZzlEbXE5VTBCS1BfMGY0UGt4NV9ETWxlSkRUNXhQYk14Q2hvTlU5Q2xxdDBuRjFsTkk2RmlnSFQyN2lzTkswd05aRnNWdThhNmhnTWJTaExJZl9YRG9ZYkJpQ3lVS3piMTVNQ0FuWFl1SHlnVVAzaW5zTU5RUzBfcHVEdjFmSEFFTU1KVjl2bmZ4R2I5WXFmX05CVHNFMXhTSnJENGx3MzNLMHl3aDJpZWNKWndYak5v?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-01T11:54:55+00:00",
+     "summary": "Stockbridge sets special election as questions remain over former Mayor Jayden Williams' eligibility&nbsp;&nbsp;CBS News",
+     "image": ""
+    },
+    {
+     "title": "Schumer faces verdict in US Senate Democratic leadership election",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-01T11:46:07+00:00",
+     "summary": "Schumer faces verdict in US Senate Democratic leadership election&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
+    {
+     "title": "Gov. Kim Reynolds sets special election for Iowa Senate District 11",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY1VnOS1QbERPeC1tMlV3YV9vSUl1ZEp2VGlBdnVjWUdFWUxMaG4tNTVnVnRwcjM1Y05YNWdmTVN1eHQtZTBQUjJEU2VJWWQ4cTk4aWJzcHM1dXRTeUNleU5rY0oxaVhaZHp2UGJkeU1Wa1BlVGVqNkNUY3F1OEVWb1RqRlBneDgxN1NzaDZ3RU9nMy1rT1ZENjJyTWE2QWtNVlIyRXVTWXJtUnF3dmxsQW5zalhkR1J1UWtEb0l0Z0xvMzNoYzFLLWNnRXpUZGZlUTYtdmkzRWo?oc=5",
+     "source": "The Des Moines Register",
+     "published": "2026-12-01T11:45:00+00:00",
+     "summary": "Gov. Kim Reynolds sets special election for Iowa Senate District 11&nbsp;&nbsp;The Des Moines Register",
+     "image": ""
+    },
+    {
+     "title": "India and Pakistan have a new battlefield: Netflix",
+     "url": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T11:44:16+00:00",
+     "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
+     "image": ""
+    },
     {
      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
@@ -234,11 +298,11 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f97/live/1c1102c0-ed66-11f1-ae3c-8f16736f1535.jpg"
     },
     {
-     "title": "AFP-WV Releases 2027 Pathway to Prosperity Legislative Agenda",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2R3dWlPQWtTd25WVjRYbHNsWnY0alh1OWdfbjJLUUZ3RWkwT2lfM1dBcUw4T3VkM0Fodnd5eUx3WVRFRm5fTmdjY2xoV1AtWE4xY2FfNldLN3hSWHdrVEkxUF8tTFJidjNHMFRfOVVzTTlfTEkzM3ZpWl81NXdtcUNZT2xsTlV5amJXN3Yxemd6cElTQ0QycDRhMU9QOHpRVHVjV2xfNFRORXJURU9EcdIBtgFBVV95cUxNZ2pFM2hLR2x1bmhraThxVkMzS08xdUpBQVZRcHp4cnNOdkdjMXJRM214Sjh1eW13cHpfc0VlV2pPd1pRNldxTkktc2RnQzFtX0hzVFNYMTRkRmpUY3J5Qi1uc085b2R1V1JrQkxlSkI2eXF0NUdPYl9CNUNhTzYxX2Jkb2tnUkZuaUxhTnl4cDYzMllZSHY1SS1mZEZrZVNta3dPYV9DTHJLUDRoSGwySXdPaUdaZw?oc=5",
-     "source": "Americans for Prosperity",
-     "published": "2026-12-01T11:25:39+00:00",
-     "summary": "AFP-WV Releases 2027 Pathway to Prosperity Legislative Agenda&nbsp;&nbsp;Americans for Prosperity",
+     "title": "Stockbridge plans special election after Jayden Williams\u2019 removal",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzdaSXFwdExvbDVVemZMU19nU0xrdGR0azZ1RlB4YnRUSFlvT2NMN2hlZkpOTG9FQUhjU0JqWGQ3dTM0SC10R3lDaURTakZrOEFXR18zZXZXcmZOX2tEWE9WUlVWSWF5SGNFNzNQQWVnamlqN3l4WlJKcG1hX1BZd3RsUHNJNDJBUjRTd2M0V25JWmdtUnhLRTlKbE53UXMwNnE3Q01R?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-01T11:22:00+00:00",
+     "summary": "Stockbridge plans special election after Jayden Williams\u2019 removal&nbsp;&nbsp;CBS News",
      "image": ""
     },
     {
@@ -255,70 +319,6 @@
      "source": "WyoFile",
      "published": "2026-12-01T11:20:00+00:00",
      "summary": "Opinion | By ignoring election losses, Wyoming GOP leaders cast aside voters' priorities&nbsp;&nbsp;WyoFile",
-     "image": ""
-    },
-    {
-     "title": "November 2026 General Election results certified",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0k2NnhFRHhtX2NvRFd3Q2RCc3daMEQxakU3bXh6UllxNl9XbUR4QjZtYjN2Qkw0QWhXbUc3MUZWeHphem1EZ1kxckpkaUV5UkdRZGpXR2otSFA1elBFUmhFb3JRN1Y3RU9nbVZzeWF2eUJlQVBOUjVCNUItMUJIclpOcy1pb2hlTDBVMTltWDYzT0xIN2hZbW0xZTV2dzVvdnVtMlFSNGMtNHlTbFpGVzZaUGZJQ3Z6ZFo4ZzlTSTZFOE9OOGgw?oc=5",
-     "source": "TheUnion.com",
-     "published": "2026-12-01T11:15:00+00:00",
-     "summary": "November 2026 General Election results certified&nbsp;&nbsp;TheUnion.com",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s election: A victory for the right or a defeat for the establishment?",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1IxV19MUjhPZWpROHAxek03R3lYSkJXM2ttM05qLTN1RDhVN2c2a0haZ241LVBqdGRIVzV2UkdqOFFoWnlRX09OMUFWZC1YTC1COHNZT2ctdGRyS2J2SmltbGZodi1Yb2hCSDE4S0FqbXdHQS1XaFNoR3FpdGhwaFZlbF9ZTTZnLWlCQWVyQ0JJenhFTmE0UmtQaVpHUmhKcWxMRlJZMFA?oc=5",
-     "source": "EPC, European Policy Centre",
-     "published": "2026-12-01T11:14:57+00:00",
-     "summary": "Spain\u2019s election: A victory for the right or a defeat for the establishment?&nbsp;&nbsp;EPC, European Policy Centre",
-     "image": ""
-    },
-    {
-     "title": "Schumer faces verdict in US Senate Democratic leadership election",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-01T11:12:26+00:00",
-     "summary": "Schumer faces verdict in US Senate Democratic leadership election&nbsp;&nbsp;Reuters",
-     "image": ""
-    },
-    {
-     "title": "What do James Bond, Peter Griffin, and a ham sandwich have in common? They all got votes in the 2026 elections.",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWxTelZwNmlXNzlQYWJmZHY3TWlIeUdRNmcxRWlBb0JMUGFOdk8xaUExS2V4YlJldHVabl9Ec0t6dkEzY015Q2ZkR0FhUkNnRzUwZExsMC1kUDNVTTlSQU9SbWJ2OE5VZm80X2lZdzgzRnJvdlBKTkJWZWVzTWx5bGlId1VyYmVlemxZOVlkUzdGVXFYdkU4?oc=5",
-     "source": "Votebeat",
-     "published": "2026-12-01T11:03:45+00:00",
-     "summary": "What do James Bond, Peter Griffin, and a ham sandwich have in common? They all got votes in the 2026 elections.&nbsp;&nbsp;Votebeat",
-     "image": ""
-    },
-    {
-     "title": "Commentary: US voters accomplish what Idaho voters failed to do: Mitigate Risch\u2019s damage to our foreign policy",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2QzUVd0NE1WUVMtY05fUjdldjJhOGx1QnhrT2s1OWpFbWpRMmE0MnJMYXd0elM1dnU2ZjJ2bFZRMkhyWXAyWHJMWGpTUkU3RlNqMVFiZm1CeTE4MkRmWkhORWQ0X3lubDBvY0NzSzd6UlNzdndoQVRLZDNiblhjSVdSclFDUnBHRjl5SjhHcUdpdUJpV2pEZENrOTZrWnNFNUdVMHpERWlUTlBGbzFaTlpGLVYyYnBCVTFUbXhwYnhFSmJnTEtVb1JRYS1CV3dXVXc?oc=5",
-     "source": "Idaho Capital Sun",
-     "published": "2026-12-01T11:03:37+00:00",
-     "summary": "Commentary: US voters accomplish what Idaho voters failed to do: Mitigate Risch\u2019s damage to our foreign policy&nbsp;&nbsp;Idaho Capital Sun",
-     "image": ""
-    },
-    {
-     "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill",
-     "url": "https://www.france24.com/en/video/20261201-nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill",
-     "source": "France 24",
-     "published": "2026-12-01T10:56:36+00:00",
-     "summary": "Nvidia's reinstated CEO Jensen Huang is expected on Capitol Hill Tuesday for the start of back-to-back appearances as lawmakers probe the potential national security risks of his a",
-     "image": "https://s.france24.com/media/display/c763397c-ed70-11f1-a627-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261201-103656-103850-CS.jpg"
-    },
-    {
-     "title": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
-     "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
-     "source": "France 24",
-     "published": "2026-12-01T10:54:44+00:00",
-     "summary": "Chinese President Xi Jinping held talks with visiting North Korean leader Kim Jong Un on Tuesday, state media said, as Beijing emerges as a possible intermediary between Pyongyang ",
-     "image": "https://s.france24.com/media/display/b649d074-ed70-11f1-b341-2196f73d5710/w:1024/p:16x9/EN-20261201-103140-103619-CS.jpg"
-    },
-    {
-     "title": "Schumer\u2019s election day and the tests ahead",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3FnMHBlNWlrVXk1YzEyWDNwN19SdEJmemlJZ2ZYam1tdDJvXzc4TkRfYU5HVXBmZDV4WnFiam8wTFFKTEg2djF1cDAtOGoxSUY0UkYxYTg1ZWdFMUFRQ1RpUTNHRlRoZ3pLZG5tbTNNby1VZDVJQnRuSnE5bmtzZEpWeXYxTzA?oc=5",
-     "source": "Punchbowl News",
-     "published": "2026-12-01T10:53:01+00:00",
-     "summary": "Schumer\u2019s election day and the tests ahead&nbsp;&nbsp;Punchbowl News",
      "image": ""
     }
    ]
