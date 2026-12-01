@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-12-01T05:37:19.172118+00:00",
+ "generated_at": "2026-12-01T06:07:22.939652+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T05:37:19.172099+00:00",
+   "fetched_at": "2026-12-01T06:07:22.939634+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+     "source": "The Guardian",
+     "published": "2026-12-01T05:41:13+00:00",
+     "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing governmentVictorian election results: live votes tracker, map and seat countsGet our d",
+     "image": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=140&quality=85&auto=format&fit=max&s=86b7a44c8eb2dc467f2411c2c166eb49"
+    },
     {
      "title": "North Korea\u2019s Kim Jong Un travels to China for first state visit",
      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
@@ -106,23 +114,23 @@
      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
      "source": "\u00a9 Evgeniy Maloletka, AP",
      "published": "2026-12-01T03:15:25+00:00",
-     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia.Zelensky",
+     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensk",
      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg"
-    },
-    {
-     "title": "Van Hollen says he wants to reform \u2018anti-democratic\u2019 filibuster as Senate Democrats prepare to elect majority leader \u2013 as it happened",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T03:03:56+00:00",
-     "summary": "This live blog is now closed.Sign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children adopted from foster care and military children later today, the",
-     "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T05:37:19.172109+00:00",
+   "fetched_at": "2026-12-01T06:07:22.939642+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Russia Ukraine War",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMHVRMGNnSmdUX1Q5TW1GYlNfVHNTOGFFWl9BX3BmODBTSjh5a1ZLRjc0ZGtJejluQ1JYemxCRVFXb05rQ3ZkS0tVWU1KbXhaczZHWUcxTVFmQTI3Qy1hUGRkcFJ4NmtMMTFkaFR0aXEzYkxSMk92d09ERnRIdmR0ZzYxcUlDWUE5TDU2TklZaUhmcm11ZDZBVnhkSk9kZ0VwYmFqdFJQT1o3R2Fkc05n?oc=5",
+     "source": "Bakersfield.com",
+     "published": "2026-12-01T05:57:01+00:00",
+     "summary": "Russia Ukraine War&nbsp;&nbsp;Bakersfield.com",
+     "image": ""
+    },
     {
      "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
@@ -176,7 +184,7 @@
      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
      "source": "\u00a9 Evgeniy Maloletka, AP",
      "published": "2026-12-01T03:15:25+00:00",
-     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia.Zelensky",
+     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia. Zelensk",
      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg"
     },
     {
@@ -193,14 +201,6 @@
      "source": "Latin Times",
      "published": "2026-12-01T02:58:13+00:00",
      "summary": "Russia reports intercepting more than 1,000 Ukrainian drones for a second straight night as attacks kill at least six&nbsp;&nbsp;Latin Times",
-     "image": ""
-    },
-    {
-     "title": "Job lure puts AP man on frontline of Russia-Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEh2ODRGVHlENGNBZktqQlVOelMyeEtnUk1leTd1aFhSQ2g5NVFHVXV4d3VDQ0NHNF9xdnRuLUpPM3NvOXRrVEFGc0dLdGc0djNjRWl6ZndGX00xSFhUb0MzRXMxczQ2eWswYUlweFF4b1FLanVuWFVLWjEtNmpTSVpRWVZHX01KSVVEUVI3ZU56eXkwOUpMMzlvT2VBM21xV2ZhR1dZbWE2M2U3eEQxcVo4Qmc3ZDJsQmxRWldmMNIBzAFBVV95cUxQaV9NT2JQeUltS2o0MlN0NDI2dGE3M0d5ZHlLYVVPVEw2clBhUGlFSGpsTzVKclVhNmFidXUtNTNmMENwa1I2RjcxT1hGYUViLXBuMEtudjBMeE1GQ001X25odnNnOEJubERRaElIRERydnpfY2tsV3dtZ3BwRUQ2cHV6QXI5OEFNS2gyc1gwaTRjSnhueUotREhKUzZGUG82UGVSUThxbEktNWR2RjF4M0tkbVlYamNNWjVncUxncEpXWTh6YW11dXJ2VjI?oc=5",
-     "source": "The New Indian Express",
-     "published": "2026-12-01T02:56:40+00:00",
-     "summary": "Job lure puts AP man on frontline of Russia-Ukraine war&nbsp;&nbsp;The New Indian Express",
      "image": ""
     },
     {
@@ -222,9 +222,49 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T05:37:19.172111+00:00",
+   "fetched_at": "2026-12-01T06:07:22.939644+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Opinion | Spain\u2019s free market opportunity",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWm9kRlBEMzdyTE5vNnR1R0NDTnFsN3N1d21WaUxHbzNuMUVtc2hoY1FaR1RuYzhHdEdycHRfdFpKYVgxdFczcTZtTnVXekV6NkNaaVJzZU1SZEttc2dpUkRlaFVFYmVqT3l1dXRpRlJCUm1tdUs3YTkxb21JUm04WXptdV91WEdZdFdEVURubjd2M1VDM2x4bTlBODVoYTg?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-12-01T06:02:05+00:00",
+     "summary": "Opinion | Spain\u2019s free market opportunity&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "Africa CDC Staff \u2018Under Pressure\u2019 To Sign A Letter In Support Of Director-General",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkhqRDVJQjBUZjFjQ19xUUJpX3ZFSk5BWVBGV3BKS2VhNkFKRzJSZUJwcGoweVoxNHBTelpLQy12dmsyZm1zZkxwZmRSNXlIbEZUdE1fYmFuVmNPYXJiR3hYbWZMeXVDU3JUaVJ4NkFnZFE1UXgwYXhxWVliRUwzWUotRUlWTGdheTlWeUg5eEhpekRzVnd5c1B1Rk12emhGSTVnNjJ0S3pQc2ZQVHlNd2J3?oc=5",
+     "source": "Health Policy Watch",
+     "published": "2026-12-01T05:46:06+00:00",
+     "summary": "Africa CDC Staff \u2018Under Pressure\u2019 To Sign A Letter In Support Of Director-General&nbsp;&nbsp;Health Policy Watch",
+     "image": ""
+    },
+    {
+     "title": "Spain\u2019s Election Result Puts Climate Targets in Question",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFdQY0p1Qk0wZmd5T0JodEhSZmZteWRnUjdDdEJEemJKR2NmS2ZGdi1LbnE1NXM0YzhuUDJyOEMtVVY4R0pQODdyUDhmR0d6NU1LWklnN3BheWw1eF9ZYm0tdmw5b2tuNFNzM2J3aUpZS2JBc2V6S0F0MGVJaFBoaEpsdmhGcGc1d2YwM0h3?oc=5",
+     "source": "The Energy Mix",
+     "published": "2026-12-01T05:44:37+00:00",
+     "summary": "Spain\u2019s Election Result Puts Climate Targets in Question&nbsp;&nbsp;The Energy Mix",
+     "image": ""
+    },
+    {
+     "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+     "source": "The Guardian",
+     "published": "2026-12-01T05:41:13+00:00",
+     "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing governmentVictorian election results: live votes tracker, map and seat countsGet our d",
+     "image": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=140&quality=85&auto=format&fit=max&s=86b7a44c8eb2dc467f2411c2c166eb49"
+    },
+    {
+     "title": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORmIyLUNDTXZOSkk1UUxSbEFjMnFWYzlQY2FfdjRaelkza0RwcnFXR19vVm5uMXIxSHU5RjNsQU9VZHNjV0Z1SHhZeEw1UFBGOWtXZ1U0S0gtSXROX0dFYkwxS1hIQk1LelZFRGtXN2Q3VmRxVlBzaG1ZcVUtaVZmaTBUWXZDMk96N2l6V3dWY0Z4c2g5R0JtSHd2QmJFbURjek9uLWd6NU1ib3VWc3VHak5QZzY0TFNjYWp3Mkl4djMzTjBtVFRWdTNXQnh4SWxnNHh6S0ZSNkpBRzVUbTk3bVluVy1KN3hwZmkwcTMyWEZQLXl1bHQ0UURzOVVRVFJuZ3NhX2U3UmE?oc=5",
+     "source": "Union-Bulletin",
+     "published": "2026-12-01T05:22:07+00:00",
+     "summary": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026&nbsp;&nbsp;Union-Bulletin",
+     "image": ""
+    },
     {
      "title": "Greens become official opposition in Australian state for first time",
      "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
@@ -258,14 +298,6 @@
      "image": ""
     },
     {
-     "title": "Opinion | Spain\u2019s free market opportunity",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWm9kRlBEMzdyTE5vNnR1R0NDTnFsN3N1d21WaUxHbzNuMUVtc2hoY1FaR1RuYzhHdEdycHRfdFpKYVgxdFczcTZtTnVXekV6NkNaaVJzZU1SZEttc2dpUkRlaFVFYmVqT3l1dXRpRlJCUm1tdUs3YTkxb21JUm04WXptdV91WEdZdFdEVURubjd2M1VDM2x4bTlBODVoYTg?oc=5",
-     "source": "The Washington Post",
-     "published": "2026-12-01T04:32:05+00:00",
-     "summary": "Opinion | Spain\u2019s free market opportunity&nbsp;&nbsp;The Washington Post",
-     "image": ""
-    },
-    {
      "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
      "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
      "source": "The Guardian",
@@ -287,38 +319,6 @@
      "source": "The Jerusalem Post",
      "published": "2026-12-01T03:54:22+00:00",
      "summary": "Spain\u2019s election opens door to rebuilding relations with Israel&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "2026 U.S. Senate Election Results",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
-     "source": "AP News",
-     "published": "2026-12-01T03:37:01+00:00",
-     "summary": "2026 U.S. Senate Election Results&nbsp;&nbsp;AP News",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s Far Right Weighs Joining Coalition, and S\u00e1nchez Quits as Socialist Chief",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEZ0aGU4RG5raTB1bHRYNzZlRzZqbkgxbTJ4bXpvMWhpUHhIV0dubGNVRXpoV3h5WlJoMDJWY2d1V0swb3J3X3g0U0pEd1BORFZFbTFLZTRlOXBZNExsNl9BSjNxUzJGcnhKVll6MEZLdlNrdmpudmFRSUNYeGd3UnVfRjduWjdGREhEQVJQWQ?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-01T02:55:10+00:00",
-     "summary": "Spain\u2019s Far Right Weighs Joining Coalition, and S\u00e1nchez Quits as Socialist Chief&nbsp;&nbsp;The New York Times",
-     "image": ""
-    },
-    {
-     "title": "Did racism affect Mayor Karen Bass' re-election campaign? She weighs in",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaWlUR1ZXRE50N20yenBpdDkzVjNnbXV4MlJXVzh5cXU0bTVzdFhfRGVRU0xhQzlPbDlzQXBoMnN0NjVxNDBTbHRDSE9nZjNrTG43QndmYlE1dldKQ3hoa1l3ZktmM3VqZWluMFg0V0VVNDNROG5naU1fdjgxdTVteWJrRHcxYm1xLTYxZUhPSk9yRWVCVHZlWTAzSzNkTnJhQVNZT3RaNkVkd1RUcjRZZ0gyMzF6S18tLTE5M2NwbnhzQlnSAcsBQVVfeXFMTzFWbXdEVmxubHdmdHhNelhjM1IxeF9UZURNY096NjZDNEQ1UGJqVGU1UTlCOGF6MzY4Z2ZXNkZteWk2YXFRejU5UjRYWjVBVU9LdHVnb0M1Rkx5TXJyYTQzWkhzS09CTnZ0VkVMVzViaE9aaHkyQmxzNnh2aFhkcXNqTUZVRVJReU45QkRvVzFueWRGQlhUVVhEbGp5ZkdRemZZNURZVXdvR1JwSVZhVnNqVVpKdlRORXBfaWtBbmVtR3pIa3d5QmNJQlk?oc=5",
-     "source": "NBC Los Angeles",
-     "published": "2026-12-01T02:51:33+00:00",
-     "summary": "Did racism affect Mayor Karen Bass' re-election campaign? She weighs in&nbsp;&nbsp;NBC Los Angeles",
-     "image": ""
-    },
-    {
-     "title": "Virginia\u2019s aging prison population reflects decades of policy",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2dRSFBmaEpMM0VJQU9YbW96VkZ0MGRVZWFXS1BtT0Vudjl1ZkV5VHlZZWtkcXYteE5aQVNOZWpjR1QtLWkzZHJrUUtCNEU4Ml8zcnZTQl94al9UaVdoZ2FvVjZlaTNqMFVWc3d3RWdMaUZvdXNkLUpnVU1ZbzFQdTZPRmN3QW9ESFlFM1JUZTBFaTJTV1E?oc=5",
-     "source": "Virginia Scope",
-     "published": "2026-12-01T02:50:14+00:00",
-     "summary": "Virginia\u2019s aging prison population reflects decades of policy&nbsp;&nbsp;Virginia Scope",
      "image": ""
     }
    ]
