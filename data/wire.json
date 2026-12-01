@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-12-01T00:06:24.435424+00:00",
+ "generated_at": "2026-12-01T00:36:27.930095+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T00:06:24.435391+00:00",
+   "fetched_at": "2026-12-01T00:36:27.930060+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "EU pushes back on proposed US curbs on chip sales to China",
+     "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+     "source": "\u00a9 Peter Dejong, AP",
+     "published": "2026-12-01T00:18:47+00:00",
+     "summary": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade mini",
+     "image": "https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg"
+    },
+    {
+     "title": "North Korea's Kim Jong Un heads to China for state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T00:16:30+00:00",
+     "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/b9062c20-ed1d-11f1-bc2e-d12cfccb0c38.jpg"
+    },
+    {
+     "title": "Van Hollen says he wants to reform \u2018anti-democratic\u2019 filibuster as Senate Democrats prepare to elect majority leader \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T00:02:39+00:00",
+     "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck SchumerSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children",
+     "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
+    },
+    {
+     "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T00:00:00+00:00",
+     "summary": "Yemen&#039;s Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+     "image": ""
+    },
     {
      "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
      "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
@@ -12,14 +44,6 @@
      "published": "2026-11-30T23:54:46+00:00",
      "summary": "A federal judge on Monday temporarily halted Thursday's planned firing squad execution of Nidal Hasan, the former US Army psychiatrist convicted of killing 13 people at Fort Hood, ",
      "image": "https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg"
-    },
-    {
-     "title": "Van Hollen says he wants to reform \u2018anti-democratic\u2019 filibuster as Senate Democrats prepare to elect majority leader \u2013 live",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-11-30T23:42:39+00:00",
-     "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck SchumerSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children",
-     "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
     },
     {
      "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
@@ -92,44 +116,44 @@
      "published": "2026-11-30T22:21:39+00:00",
      "summary": "Doha\u2019s Al Janoub Stadium is set to make sporting history",
      "image": ""
-    },
-    {
-     "title": "Kim Jong Un to visit China, says state media",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-11-30T22:11:04+00:00",
-     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-    },
-    {
-     "title": "US warns of \u2018significant deterioration in China\u2019s investment climate\u2019",
-     "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-11-30T22:10:16+00:00",
-     "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
-     "image": ""
-    },
-    {
-     "title": "'We talk to them' puppet makers bring Christmas windows to life",
-     "url": "https://www.france24.com/en/tv-shows/business/20261130-we-talk-to-them-puppet-makers-bring-christmas-windows-to-life",
-     "source": "France 24",
-     "published": "2026-11-30T22:09:49+00:00",
-     "summary": "December is upon us, and that means the Christmas season is underway. One family of puppeteers has carried on the tradition of animated shop windows for five generations, and this ",
-     "image": "https://s.france24.com/media/display/7f495f34-ed09-11f1-8862-1991d4929b54/w:1024/p:16x9/VIDID9227ZQ-EN-Christmas-comes-to-life-in-handcrafted-Paris.png"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T00:06:24.435406+00:00",
+   "fetched_at": "2026-12-01T00:36:27.930077+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Belgium applies lessons from Ukraine war to its F-16 fighter jets \u2013 defense minister",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXRmZS1SYmRzVk1FbjRJNDlkMF9uUF92Y0FBZG1sNzVhdzg5RWlRQ2dVelFxNVp6eWQ3aU1kN2dpeGVtNU5fSG9MeXF5dW9TTVliemEzSk5mWEozVjQwajR2ak9zUVpaZ1NOVVU5ejBXc09Uc1FBOWtKQ3ZQcHNhZmFFS2pfVHhnTlA0UnFxMjFWV1I5QmZyWHVZemZwVjVuZ2FTLWdtYWM5WWpvNG02MFVrMTF6NzJhYXlxaWo5SERJMnhrczROY0ZjTmJMeThMVnfSAdcBQVVfeXFMUHZEcDgycktwSWJjcF91RlFSLWFxQ0h3aFpuSEw1VTVDWnJGa0hHc0U3WXRYSlNuajR5VjVHSVVOLUdud0ZZbmFsNDJOQlVkV3M5WlVGQVVLcUd6UWppX000b1kxWUlDMXFjNzVZRmo5VHYxWFoyLUJHV09qMFNXMWM3UjNJc05pNDJHZExTdzY5WDdaYlZ6RUJLR1d0TmVjNHd4UkxSX1VjcFdVS3R1LVgtLVNVZktRb0R1UTdrbl9OQldwdkNTNkhDbWpiOEZmd3pmWnFlWjQ?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-12-01T00:25:00+00:00",
+     "summary": "Belgium applies lessons from Ukraine war to its F-16 fighter jets \u2013 defense minister&nbsp;&nbsp;Ukrinform",
+     "image": ""
+    },
     {
      "title": "Van Hollen says he wants to reform \u2018anti-democratic\u2019 filibuster as Senate Democrats prepare to elect majority leader \u2013 live",
      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-11-30T23:42:39+00:00",
+     "published": "2026-12-01T00:02:39+00:00",
      "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck SchumerSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children",
      "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
+    },
+    {
+     "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T00:00:00+00:00",
+     "summary": "Yemen&#039;s Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+     "image": ""
+    },
+    {
+     "title": "Germany news: Merz meets Meloni, Pope Leo XIV, in Rome",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1hVRHhkRDNaU0ItZ3dPdWlrQzhWM2VJMTZEV05kRm16dFlJTGl0a0E0NkRyRXd4VXpnOF9EY002VnRzR0JqOXE3cTA0VjRZZkt5cUxYRk5IWXJoT3pkdVBFNUVrTXVfblBuTHlGajZFY2swV3hTMTNUWXFDRnA5UFlzQmloYUNkLTZHVFByLVA?oc=5",
+     "source": "DW.com",
+     "published": "2026-11-30T23:18:49+00:00",
+     "summary": "Germany news: Merz meets Meloni, Pope Leo XIV, in Rome&nbsp;&nbsp;DW.com",
+     "image": ""
     },
     {
      "title": "Russia proposes local ceasefire to repair power line to Zaporizhzhia plant",
@@ -194,51 +218,67 @@
      "published": "2026-11-30T21:54:00+00:00",
      "summary": "Kushner interview raises questions over US role in Russia-Ukraine talks&nbsp;&nbsp;Atlantic Council",
      "image": ""
-    },
-    {
-     "title": "Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says",
-     "url": "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
-     "source": "France 24",
-     "published": "2026-11-30T21:40:37+00:00",
-     "summary": "FRANCE 24's Jennie Shin speaks with Tara Varma, Managing Director of the Strategic Foresight Programme at the German Marshall Fund, about the main French presidential candidates' p",
-     "image": "https://s.france24.com/media/display/b24896f6-ed00-11f1-a1a4-f9cf020caef6/w:1024/p:16x9/EN-20261130-213108-213936-CS.jpg"
-    },
-    {
-     "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2c5V2k4RDdsRWVaREt6dEp1Z2NJQ0R6eFRSVnRlV0VhSHFQcnlYX2dha2dXYXBxXzJnb2NRVDdxOXdJaHlUN3UzREVVVzVIZ0tzc1hUSUVBd2ttQmk2aWczWTlpaXlnYWhuUHhQM3p1Ml9odVZ2WHU0UUR4ZGg4cDhsYnFuOTFtVjVBalN6Vl9Id2JZdDItZi1RQUVOb3pFR0FjZDY0WTFtWkQ3WHh6OTM4dE5DYW5jdkE?oc=5",
-     "source": "France 24",
-     "published": "2026-11-30T21:39:44+00:00",
-     "summary": "German Chancellor Merz warns Ukraine against expanding the war with Russia&nbsp;&nbsp;France 24",
-     "image": ""
-    },
-    {
-     "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-     "source": "The Guardian",
-     "published": "2026-11-30T21:23:57+00:00",
-     "summary": "Government warns of \u2018elevated risks\u2019 and says all companies doing business in China \u2018should be concerned\u2019 The United States on Monday issued a dire new warning to American companie",
-     "image": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=140&quality=85&auto=format&fit=max&s=d9259f666624fb7886ef7c8aca41a82a"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T00:06:24.435411+00:00",
+   "fetched_at": "2026-12-01T00:36:27.930081+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Early voting underway for December runoff election",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlBTWVZuay1NZFhNcjg3TW9ORjNVSVZQVDc4VHpFanRwd01Qb1ZzRGh0N1gxTXFkUWEyT2VMeGtFMGU1YWtpU3lrLVBpWndpMGlrbzI3YThjejNMeXJLakJFd2ZJVmNCWkVRaExUZElnSjNNam5zNjMzODJReWtsTnEwYUVDcXpXZkdUT21GRGw3UWhjZmNsbHJFZk9BZUNDTUpKajljREpXOGJXUEllVk83eTFFeDdmczk5dmUtcjB5c0xQV0s0ZGFkT2lkXzJoODhnaHp4TzZwOWs?oc=5",
+     "source": "kiiitv.com",
+     "published": "2026-12-01T00:35:22+00:00",
+     "summary": "Early voting underway for December runoff election&nbsp;&nbsp;kiiitv.com",
+     "image": ""
+    },
+    {
+     "title": "EU pushes back on proposed US curbs on chip sales to China",
+     "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+     "source": "\u00a9 Peter Dejong, AP",
+     "published": "2026-12-01T00:18:47+00:00",
+     "summary": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade mini",
+     "image": "https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg"
+    },
+    {
+     "title": "Blueprint on the blue wave: Jim Newton gathers LA politicos for post\u2013midterm election roundtable",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX0c5Q1Y1dEc3b3dsRTZ3ZTdacmJwVmVldnZrTGJCN3dqck1mdVh3aTNLV2szalhILThObWt5QlluR0hJeEFRNVF1UE55bVc3T2szV3ZLUEtpX1JRWTRKUGM2bGlVSUthSjd0LXlpcEdVaFo3MEs1UjI3VmV2SHUxX29pWlZXa01ZSTN2ekcwQXNmUjhKSzRmYTdfTjM4VlRGel9j?oc=5",
+     "source": "Newsroom | UCLA",
+     "published": "2026-12-01T00:11:33+00:00",
+     "summary": "Blueprint on the blue wave: Jim Newton gathers LA politicos for post\u2013midterm election roundtable&nbsp;&nbsp;Newsroom | UCLA",
+     "image": ""
+    },
+    {
+     "title": "Scientific evidence can inform policy debate across political divides",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1phYnJRMld5V3VrUE1HSU10OURHVHp2bGRpVHloNmZMdjE5dTdxZWFVamY2bzhiU21qMG1KSjgzN2RpVFA4aTh6OHdfU0g2UzR5RFhrbldQOXVWQWVNOVAtZG5TSHlvNkI2OURJbERYOWxHMDFobXBvbmRia1hORmJ2RFBNVkdnLXdJY2F2dDVJOUM4WW1iTllyVmFLZnpHUmc?oc=5",
+     "source": "CEPR",
+     "published": "2026-12-01T00:11:22+00:00",
+     "summary": "Scientific evidence can inform policy debate across political divides&nbsp;&nbsp;CEPR",
+     "image": ""
+    },
+    {
+     "title": "Spain's election reflects Europe's growing shift to right",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmhxTmxNeTMxWVJHcWZmamZwc0VHYnFQdEEtbHJkejdjR2Mwa3N3WThjZXBsSHVDSjAyV0VPdFAwdU1UalhVdGpSN2VsdGo1QTRldlh5MHM3TjBZeW5zOWxGbkNHUTd0UFZLWXZaY190bWdlNWhkMjgwT2Jadzd1a1hZNGRSUQ?oc=5",
+     "source": "THIRTEEN - New York Public Media",
+     "published": "2026-12-01T00:06:36+00:00",
+     "summary": "Spain's election reflects Europe's growing shift to right&nbsp;&nbsp;THIRTEEN - New York Public Media",
+     "image": ""
+    },
+    {
+     "title": "Opinion | Spain\u2019s free market opportunity",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWm9kRlBEMzdyTE5vNnR1R0NDTnFsN3N1d21WaUxHbzNuMUVtc2hoY1FaR1RuYzhHdEdycHRfdFpKYVgxdFczcTZtTnVXekV6NkNaaVJzZU1SZEttc2dpUkRlaFVFYmVqT3l1dXRpRlJCUm1tdUs3YTkxb21JUm04WXptdV91WEdZdFdEVURubjd2M1VDM2x4bTlBODVoYTg?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-12-01T00:02:05+00:00",
+     "summary": "Opinion | Spain\u2019s free market opportunity&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
     {
      "title": "Wisconsin Elections Commission certifies midterm election results",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRkh1T2c5UURpV2N2eVZuQXIzYlhrTVBvZGRlbm9mRjBxUzJDejlVMzcwNG5zNUxxM19Camc1WkVYcDJXbGEydGZ1VW80b0x5OGF3S3RXYVRaakFEZzVMdmRwdWQtNHRMMGtMQmI0bG9hc2dPOUR4NU4yUUlIWmlRcWRZbVFUdEFaWHJlTGtqekt6NEhLU0FUOTBaRTlOd00?oc=5",
      "source": "WBAY",
      "published": "2026-12-01T00:00:00+00:00",
      "summary": "Wisconsin Elections Commission certifies midterm election results&nbsp;&nbsp;WBAY",
-     "image": ""
-    },
-    {
-     "title": "Spain's election results reflect Europe's growing shift to the right",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWpQQlEzOVhYUlNQNWtVYkFMSi1YLWtMLXBpMFlWWndJSXRkYmhaZXdXZzhHd1Z0cHoxVmRscThDSG5XekRCa3JPV2dIV1NnV09FRzlseWV1U3dSSm1WY1MwRVZnSDJPWTYwU0x0VVRGaXgwX0FYcm9tRWd2NTJiRlpDUUJQaFg3UmRRV3p5VENZMm5RVXp4SGduNjFmUG1OTGc?oc=5",
-     "source": "PBS",
-     "published": "2026-11-30T23:55:43+00:00",
-     "summary": "Spain's election results reflect Europe's growing shift to the right&nbsp;&nbsp;PBS",
      "image": ""
     },
     {
@@ -250,6 +290,14 @@
      "image": ""
     },
     {
+     "title": "Nebraska board certifies election results despite objection from state auditor",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmR0MkRvelI5cFo1NVk4OVY4Z1lSV2JsYVUwWUVreWs3VjdrWF9sZGxzSGdsNzNHdVdnVzJMeGdPTGN1a3NtZzRJeTAyMEY0cmsydWVScTVMUlZSbmpJdVhfVFZkVERWTUlfTzVZbHhBbFFrWkpVRW55eTRlZlE2eTBiWjdrTjlyN2U4UnNERUNqV05NVkE?oc=5",
+     "source": "KETV",
+     "published": "2026-11-30T23:55:00+00:00",
+     "summary": "Nebraska board certifies election results despite objection from state auditor&nbsp;&nbsp;KETV",
+     "image": ""
+    },
+    {
      "title": "Wisconsin Elections Commission certifies November election",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXA4WVY2Vi1lX3B4VnlwWWlPMXFzVzJaTjFyWFVYdEdDNVZOVlJXeXo5Nml6SVdWZ0QyNGlzbUlWZ0k5Zkt0SU5kMGgxd3NOWHlOdTFtQnhWbzVoT0Z1b1pUY1JqbnQ5bGxmekk3dzVyUG1ScjlkeDRPUEw4Qng5eEozRU95Zm9iSjB6b1Ffb3RSYVlpQ0RvTlVnWGl1d9IBsgFBVV95cUxPLXZPd0k3VVFDeHp5NnRiNE1sSHNVUVQxR0labmE2TmxsVXJ4VnQzS0djM0h6NUZlRzBMRmY4OXlGN09YZWZ5WXdHRVNHM3IxSWM2cTBQWmZKUlZtUEtCS3Njam9rNmpHWW03Q1ctVE82cmRFU0N1Zkp5Nk9PeUwxYVJDM0JtZV9yTkhWdnpfU3plVlhoS3k0Y1RUWkN1NjRJczQtZ2R2Qm8tRDQtdEFsbzhB?oc=5",
      "source": "WMTV 15 NEWS",
@@ -258,73 +306,25 @@
      "image": ""
     },
     {
-     "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTFBNDBpNXR1UFdkdTdwUlZVMS1jN2VvZDJKaGFTcVJPU2tiZGpIeDg5ZnJpNzJ4V1o0WG1IdkxTSHJBc3Z5YlBPMFpXVHJ3djZxRzZFTW9ubVBTLTBZZng2Ny1uZjZISi1TVWxYamtINWQtenlad09lQ0d1RmJYTEx3V09pYTgzSUR3OTlXcmVnUGFHZE10c1E5eHFyVjdLRDJ4YVY3V1BZOVlfOTNCeEVpZk5wZnVGVkNRQ3RFRnlZZ2w0UHc?oc=5",
-     "source": "Reuters",
-     "published": "2026-11-30T23:49:43+00:00",
-     "summary": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'&nbsp;&nbsp;Reuters",
+     "title": "November Wisconsin election results certified",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON004cWZUbWtaaEpHRFN4YTV4X1JoZmpKYXhmaXh5SDZNOWRBR0gtQWxGdjJ2bTlNUURmMHJmc2pNNVN3S1BBaDFNMVlyOFlZMFV5aDlQVm40dmxTNmp4UmpWeE1VNXFHbTN6cWpmZW4zMU54ZHQyaEQ0ZHpDQ2lFSVRTTmRtSUFTWWVkY09UcjVNVnpx?oc=5",
+     "source": "WMTV 15 NEWS",
+     "published": "2026-11-30T23:51:00+00:00",
+     "summary": "November Wisconsin election results certified&nbsp;&nbsp;WMTV 15 NEWS",
      "image": ""
     },
     {
-     "title": "Election results, officially official in San Diego County, are certified",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUklRZWlvT2lBa0h1cXN5LW5keWptdEg0TmtLMGRtdHp5eTJSXzM0U2tVaDJzYV9ER3l5MXRPT0h1b2hHOURmUU1HUk1GN0VpVFI5MzFxbmVWMlpadV9aYjlnUWdNWWpnV3pKWHNyMHlOSHppbkJVOGUtdXhNenVqQXdzeEk5VE9JQXl3UlVB?oc=5",
-     "source": "inewsource",
-     "published": "2026-11-30T23:38:10+00:00",
-     "summary": "Election results, officially official in San Diego County, are certified&nbsp;&nbsp;inewsource",
-     "image": ""
-    },
-    {
-     "title": "Wisconsin Elections Commission certified results of November election",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXhhbjVRQ3owLTI4dGdNZWN1aG1lel9XdmdpenZMRW9hRU84WkRkaUtzMHpBZG1KZ29KdHEtUzRkRDd1V1o4UHh5Q1IySDh6NWJ4RlpySS02UHZYZXZRdV91Nm9DSUN4MEZKM0NVeFdlOXVsdE93Mjdic3ktWVFKR2lKTWt0Rk5NaEdDUWJyaFRlTlVFN19DUThvTV9mSmxxRWdXVUZYQl8?oc=5",
-     "source": "WSAW",
-     "published": "2026-11-30T23:25:00+00:00",
-     "summary": "Wisconsin Elections Commission certified results of November election&nbsp;&nbsp;WSAW",
-     "image": ""
-    },
-    {
-     "title": "Early voting underway for midterm runoff election",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEpnLVV3alU0Y3Z0Q1dHZWtBalJKSzg5ZmNoYVNXWXh2UmlOZzVQbUFFMVdqZ1NiUnE4TXctd2NCRTBJZmUwWHU3MktqeTJLN25MNWd1WlVtbUVJX3d3OTVwMGtNTTdPTm5Wa1NqTVJsaW43RVpqSnA4elRBNmVydjZQSWlNdFFhTnR0cy1mSTBYZS1PVFZpZGc2SGRvWlR0ZmdySlZUc0FDUzR4b3poRXBxbXhwR3VPbGFhYV9ZcnJRUVlmR0tiWA?oc=5",
-     "source": "KVUE",
-     "published": "2026-11-30T23:10:36+00:00",
-     "summary": "Early voting underway for midterm runoff election&nbsp;&nbsp;KVUE",
-     "image": ""
-    },
-    {
-     "title": "The future of abortion policy in Texas",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3pYUERsNGpzaWYzYzlXYllhZnRtLUpOWlR5VkFNb2E0WUJMdVB0M0ZuSXIwZW01OTczV2QzVHZfMXMtUWdBcXgwcTB5Rnp3VzhWYVFVOWJlZVpzRS1ha1NfdmR6Uzd0U2l3Z3FKN1ktR0hWWmRIWlJrc1pHMDA5SHlNYW5XTlN0RUtR?oc=5",
-     "source": "NPR",
-     "published": "2026-11-30T23:05:14+00:00",
-     "summary": "The future of abortion policy in Texas&nbsp;&nbsp;NPR",
-     "image": ""
-    },
-    {
-     "title": "Douglas County ballot measure lawsuit continues after election",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3RoQm1mT2x6QjN3c3JONnNYRjNMTV9aakJaSjU1djNDR3FHc2FzMmdkbkdtY1hPUEpZWFp6VHhHaDRQRkdlZ3dodGliT1lVNlNlQ3RZb29HcFQ1d2MzQ0x5TkZ3UjluSk5DbW1NYUIwRFNjNmF5X0Jid3NxOG92TS05OThIRGc1SWc2TmdlZ3ItczVWdXBWeGRoWGhHVm16dHFwOVBxdw?oc=5",
-     "source": "Denver Gazette",
-     "published": "2026-11-30T22:59:33+00:00",
-     "summary": "Douglas County ballot measure lawsuit continues after election&nbsp;&nbsp;Denver Gazette",
-     "image": ""
-    },
-    {
-     "title": "Jacksonville consolidates four city election polling locations into one",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTlGbkE5TjlpTjRlYXVYR2E5Y2JiRHVOd042UFVDTHdOaTJaZHBBSFdCamMtMUFja0pQSW95eTdsNzA1aE04b1FUYkRGcnI2cmhxR2RJdnRTcU1vNzhjVWxsTDhSVGxtMV9qcl83VGdEeDlRck5rT0dFbmpyekFnTGgwR2w3VWNaaHd0a1JtcG9FZDVJUVJwbE95MHRjb3JOMGdmXw?oc=5",
-     "source": "WBMA",
-     "published": "2026-11-30T22:43:11+00:00",
-     "summary": "Jacksonville consolidates four city election polling locations into one&nbsp;&nbsp;WBMA",
-     "image": ""
-    },
-    {
-     "title": "Improving financing policy is helping more patients access the medicines they need",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1lrUDg0S1RoZzZja29QcW83YnZSNjA3by1lQ05weW11QjhfQURTR3d0MmFMdGZ6bnJYd2drZG00R2tlR1pZeE5pekxpV3g3UFVqY0p1a2NUNmMzZkZMcktlZjJUaExlT0ZjR3JrOGpncnZ5Y1RUT0paSGdCaUYzUGRHUWROUlpFTTRacEpZbTB1TXFhOGU0ODRkcUdDLVZ3NHpoOUhkbDlvalJVUzhRWEExdnV6TGM?oc=5",
-     "source": "PATH",
-     "published": "2026-11-30T22:41:58+00:00",
-     "summary": "Improving financing policy is helping more patients access the medicines they need&nbsp;&nbsp;PATH",
+     "title": "South Korea\u2019s foreign policy needs some Seoul-searching",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDY3T2FpbVl4amlKLWRxZjN3cy1aZ0NfdE9lODUwbGxXMjBpR1VhQkhxYnBwOEloYzJfaTlVS0pIVXNqeFNUWnZrUnZGczhFbUJwbEdVLVhSVEN4dFhaNWF4Y1BRd0lKWFhQVlRick9Mb3hhQkpaNmVIeEtJM2tGeVN4QVVUVTFDVWxSSTkyX1ZkdlFpb3Rj?oc=5",
+     "source": "East Asia Forum",
+     "published": "2026-11-30T23:41:20+00:00",
+     "summary": "South Korea\u2019s foreign policy needs some Seoul-searching&nbsp;&nbsp;East Asia Forum",
      "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-01T00:06:24.435414+00:00",
+   "fetched_at": "2026-12-01T00:36:27.930084+00:00",
    "stale": false,
    "items": [
     {
