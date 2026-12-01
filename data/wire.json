@@ -1,10 +1,26 @@
 {
- "generated_at": "2026-12-01T04:37:11.409282+00:00",
+ "generated_at": "2026-12-01T05:07:15.307605+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T04:37:11.409262+00:00",
+   "fetched_at": "2026-12-01T05:07:15.307586+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:51:49+00:00",
+     "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+     "image": ""
+    },
+    {
+     "title": "Court rejects Sarkozy appeal in Libya financing case",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:47:22+00:00",
+     "summary": "A French appeals court has upheld former President Nicolas Sarkozy\u2019s five-year prison sentence.",
+     "image": ""
+    },
     {
      "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
      "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
@@ -26,7 +42,7 @@
      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-01T04:01:01+00:00",
-     "summary": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says",
+     "summary": "Canadian Foreign Minister Anita Anand",
      "image": ""
     },
     {
@@ -100,29 +116,37 @@
      "published": "2026-12-01T02:23:35+00:00",
      "summary": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
      "image": ""
-    },
-    {
-     "title": "First Palestinian to face death penalty under new law",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T02:09:22+00:00",
-     "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-     "image": ""
-    },
-    {
-     "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-     "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T02:05:08+00:00",
-     "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T04:37:11.409272+00:00",
+   "fetched_at": "2026-12-01T05:07:15.307595+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcEF0Y3FIVGs4WkxZODBheExuS2RjWmNiZ2ZCSUdOXzdzX2lXclVhYnVVN2NUeDk1aUhuUXBfVDZ5elNLSURvUUFkRGxETG1VZEhmVjQtTTZ0c0YxM0J4NC04a2VfMTFaQ05ZNWFka2U1V29YVzhleTlCY18tdFpGUmoyTVdzcHNWcFpaaDk1S2FDYjNWd2hUbjJneW1DbjJmMG9PbUpfYmw5ak5CTmhoY2RNNDBwMHBvN2VELWxMYnh3MExHRHNpMjM4c0daNHZDb0RibzkxVnQ4OGxi0gHcAUFVX3lxTFBsOTd4SG9jSnoyaVhhTnJoblB5SmhxSWViUndvRkNPYUtQWHotamJPZ2U0VHU0OG9PSFh6eEVpOVQza0otQXhNWW9vcE1YWUNjMm9EMWlubHF3NGVENDBlNlpKRUxDaGtLMTM5WkIwVGtNTXZacWxicTlRUjZmWUFFZDBOREh0ZzgwMUdLSThhZ0RWeUpXS2VKM3pvN3YyMWw0M0EzU1ZHaDlteGhxX0Jyd0F2WWxWZktsUE1EcTNUNWVGc2NtcjRNT2R1NldjdVhQQ1pTTjdlckZCVHQ?oc=5",
+     "source": "South China Morning Post",
+     "published": "2026-12-01T04:54:25+00:00",
+     "summary": "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine&nbsp;&nbsp;South China Morning Post",
+     "image": ""
+    },
+    {
+     "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:51:49+00:00",
+     "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+     "image": ""
+    },
+    {
+     "title": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXFOMlJGcHRHVF9CYkcyTXRfZkYzc0dDMXBGT0VVc0c1UHJrZlNsVktWaE9CWHY1TEhOSG1kMi1Kam5MMXBRUHBKRmlsV3ZwUUk4dFcwTHVLeXlmalBIVWhsTkN2YWU2TWxDMHc5Sy01S3FJMFRicXRrM29FOFVGTFY5aG1NMW9qakRiODdKd3pmUFBqckFKWnlfeGVsNUlCTzdkaG5wUTZZUEpnS21BTXlsUG9ZMGU3NzVjanAxajhJdDVoclpNNQ?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-01T04:05:00+00:00",
+     "summary": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
     {
      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
@@ -164,20 +188,20 @@
      "image": ""
     },
     {
+     "title": "Job lure puts AP man on frontline of Russia-Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEh2ODRGVHlENGNBZktqQlVOelMyeEtnUk1leTd1aFhSQ2g5NVFHVXV4d3VDQ0NHNF9xdnRuLUpPM3NvOXRrVEFGc0dLdGc0djNjRWl6ZndGX00xSFhUb0MzRXMxczQ2eWswYUlweFF4b1FLanVuWFVLWjEtNmpTSVpRWVZHX01KSVVEUVI3ZU56eXkwOUpMMzlvT2VBM21xV2ZhR1dZbWE2M2U3eEQxcVo4Qmc3ZDJsQmxRWldmMNIBzAFBVV95cUxQaV9NT2JQeUltS2o0MlN0NDI2dGE3M0d5ZHlLYVVPVEw2clBhUGlFSGpsTzVKclVhNmFidXUtNTNmMENwa1I2RjcxT1hGYUViLXBuMEtudjBMeE1GQ001X25odnNnOEJubERRaElIRERydnpfY2tsV3dtZ3BwRUQ2cHV6QXI5OEFNS2gyc1gwaTRjSnhueUotREhKUzZGUG82UGVSUThxbEktNWR2RjF4M0tkbVlYamNNWjVncUxncEpXWTh6YW11dXJ2VjI?oc=5",
+     "source": "The New Indian Express",
+     "published": "2026-12-01T02:56:40+00:00",
+     "summary": "Job lure puts AP man on frontline of Russia-Ukraine war&nbsp;&nbsp;The New Indian Express",
+     "image": ""
+    },
+    {
      "title": "US military kills six people in latest strike on boat in Caribbean",
      "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
      "source": "The Guardian",
      "published": "2026-12-01T02:30:40+00:00",
      "summary": "Officials claim vessel was involved in narco-trafficking as strikes carried out under Trump have killed more than 240The US military killed six people traveling by boat in the Cari",
      "image": "https://i.guim.co.uk/img/media/29969636dd4bc63918545363a41198f75c2f4496/406_0_1800_1440/master/1800.jpg?width=140&quality=85&auto=format&fit=max&s=98527e134a92677bd78799f269e810a6"
-    },
-    {
-     "title": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXFOMlJGcHRHVF9CYkcyTXRfZkYzc0dDMXBGT0VVc0c1UHJrZlNsVktWaE9CWHY1TEhOSG1kMi1Kam5MMXBRUHBKRmlsV3ZwUUk4dFcwTHVLeXlmalBIVWhsTkN2YWU2TWxDMHc5Sy01S3FJMFRicXRrM29FOFVGTFY5aG1NMW9qakRiODdKd3pmUFBqckFKWnlfeGVsNUlCTzdkaG5wUTZZUEpnS21BTXlsUG9ZMGU3NzVjanAxajhJdDVoclpNNQ?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-01T02:30:00+00:00",
-     "summary": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable&nbsp;&nbsp;The Guardian",
-     "image": ""
     },
     {
      "title": "Estonia shuts its border with Russia",
@@ -194,37 +218,21 @@
      "published": "2026-12-01T02:22:06+00:00",
      "summary": "Ukraine News Today: Breaking Updates & Live Coverage - December 1, 2026 from Kyiv Post&nbsp;&nbsp;Kyiv Post",
      "image": ""
-    },
-    {
-     "title": "ANC: Family seeks repatriation of Flipino who died in Russia-Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUljMGs4aGpxVWZVZ1Y4VkVGWElVRlRWUG5IaVZ4Rk1Zb3B6OTVxWEVaQ3JzQzd4ZkNEYm1UU255bC1sbEJrNVpPc21kRGtWaWFtcjVxSk1LcV9kT3ZoOWxudDU5akJlWGNoU2s1akZOa3BwLVdVX1VjM0VST1FJM3RFUzRMQVZxelYzWXp4NlRoLU81Tk9PdGtPQ3FrenNYWU52V20yWjFkWFZ6aFd3Q0ZJZG1qc0pZUmc?oc=5",
-     "source": "ABS-CBN",
-     "published": "2026-12-01T02:16:05+00:00",
-     "summary": "ANC: Family seeks repatriation of Flipino who died in Russia-Ukraine war&nbsp;&nbsp;ABS-CBN",
-     "image": ""
-    },
-    {
-     "title": "First Palestinian to face death penalty under new law",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T02:09:22+00:00",
-     "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-     "image": ""
-    },
-    {
-     "title": "Russia has taken more than 38,000 children from Ukraine since start of full-scale war",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQzJic0hQVFZITGVwWWs1SFVXMFJMS1ZfVHN1YkpmVUs1bDU1TDdhNGdWOVRjRDEwNlZPU01iSzFad05Qa2pfVWlZc2l0NzhNbmpndFRwS2xQY0FadkpQSjI4S1lzeEt6TWFhZF9sdVV0elVHWkliXzVFcG9SdmswUFBTcHVBU09Sb01RWDRDdUR2ZXBqNFpPVHdPc3dSelYwdW5nN245RVJvSDZFblVhcUh1YkVFSjlTTk1qSE4wTDRtZEQ1OWFzWUNqVkRKdEV1UzJB0gHYAUFVX3lxTE9aMUZlT3VQWWFGeTlnQjQybjg0a2VRdEpLSkgxcXFrUWtjNk5JUkt1QVJVX0lCcEFQc09Cdm1DY2ROeFZRdGZMV015TmRiVkJjd1dIMnNuVUhwQVlqU1lIRm5remVEaEFyNWNQcHFFRGhCRzk1WklNQTQ0UlBvem1Yb3NERnFoSG1ZVHM1SVExR0ZLdUtCSzJmd0syX2IweFpueENFcUk1NWhtT1RoWm9ybjVsZUJLZGtmcl9mN1VLNThrb1pIMUx0S1RkbjdPZmFWdmExMXF3Sw?oc=5",
-     "source": "Ukrinform",
-     "published": "2026-12-01T01:28:00+00:00",
-     "summary": "Russia has taken more than 38,000 children from Ukraine since start of full-scale war&nbsp;&nbsp;Ukrinform",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T04:37:11.409274+00:00",
+   "fetched_at": "2026-12-01T05:07:15.307598+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Court rejects Sarkozy appeal in Libya financing case",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:47:22+00:00",
+     "summary": "A French appeals court has upheld former President Nicolas Sarkozy\u2019s five-year prison sentence.",
+     "image": ""
+    },
     {
      "title": "Opinion | Spain\u2019s free market opportunity",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWm9kRlBEMzdyTE5vNnR1R0NDTnFsN3N1d21WaUxHbzNuMUVtc2hoY1FaR1RuYzhHdEdycHRfdFpKYVgxdFczcTZtTnVXekV6NkNaaVJzZU1SZEttc2dpUkRlaFVFYmVqT3l1dXRpRlJCUm1tdUs3YTkxb21JUm04WXptdV91WEdZdFdEVURubjd2M1VDM2x4bTlBODVoYTg?oc=5",
@@ -240,6 +248,14 @@
      "published": "2026-12-01T04:22:29+00:00",
      "summary": "\u2018Stop the Chop\u2019 protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 treesProtesters have mobilised in central Adelaide to oppose",
      "image": "https://i.guim.co.uk/img/media/405e9375bd1dde0b92787afc8633159f2f6aa116/113_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=9f9f605a87722f63995dcf70176fadd7"
+    },
+    {
+     "title": "Canada says some websites may go offline after \u2018AI-enabled\u2019 cyberattacks",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:01:01+00:00",
+     "summary": "Canadian Foreign Minister Anita Anand",
+     "image": ""
     },
     {
      "title": "Spain\u2019s election opens door to rebuilding relations with Israel",
@@ -290,35 +306,19 @@
      "image": ""
     },
     {
+     "title": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dqSVBmOFhhc1BmZXZEV3ZQakpYblVRMmh1THFqWk5wd1NpcXQza1FWby1OMjgwN3ZIUW03S09uUHlqN0kzdGJEU19tNkNKRTlwQ3ZiMVhqQTI0RTZHTDZpZjFodUZ0YmN2TkR0UDhTbUNPT2tjNFYzeXVxZGc3bDhSUWpxS2tkYkZtVFNEaXRxM3ZuUU5ZTnc4Um9sRmRsSnRXRFZGUk1jN2NLTkMw?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-01T02:30:00+00:00",
+     "summary": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5",
      "source": "The Guardian",
      "published": "2026-12-01T02:30:00+00:00",
      "summary": "Ulf Kristersson re-elected as Swedish prime minister despite losing election&nbsp;&nbsp;The Guardian",
-     "image": ""
-    },
-    {
-     "title": "Runoff election day is tomorrow: what Craighead County voters need to know",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczdJWElFYW1EelV0aG94MDJHSWdERTVwVnpaazFvcERyTXg0Q1RNNDJxTTZvMGU5LTZfeE9TcEh1TFVpNWtsenpuNHV6R2xxdExKZmpDY2U4Mzg0ZDJ3VlhTSkV1LVhJN1JVbjJVclN4UndsSDJRcXhSaFVoWVA2VDdlZnhLVHlvNlZFRkFuaFk1Z2diQ3VFcXRYUklTMFBhZExDMzhfc9IBuwFBVV95cUxPQjNLaGd3b3NCaW84ay11Z2YtV1V5czFwRWF2VEwzY3dzQTRFWlAyVE55OFBvbHFDSU1sLVlfUzdBQWxLYkQxUDlwc0t6YTUtT2xRUDdtd21hYWdmRHpKZTM3TmprZ2NtUWRESEJCRnBpQVZxOGxlQ3BhUDdwV28tZmk1aDR5NkllTEYybjIzMFBpNk5YOTBPYVNsTTNQeVJnTFhZclNPbVNVb3podWRGczVhQ3AxbXBoUGVN?oc=5",
-     "source": "K8 News | Jonesboro, Arkansas",
-     "published": "2026-12-01T02:21:00+00:00",
-     "summary": "Runoff election day is tomorrow: what Craighead County voters need to know&nbsp;&nbsp;K8 News | Jonesboro, Arkansas",
-     "image": ""
-    },
-    {
-     "title": "Albanese distances himself from Victorian Labor and says election disaster a \u2018referendum\u2019 on state government",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:55:08+00:00",
-     "summary": "Last federal election showed Victorian government \u2018was not a positive for us\u2019, says prime minister in first detailed comments since Victorian electionGet our daily political email,",
-     "image": "https://i.guim.co.uk/img/media/e7e96a7462528093520ea22ddbf68fc9c33dc20f/154_0_6185_4948/master/6185.jpg?width=140&quality=85&auto=format&fit=max&s=826e0f481347f9b15d45e7692e43dd8c"
-    },
-    {
-     "title": "Final election results show Motts wins Antioch Council race by 38 votes",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUpnZm1pSFFtZ3B0RnJpV1ZPc1FqMm5fQ3lmN1QyU2xtak9Fejk0cWFiMEVBNk5JV1F4bGppcmxUODFIVXk0OVJpTFd4YW1DbW81Rk1LTnljUjNaWVBXMy1jYVBlM2pBa0h2RFBCZm5oclVwaXFSMms0bDFEaDJKQ1RvbUdnenFWbHhybVVVU0dwdUpBWC1fa1JLYzFhOVdud3BoSlRQWktDdw?oc=5",
-     "source": "Antioch Herald",
-     "published": "2026-12-01T01:31:35+00:00",
-     "summary": "Final election results show Motts wins Antioch Council race by 38 votes&nbsp;&nbsp;Antioch Herald",
      "image": ""
     }
    ]
