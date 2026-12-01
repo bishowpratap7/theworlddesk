@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-12-01T03:37:03.369957+00:00",
+ "generated_at": "2026-12-01T04:07:07.129713+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T03:37:03.369922+00:00",
+   "fetched_at": "2026-12-01T04:07:07.129695+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+     "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T03:47:08+00:00",
+     "summary": "Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.",
+     "image": ""
+    },
     {
      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
@@ -108,21 +116,21 @@
      "published": "2026-12-01T01:29:58+00:00",
      "summary": "WA government won\u2019t reveal its plan but experts say damaged trees \u2013 even those vandalised with a chainsaw \u2013 can survive if there\u2019s swift interventionGet our breaking news email, fr",
      "image": "https://i.guim.co.uk/img/media/09264238266ba8f27f3da1dfd3318eccfd8ec164/0_331_848_678/master/848.jpg?width=140&quality=85&auto=format&fit=max&s=3ba8e840cdfb4a8fd367088696b12a0b"
-    },
-    {
-     "title": "North Korea's Kim Jong Un heads to China for state visit",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T01:11:55+00:00",
-     "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T03:37:03.369932+00:00",
+   "fetched_at": "2026-12-01T04:07:07.129703+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+     "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T03:47:08+00:00",
+     "summary": "Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.",
+     "image": ""
+    },
     {
      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
@@ -204,25 +212,17 @@
      "image": ""
     },
     {
-     "title": "Russian Offensive Campaign Assessment, November 30, 2026",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQkl5VWlkU3l4NEJOazhKaGR2M0RfaEM4NXVwYkYyekZ5bEYyQWI5MFFyV2cwUVBNdVItSHl1SWUtRVBlMndCWThIeXQ2ZEZHd0t4T1dmWHI2OGVDRTdDQXBEOThYanRQWURycHVBLVN3U3pzVWQ0V3VERTBHSmFjWHdQd1p5cXgyNEY2WDJpUHFRaENrV0xpNmQzT0VuM1A1VkFGZDFudEVYbEYy?oc=5",
-     "source": "Institute for the Study of War",
-     "published": "2026-12-01T01:20:09+00:00",
-     "summary": "Russian Offensive Campaign Assessment, November 30, 2026&nbsp;&nbsp;Institute for the Study of War",
+     "title": "Russia has taken more than 38,000 children from Ukraine since start of full-scale war",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQzJic0hQVFZITGVwWWs1SFVXMFJMS1ZfVHN1YkpmVUs1bDU1TDdhNGdWOVRjRDEwNlZPU01iSzFad05Qa2pfVWlZc2l0NzhNbmpndFRwS2xQY0FadkpQSjI4S1lzeEt6TWFhZF9sdVV0elVHWkliXzVFcG9SdmswUFBTcHVBU09Sb01RWDRDdUR2ZXBqNFpPVHdPc3dSelYwdW5nN245RVJvSDZFblVhcUh1YkVFSjlTTk1qSE4wTDRtZEQ1OWFzWUNqVkRKdEV1UzJB0gHYAUFVX3lxTE9aMUZlT3VQWWFGeTlnQjQybjg0a2VRdEpLSkgxcXFrUWtjNk5JUkt1QVJVX0lCcEFQc09Cdm1DY2ROeFZRdGZMV015TmRiVkJjd1dIMnNuVUhwQVlqU1lIRm5remVEaEFyNWNQcHFFRGhCRzk1WklNQTQ0UlBvem1Yb3NERnFoSG1ZVHM1SVExR0ZLdUtCSzJmd0syX2IweFpueENFcUk1NWhtT1RoWm9ybjVsZUJLZGtmcl9mN1VLNThrb1pIMUx0S1RkbjdPZmFWdmExMXF3Sw?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-12-01T01:28:00+00:00",
+     "summary": "Russia has taken more than 38,000 children from Ukraine since start of full-scale war&nbsp;&nbsp;Ukrinform",
      "image": ""
-    },
-    {
-     "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-     "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T00:40:19+00:00",
-     "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T03:37:03.369934+00:00",
+   "fetched_at": "2026-12-01T04:07:07.129706+00:00",
    "stale": false,
    "items": [
     {
@@ -266,11 +266,19 @@
      "image": ""
     },
     {
-     "title": "China hosts Taiwan opposition after election setback",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYTNlTU41d1BEWDlpZE9KY1o5OVhxRWpuZ0haQmNOY25SVVdLcEFPbUdBb2h5MkozSXlRUTB3UVVxcGFzdURfUjVrMkI3U0FiU0RoSnBNR21HQkpqR3l1UEZXZEJld3VSVWxxVjl1MGE0ZFFZTVpQcklnV1JTRUtCYkMzNDFENFZ6aXJIY2UzUkJQU1oxSGF4VlByRTJLMC1BVEd2M3F6eTM?oc=5",
-     "source": "The Japan Times",
-     "published": "2026-12-01T02:29:00+00:00",
-     "summary": "China hosts Taiwan opposition after election setback&nbsp;&nbsp;The Japan Times",
+     "title": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dqSVBmOFhhc1BmZXZEV3ZQakpYblVRMmh1THFqWk5wd1NpcXQza1FWby1OMjgwN3ZIUW03S09uUHlqN0kzdGJEU19tNkNKRTlwQ3ZiMVhqQTI0RTZHTDZpZjFodUZ0YmN2TkR0UDhTbUNPT2tjNFYzeXVxZGc3bDhSUWpxS2tkYkZtVFNEaXRxM3ZuUU5ZTnc4Um9sRmRsSnRXRFZGUk1jN2NLTkMw?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-01T02:30:00+00:00",
+     "summary": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-01T02:30:00+00:00",
+     "summary": "Ulf Kristersson re-elected as Swedish prime minister despite losing election&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -311,14 +319,6 @@
      "source": "France 24",
      "published": "2026-12-01T01:02:45+00:00",
      "summary": "Macron tells Trump 'not to interfere' in French presidential election&nbsp;&nbsp;France 24",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s Election Results: Film Industry Fears Threat from Far Right Vox",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHlkUTlvTmh3LXlXLV9scTl5RnEzYVNwSWFzUG94UnlRVnh2Q0E0SnFWNjhaVVFaQk5RUkI1NENFSTBXMFRsLVkxX25uX1FvazlyMWRkU0FGM0JKQjBRNGtxM1RvOUFuWEZkTUlqVW5jZDA3djhXYVU0RHdwNnU4LWdTT2k3S2NfUVllM1VhV1BlSFlSZHFCQjdwYW9LYl9H?oc=5",
-     "source": "Variety",
-     "published": "2026-12-01T00:53:00+00:00",
-     "summary": "Spain\u2019s Election Results: Film Industry Fears Threat from Far Right Vox&nbsp;&nbsp;Variety",
      "image": ""
     }
    ]
