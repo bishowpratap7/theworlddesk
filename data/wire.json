@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T18:39:33.454305+00:00",
+ "generated_at": "2026-12-01T18:39:47.436994+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T18:39:33.454275+00:00",
+   "fetched_at": "2026-12-01T18:39:47.436956+00:00",
    "stale": false,
    "items": [
     {
@@ -120,9 +120,17 @@
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T18:39:33.454290+00:00",
+   "fetched_at": "2026-12-01T18:39:47.436969+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Trump envoys will brief US senators on Ukraine war talks",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmZE9KYmhGZWJIdlVPR3A4VlhISzRDLUp5S2wwYktURDhGWkF4V0N3UkdoOXlZYk96NGYtZ3hadjVTczhVYlJRWjY2X243R1NzNTZ4enJYSTg5OXFSMmVVbjdUSHpJYkRKTWtKRA?oc=5",
+     "source": "Mezha.net",
+     "published": "2026-12-01T18:38:24+00:00",
+     "summary": "Trump envoys will brief US senators on Ukraine war talks&nbsp;&nbsp;Mezha.net",
+     "image": ""
+    },
     {
      "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
      "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
@@ -210,19 +218,11 @@
      "published": "2026-12-01T17:59:08+00:00",
      "summary": "Carjacking and burglary allegations follow police warnings against imitating the game\u2019s criminal mayhemA Thanksgiving morning crime spree in Washington DC involving a carjacking an",
      "image": "https://i.guim.co.uk/img/media/989daab88bf7d3153cd4591d8b5ee03939fa26e6/1086_0_5517_4413/master/5517.jpg?width=140&quality=85&auto=format&fit=max&s=675876698ee0537a7a7bbcec9a1488ea"
-    },
-    {
-     "title": "Iran prepares for regional economic summit as it defies US siege",
-     "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:54:55+00:00",
-     "summary": "Tehran&#039;s top diplomat says holding summit despite pressure shows neighbours consider Iran to be a major partner.",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T18:39:33.454294+00:00",
+   "fetched_at": "2026-12-01T18:39:47.436973+00:00",
    "stale": false,
    "items": [
     {
@@ -324,7 +324,7 @@
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-01T18:39:33.454296+00:00",
+   "fetched_at": "2026-12-01T18:39:47.436975+00:00",
    "stale": false,
    "items": [
     {
