@@ -1,15 +1,39 @@
 {
- "generated_at": "2026-12-01T15:09:07.046015+00:00",
+ "generated_at": "2026-12-01T15:39:10.552483+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T15:09:07.045983+00:00",
+   "fetched_at": "2026-12-01T15:39:10.552452+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Qatar says it\u2019s trying to revive US-Iran talks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T15:27:17+00:00",
+     "summary": "Qatar\u2019s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.",
+     "image": ""
+    },
+    {
+     "title": "California weather: people urged to take storm \u2018very seriously\u2019 as dangerous flooding expected \u2013 live updates",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T15:23:10+00:00",
+     "summary": "Storm set to batter LA region and bring heavy rain and significant flooding to southern CaliforniaPowerful storm threatens \u2018significant flooding\u2019 across southern CaliforniaThe Los ",
+     "image": "https://i.guim.co.uk/img/media/39af505211072dab3bd03577005efde49c7d7211/0_0_3528_2824/master/3528.jpg?width=140&quality=85&auto=format&fit=max&s=432a496acc92d2dfeea6be6642ac6b4e"
+    },
+    {
+     "title": "Nvidia\u2019s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin \u2013 US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T15:22:59+00:00",
+     "summary": "Boss of chipmaker releases prepared remarks as he arrives for closed-door sessions with House committees todayJensen Huang questioned over affair with alleged Chinese spySign up fo",
+     "image": "https://i.guim.co.uk/img/media/22832db98fad547c6691265bd85c7d844a538a6f/0_358_2992_2394/master/2992.jpg?width=140&quality=85&auto=format&fit=max&s=12d0419599fee959e92074f5b9fa5cb2"
+    },
     {
      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-01T15:03:24+00:00",
+     "published": "2026-12-01T15:22:43+00:00",
      "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg"
     },
@@ -17,20 +41,52 @@
      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, UK PM says \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T14:52:43+00:00",
+     "published": "2026-12-01T15:21:59+00:00",
      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian citiesUK ambassador\u2019s Kyiv residence damaged amid Russian strikesRutte claims that Russia is \u201cnot doing well\u201d in i",
      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b"
+    },
+    {
+     "title": "Nvidia's Huang appears for questioning at US Congress",
+     "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+     "source": "France 24",
+     "published": "2026-12-01T15:17:44+00:00",
+     "summary": "Nvidia's reinstated CEO Jensen Huang came to Capitol Hill on Tuesday for back-to-back appearances as lawmakers probe the potential national security risks of his affair with a susp",
+     "image": "https://s.france24.com/media/display/2fa729d6-ed98-11f1-90f3-f3f429403790/w:1024/p:16x9/EN-20261201-150209-150553-CS.jpg"
+    },
+    {
+     "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+     "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T15:17:25+00:00",
+     "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+     "title": "Torture claims rock Ukraine as officer who staged \u2018crucifixion\u2019 returns",
+     "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T15:16:02+00:00",
+     "summary": "The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail.",
+     "image": ""
+    },
+    {
+     "title": "Jeremy Dutcher: The multi-award-winning Indigenous artist reshaping Canada's musical story",
+     "url": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
+     "source": "France 24",
+     "published": "2026-12-01T15:12:05+00:00",
+     "summary": "The only artist ever to win Canada's prestigious Polaris Music Prize twice, Jeremy Dutcher is a classically trained tenor, composer and activist using music to revitalise his endan",
+     "image": "https://s.france24.com/media/display/07da2924-ed7c-11f1-a353-1991d4929b54/w:1024/p:16x9/capture-62d0ed3f.jpg"
     },
     {
      "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
      "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
      "source": "The Guardian",
-     "published": "2026-12-01T14:52:39+00:00",
+     "published": "2026-12-01T15:10:27+00:00",
      "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the chance to t",
      "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
     },
     {
-     "title": "Israeli settler attacks on churches in the occupied West Bank: What we know",
+     "title": "Israeli settler attacks on churches in the West Bank: What we know",
      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-01T14:52:25+00:00",
@@ -54,97 +110,89 @@
      "image": "https://i.guim.co.uk/img/media/01fd48f33a152e84b40a91a04e884ef591e0cf0b/43_0_1438_1150/master/1438.jpg?width=140&quality=85&auto=format&fit=max&s=360e2ba18f930b6d66f0d7079eec66b2"
     },
     {
-     "title": "California weather: people urged to take storm \u2018very seriously\u2019 as dangerous flooding expected \u2013 live updates",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:44:05+00:00",
-     "summary": "Storm set to batter LA region and bring heavy rain and significant flooding to southern CaliforniaPowerful storm threatens \u2018significant flooding\u2019 across southern CaliforniaThe Los ",
-     "image": "https://i.guim.co.uk/img/media/39af505211072dab3bd03577005efde49c7d7211/0_0_3528_2824/master/3528.jpg?width=140&quality=85&auto=format&fit=max&s=432a496acc92d2dfeea6be6642ac6b4e"
-    },
-    {
      "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
      "url": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
      "source": "The Guardian",
      "published": "2026-12-01T14:43:50+00:00",
-     "summary": "To mark the government\u2019s decision to scrap KS2 tests for 10 and 11-year-olds, we\u2019ve put our own together for youNews that the government is scrapping compulsory spelling and gramma",
+     "summary": "To mark the government\u2019s decision to scrap KS2 tests for 10- and 11-year-olds, we\u2019ve put our own together for youNews that the government is scrapping compulsory spelling and gramm",
      "image": "https://i.guim.co.uk/img/media/dfde271102688861056e344e4ba6cb6e097d17b4/604_0_4242_3393/master/4242.jpg?width=140&quality=85&auto=format&fit=max&s=c780d5fa5b7d30dcb5b826d718e1d533"
-    },
-    {
-     "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel\u2019s crimes in Gaza",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:39:05+00:00",
-     "summary": "Rights group Dawn also argues that Trump administration\u2019s sanctions against ICC was a \u2018campaign to dismantle\u2019 courtA US-based rights group has called on the international criminal ",
-     "image": "https://i.guim.co.uk/img/media/fe3a2ea5e0278fd1a376f72c84d0963017aa282a/473_0_4708_3769/master/4708.jpg?width=140&quality=85&auto=format&fit=max&s=d60a7b88555bf32859446a28c3534cf7"
-    },
-    {
-     "title": "Nvidia\u2019s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin \u2013 US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:34:49+00:00",
-     "summary": "Boss of chipmaker releases prepared remarks as he arrives for closed-door sessions with House committees todaySign up for the Breaking News US emailAs Chuck Schumer and Chris Van H",
-     "image": "https://i.guim.co.uk/img/media/22832db98fad547c6691265bd85c7d844a538a6f/0_358_2992_2394/master/2992.jpg?width=140&quality=85&auto=format&fit=max&s=12d0419599fee959e92074f5b9fa5cb2"
-    },
-    {
-     "title": "Toxic cocktail: Scientists warn of microplastics and chemicals shed by car tyres",
-     "url": "https://www.france24.com/en/tv-shows/down-to-earth/20261201-toxic-cocktail-scientists-warn-of-microplastics-and-chemicals-shed-by-car-tyres",
-     "source": "France 24",
-     "published": "2026-12-01T14:28:34+00:00",
-     "summary": "Decades after they were dumped into the Mediterranean Sea, old tyres continue to litter the environment. A French NGO has made it its mission to collect them, using minimal equipme",
-     "image": "https://s.france24.com/media/display/916a3548-ed7d-11f1-9b74-2196f73d5710/w:1024/p:16x9/EN-NW-PKG-F24-DOWN-TO-EARTH-TYRE-POLLUTION-DEKIMPE-Valerie-Video-Mixdown-1.jpg"
-    },
-    {
-     "title": "Two women race for top UN job: What\u2019s their track record on women\u2019s rights?",
-     "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T14:27:46+00:00",
-     "summary": "Both are trailblazers, but questions remain over whether they can speak with integrity about women\u2019s rights.",
-     "image": ""
-    },
-    {
-     "title": "Feij\u00f3o omits mention of Vox as he vows to govern for all Spaniards",
-     "url": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:26:36+00:00",
-     "summary": "People\u2019s party leader makes no reference to potential coalition partners in speech while promising to end \u2018lies and incompetence\u2019Alberto N\u00fa\u00f1ez Feij\u00f3o, whose conservative People\u2019s p",
-     "image": "https://i.guim.co.uk/img/media/f72b6a681eb65f93afa1a8e5c1ff58bcb4b8d115/216_0_1400_1120/master/1400.jpg?width=140&quality=85&auto=format&fit=max&s=13af03920a74aabfd343c7ffa5c77033"
-    },
-    {
-     "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-     "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T14:24:05+00:00",
-     "summary": "Gadi Eiskenkot has until December 6 to secure a parliamentary majority and form a new government.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T15:09:07.045999+00:00",
+   "fetched_at": "2026-12-01T15:39:10.552467+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Qatar says it\u2019s trying to revive US-Iran talks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T15:27:17+00:00",
+     "summary": "Qatar\u2019s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.",
+     "image": ""
+    },
     {
      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, UK PM says \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T14:52:43+00:00",
+     "published": "2026-12-01T15:21:59+00:00",
      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian citiesUK ambassador\u2019s Kyiv residence damaged amid Russian strikesRutte claims that Russia is \u201cnot doing well\u201d in i",
      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b"
+    },
+    {
+     "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+     "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T15:17:25+00:00",
+     "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+     "title": "Torture claims rock Ukraine as officer who staged \u2018crucifixion\u2019 returns",
+     "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T15:16:02+00:00",
+     "summary": "The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail.",
+     "image": ""
+    },
+    {
+     "title": "Jeremy Dutcher: The multi-award-winning Indigenous artist reshaping Canada's musical story",
+     "url": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
+     "source": "France 24",
+     "published": "2026-12-01T15:12:05+00:00",
+     "summary": "The only artist ever to win Canada's prestigious Polaris Music Prize twice, Jeremy Dutcher is a classically trained tenor, composer and activist using music to revitalise his endan",
+     "image": "https://s.france24.com/media/display/07da2924-ed7c-11f1-a353-1991d4929b54/w:1024/p:16x9/capture-62d0ed3f.jpg"
     },
     {
      "title": "Nandy \u2018extremely sceptical\u2019 there is public interest justification for Huw Edwards documentary \u2013 UK politics live",
      "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
      "source": "The Guardian",
-     "published": "2026-12-01T14:52:39+00:00",
+     "published": "2026-12-01T15:10:27+00:00",
      "summary": "Channel 4 responds to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the chance to t",
      "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
     },
     {
-     "title": "Israeli settler attacks on churches in the occupied West Bank: What we know",
+     "title": "Russian fatalities in Ukraine hit staggering new monthly high with 68,000 soldiers reported dead",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcXh2aU53cHpGc2xFeWU1T1hGRlYwaUtYc3NWYjlEREZldjJFRUVvX3VDMmpzRGhMV2pPMFgycG9na3lHcndaVkJoRWFLMlF4MmdSU0JHa19oN1JsNFI2dm51Q21qS3Jfb2lrQzRReVUzaVBTN0ppM3liVWljTExobS1KRUVocHg4RTFSMTBKMWpaZlVkUF9iOTh6TGN3VjBMYW9hYm1lbXNTeEMybTBxemNHLUdiSnRZV2NJamQ2TXB3QQ?oc=5",
+     "source": "The Independent",
+     "published": "2026-12-01T15:08:00+00:00",
+     "summary": "Russian fatalities in Ukraine hit staggering new monthly high with 68,000 soldiers reported dead&nbsp;&nbsp;The Independent",
+     "image": ""
+    },
+    {
+     "title": "Israeli settler attacks on churches in the West Bank: What we know",
      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-01T14:52:25+00:00",
      "summary": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
+     "image": ""
+    },
+    {
+     "title": "Ukraine\u2019s Defense Minister, Commander-in-Chief discuss steps toward just end to war with top U.S. General",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdGExUGZiN3hoRTloMlVWWWNpcUNhTWdvcnREMmlzaEpRekxfNTN6VWpRb2VBeDdDeXl6TWpPWFdqUGZOVkVTU2JVLVNXWk5IRmpHRFotWm1qeHlxVGlOc0tPdEtzRzE5d0FMMlNSR0taVXpOMjdFMTBlNVBEamRuczJqalJnNVQ1SVZya2JpUzQ0Tlhkd0dNNlBKOTZwVnYxVHZrRWRMS1BrTTFhd3hTXzlrLUw2R2tyXzJTeE9IdkFac1FzcWtOQUlzRnk3WW5NS0EtdlZqODk3Ty1wVjU3RVpCaWNIcTVaX3fSAe8BQVVfeXFMUE1MR192YnZGbTRNRjlseTZFZ3VkX0MxaHROLUpzdVJEV01ILWU1cTdMbXRWdy05UHMyZU9nd0JPRXFZV2MyWU1vTWoyV0VRZXQ1Z1NmZzdpOFpmYTBoWkpmOGd0dHJiSnZMaktSYlJoamhfMldwLVlkUW1kUFBEM3RPb1RaQXh5eV9NUnlSaWtEX05vQkhuSVNzQzd6Y3JiVzVObUJXa0twU3JHMEdqTFhqb0d0a3BzU25QZlIwR09NNVVJX3V2Y3VVV2E2YnA3WUM3R2NrN2M3LTdZREtydlQxaWt4RzlRakY0U01qeG8?oc=5",
+     "source": "Ukrinform",
+     "published": "2026-12-01T14:41:00+00:00",
+     "summary": "Ukraine\u2019s Defense Minister, Commander-in-Chief discuss steps toward just end to war with top U.S. General&nbsp;&nbsp;Ukrinform",
      "image": ""
     },
     {
@@ -170,61 +218,53 @@
      "published": "2026-12-01T14:22:00+00:00",
      "summary": "Brainwashed? I spoke to Russians to find out what they think about Moscow\u2019s patriotic campaign&nbsp;&nbsp;The Conversation",
      "image": ""
-    },
-    {
-     "title": "Melania Trump Was Played by Russia",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92QzBHRlAyTWtjTFVvVHZ5TVFNWnktUDJPYnMtZzBGRnBranBZWTlBTUljMl9PRTgyU0NianExcVdpSGxSMW9NdE9XQ1hJWWlTQzNCTW90b3R2NVFVbm1PWTNiRDdyS0VsQlF4Ynp4bU1MdWYyNjhhR0dQUVI?oc=5",
-     "source": "Foreign Policy",
-     "published": "2026-12-01T14:21:52+00:00",
-     "summary": "Melania Trump Was Played by Russia&nbsp;&nbsp;Foreign Policy",
-     "image": ""
-    },
-    {
-     "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank churches",
-     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:14:49+00:00",
-     "summary": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrumIsraeli militants have attacked two Palestinian churches",
-     "image": "https://i.guim.co.uk/img/media/308dd92913a57eaaf3de60166dd5050f44bbe1b0/1285_0_6491_5193/master/6491.jpg?width=140&quality=85&auto=format&fit=max&s=23a7ea0468e512f38f540280106a11be"
-    },
-    {
-     "title": "On the ground and from Paris: 20 years of FRANCE 24 reporting on Iran",
-     "url": "https://www.france24.com/en/asia-pacific/20261201-on-the-ground-and-from-paris-20-years-france-24-reporting-iran",
-     "source": "\u00a9 FRANCE 24",
-     "published": "2026-12-01T14:14:36+00:00",
-     "summary": "Covering Iran is a challenge for international news organisations tackling security constraints, internet blackouts and access problems. Despite the difficulties, FRANCE 24 teams h",
-     "image": "https://s.france24.com/media/display/521c8d72-ecd4-11f1-8b3d-f3f429403790/w:1024/p:16x9/main-iran-20-ans-France-24.jpg"
-    },
-    {
-     "title": "Israel's Eisenkot agrees coalition deal in key step to ousting Netanyahu",
-     "url": "https://www.france24.com/en/video/20261201-israel-s-eisenkot-agrees-coalition-deal-in-key-step-to-ousting-netanyahu",
-     "source": "France 24",
-     "published": "2026-12-01T14:07:39+00:00",
-     "summary": "Israel's Gadi Eisenkot moved closer on Tuesday \u200bto ousting Prime Minister Benjamin Netanyahu after reaching a deal with a key partner in a potential minority government, though he ",
-     "image": "https://s.france24.com/media/display/15320552-ed8f-11f1-a203-1991d4929b54/w:1024/p:16x9/EN-20261201-133117-133537-CS.jpg"
-    },
-    {
-     "title": "Victims of Rodrigo Duterte\u2019s drug war watch his ICC trial",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T13:59:18+00:00",
-     "summary": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court on crimes against humanity.",
-     "image": ""
-    },
-    {
-     "title": "Estonia closes its border with Russia over alleged sabotage",
-     "url": "https://www.france24.com/en/video/20261201-estonia-closes-its-border-with-russia-over-alleged-sabotage",
-     "source": "France 24",
-     "published": "2026-12-01T13:58:14+00:00",
-     "summary": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defense sector that the country's domestic intelligence service blamed on Russia, part of a",
-     "image": "https://s.france24.com/media/display/f8ec1e66-ed8c-11f1-baae-2196f73d5710/w:1024/p:16x9/EN-20261201-130334-130518-CS.jpg"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T15:09:07.046003+00:00",
+   "fetched_at": "2026-12-01T15:39:10.552471+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Israel's Eisenkot closer to ousting Netanyahu after striking coalition deals",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-01T15:28:24+00:00",
+     "summary": "Israel's Eisenkot closer to ousting Netanyahu after striking coalition deals&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
+    {
+     "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-01T15:22:43+00:00",
+     "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+     "title": "Why 2028 will be the AI election",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80cWNlaV9UTUlyN2ZibkVpZkkxOGtxbzY1NndfZG96NXg1b0dhanBrZlJCb2RNYjQtbFVIMTlDSGFxcEdqd29pVzZzeGI3NnBnM3ZtZEk4Qm1KX1JaNUxmZHpSVkxRb2FJT3hHXzRDR1hqSHM?oc=5",
+     "source": "Transformer | Substack",
+     "published": "2026-12-01T15:18:16+00:00",
+     "summary": "Why 2028 will be the AI election&nbsp;&nbsp;Transformer | Substack",
+     "image": ""
+    },
+    {
+     "title": "Nvidia's Huang appears for questioning at US Congress",
+     "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+     "source": "France 24",
+     "published": "2026-12-01T15:17:44+00:00",
+     "summary": "Nvidia's reinstated CEO Jensen Huang came to Capitol Hill on Tuesday for back-to-back appearances as lawmakers probe the potential national security risks of his affair with a susp",
+     "image": "https://s.france24.com/media/display/2fa729d6-ed98-11f1-90f3-f3f429403790/w:1024/p:16x9/EN-20261201-150209-150553-CS.jpg"
+    },
+    {
+     "title": "America Flexes Eurasia Policy Ahead Of G20",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkhReXRXSldCZFdoRHlJMFIzb09tQzNrRUxGRVotOURWczVkQ3JzaTlSdHFKU2l4SlNWclV1MUJZYTkyODk0eE50M1ZzV0lxc0lldFpXeXp2eHl3SmxhTk1RaklWZnhZWXYwZ0dzNEpmYmpKNldTUEY0ZFNDS1JRdUdydjF1TUg1RUpnck5mOTNZNGZ6WUpRU3ZB?oc=5",
+     "source": "Forbes",
+     "published": "2026-12-01T15:12:04+00:00",
+     "summary": "America Flexes Eurasia Policy Ahead Of G20&nbsp;&nbsp;Forbes",
+     "image": ""
+    },
     {
      "title": "Spain\u2019s election: A victory for the right or a defeat for the establishment?",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1IxV19MUjhPZWpROHAxek03R3lYSkJXM2ttM05qLTN1RDhVN2c2a0haZ241LVBqdGRIVzV2UkdqOFFoWnlRX09OMUFWZC1YTC1COHNZT2ctdGRyS2J2SmltbGZodi1Yb2hCSDE4S0FqbXdHQS1XaFNoR3FpdGhwaFZlbF9ZTTZnLWlCQWVyQ0JJenhFTmE0UmtQaVpHUmhKcWxMRlJZMFA?oc=5",
@@ -232,14 +272,6 @@
      "published": "2026-12-01T15:05:01+00:00",
      "summary": "Spain\u2019s election: A victory for the right or a defeat for the establishment?&nbsp;&nbsp;EPC, European Policy Centre",
      "image": ""
-    },
-    {
-     "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T15:03:24+00:00",
-     "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg"
     },
     {
      "title": "Schumer and Van Hollen face off in secret vote to become Senate Democratic leader",
@@ -266,6 +298,14 @@
      "image": ""
     },
     {
+     "title": "SCPC's 2027-28 Affordability Agenda",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MQ2Q4aEdiZEFTYjZHR29rVkxTYllub2h0RzRnMzRxSnVBOVV6T0owdVFoU1hYQUFCZ2Vfclhzek1GcUYzcVkydEJQUm5oTHJ4bkRsOXlfcTNTZ1A1Tm9ybFJUVEVwRnJvSTdFMkVqdk1SWWFoeEE?oc=5",
+     "source": "South Carolina Policy Council",
+     "published": "2026-12-01T14:48:45+00:00",
+     "summary": "SCPC's 2027-28 Affordability Agenda&nbsp;&nbsp;South Carolina Policy Council",
+     "image": ""
+    },
+    {
      "title": "Ecuador\u2019s local election results - November/December 2026",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFlZTzNVTDAzNXdMTlRxeUhsMGhTdEVKVmFHUnBCZXQ0dlZWZ2h3d2puVWM3aXdFZDRnOHV5MkJVRFRRdjZoeVRRNzFJT0dSUUtWY1NVVHlLZkh1Vi1tYndvMlBEWW1WT0NDOTdGWEFSN3NjU3hTbWhfMDhjN01BTA?oc=5",
      "source": "Latin America Risk Report",
@@ -279,46 +319,6 @@
      "source": "Hot Springs Village Voice",
      "published": "2026-12-01T14:45:00+00:00",
      "summary": "POA board approves 2027 budget; sets election calendar&nbsp;&nbsp;Hot Springs Village Voice",
-     "image": ""
-    },
-    {
-     "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
-     "url": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
-     "source": "The Guardian",
-     "published": "2026-12-01T14:43:50+00:00",
-     "summary": "To mark the government\u2019s decision to scrap KS2 tests for 10 and 11-year-olds, we\u2019ve put our own together for youNews that the government is scrapping compulsory spelling and gramma",
-     "image": "https://i.guim.co.uk/img/media/dfde271102688861056e344e4ba6cb6e097d17b4/604_0_4242_3393/master/4242.jpg?width=140&quality=85&auto=format&fit=max&s=c780d5fa5b7d30dcb5b826d718e1d533"
-    },
-    {
-     "title": "Wyoming Farm Bureau Federation sets policy for coming year, elects leaders",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS18xMU5CZWhIRC1Mb2dvYVpuUUFPbUlCMGl1eFgxYjVDdHFxeFZKTFh1TC1fY1U3ZkxtLV9XZnN4ZWlJaWlzcllqNzFDNUxxbjJZVU1ZRjVHSE5sV0dFeTl0cERYNGk4dTJ4aGNheHZ5VHhSbklKZjVGOGtTTXUtQXhSa2Y3Z3d4OUtFLWpiV2tMSnoxaUZ5WXpuLVdQVF9fSEVGWTdWZVYySnc5?oc=5",
-     "source": "The Fence Post",
-     "published": "2026-12-01T14:37:22+00:00",
-     "summary": "Wyoming Farm Bureau Federation sets policy for coming year, elects leaders&nbsp;&nbsp;The Fence Post",
-     "image": ""
-    },
-    {
-     "title": "Water policy made easy",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGlHWXlOOHRjdGs2amFha3dnMy1ieFpyMFVhcHI5V3FMaW1hS2RWdTlGMVdmR2VjRm5zM0w1Z3hqTkNLT0lhS2EtcEhxVDdSN0FJWkxhQ2tkenFjczFrdF9TYnNiTHFndmZOUndkekFqdk5sLXIwclJHX1AxcE5WX0NB?oc=5",
-     "source": "Beef Magazine",
-     "published": "2026-12-01T14:30:32+00:00",
-     "summary": "Water policy made easy&nbsp;&nbsp;Beef Magazine",
-     "image": ""
-    },
-    {
-     "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-     "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T14:24:05+00:00",
-     "summary": "Gadi Eiskenkot has until December 6 to secure a parliamentary majority and form a new government.",
-     "image": ""
-    },
-    {
-     "title": "Former senior WH AI policy advisor on Jensen Huang: Everyone is innocent until proven guilty",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVnJvb2FfMHV6UktFTE9zSTJ4bFBlVVZLVVRTT3JSMzF3R21VZXlZUkNkSnk4RXhnbnZqSzlPcTkxMWJpNmp5dVFaWUUtTG1ENW5CVzNteTQ1c2taclpsZnBOM0FIMjZBdXZWU1F0b1V5SFZFYktWYW1MZUZfNVBHdmdPeGpMWHZyd2VzNVlPalBJd3Q0RVRCdG0xdS1tc041SlhtRjJmM3g3eTNXQ29GSVI0dk4xU0h3Rm9uRHFObEZDOXBOMHhMRjIzZmt6Zmc?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-01T14:18:12+00:00",
-     "summary": "Former senior WH AI policy advisor on Jensen Huang: Everyone is innocent until proven guilty&nbsp;&nbsp;CNBC",
      "image": ""
     }
    ]
