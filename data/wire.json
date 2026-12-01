@@ -1,10 +1,34 @@
 {
- "generated_at": "2026-12-01T04:07:07.129713+00:00",
+ "generated_at": "2026-12-01T04:37:11.409282+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T04:07:07.129695+00:00",
+   "fetched_at": "2026-12-01T04:37:11.409262+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+     "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+     "source": "The Guardian",
+     "published": "2026-12-01T04:22:29+00:00",
+     "summary": "\u2018Stop the Chop\u2019 protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 treesProtesters have mobilised in central Adelaide to oppose",
+     "image": "https://i.guim.co.uk/img/media/405e9375bd1dde0b92787afc8633159f2f6aa116/113_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=9f9f605a87722f63995dcf70176fadd7"
+    },
+    {
+     "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:02:53+00:00",
+     "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+     "image": ""
+    },
+    {
+     "title": "Canada says some websites may go offline after \u2018AI-enabled\u2019 cyberattacks",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T04:01:01+00:00",
+     "summary": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says",
+     "image": ""
+    },
     {
      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
@@ -30,11 +54,11 @@
      "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
     },
     {
-     "title": "Live: Zelensky meets US forces chief in Europe, warns of new Russian strikes",
+     "title": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
      "source": "\u00a9 Evgeniy Maloletka, AP",
      "published": "2026-12-01T03:15:25+00:00",
-     "summary": "Ukrainian President Volodymyr Zelensky met Monday in Kyiv with the commander of US armed forces in Europe, General Alexus Grynkewich, warning of possible new Russian strikes in the",
+     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia.Zelensky",
      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg"
     },
     {
@@ -44,6 +68,14 @@
      "published": "2026-12-01T03:03:56+00:00",
      "summary": "This live blog is now closed.Sign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children adopted from foster care and military children later today, the",
      "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=ce12e518a8cfd25e946522c02fca1fbd"
+    },
+    {
+     "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+     "source": "The Guardian",
+     "published": "2026-12-01T02:48:04+00:00",
+     "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing governmentVictorian election results: live votes tracker, map and seat countsGet our d",
+     "image": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=140&quality=85&auto=format&fit=max&s=86b7a44c8eb2dc467f2411c2c166eb49"
     },
     {
      "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
@@ -84,43 +116,11 @@
      "published": "2026-12-01T02:05:08+00:00",
      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
-    },
-    {
-     "title": "French athletes face charges for trespassing on Chilean geoglyph site",
-     "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T02:01:25+00:00",
-     "summary": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph.",
-     "image": ""
-    },
-    {
-     "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:56:47+00:00",
-     "summary": "Sean Higgins admits he was impaired by alcohol and driving recklessly and faces 20 years over 2024 New Jersey crash The driver charged with killing hockey player Johnny Gaudreau an",
-     "image": "https://i.guim.co.uk/img/media/b406fb24d0d3dbcee73c8c7893c0781e26e20272/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d0ad3f185e2a0c31802e9d21f85d5ffa"
-    },
-    {
-     "title": "Albanese distances himself from Victorian Labor and says election disaster a \u2018referendum\u2019 on state government",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:55:08+00:00",
-     "summary": "Last federal election showed Victorian government \u2018was not a positive for us\u2019, says prime minister in first detailed comments since Victorian electionGet our daily political email,",
-     "image": "https://i.guim.co.uk/img/media/e7e96a7462528093520ea22ddbf68fc9c33dc20f/154_0_6185_4948/master/6185.jpg?width=140&quality=85&auto=format&fit=max&s=826e0f481347f9b15d45e7692e43dd8c"
-    },
-    {
-     "title": "Race to save chainsawed King Jarrah south of Perth could involve transplanting sapwood from another tree",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:29:58+00:00",
-     "summary": "WA government won\u2019t reveal its plan but experts say damaged trees \u2013 even those vandalised with a chainsaw \u2013 can survive if there\u2019s swift interventionGet our breaking news email, fr",
-     "image": "https://i.guim.co.uk/img/media/09264238266ba8f27f3da1dfd3318eccfd8ec164/0_331_848_678/master/848.jpg?width=140&quality=85&auto=format&fit=max&s=3ba8e840cdfb4a8fd367088696b12a0b"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T04:07:07.129703+00:00",
+   "fetched_at": "2026-12-01T04:37:11.409272+00:00",
    "stale": false,
    "items": [
     {
@@ -140,11 +140,11 @@
      "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
     },
     {
-     "title": "Live: Zelensky meets US forces chief in Europe, warns of new Russian strikes",
+     "title": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
      "source": "\u00a9 Evgeniy Maloletka, AP",
      "published": "2026-12-01T03:15:25+00:00",
-     "summary": "Ukrainian President Volodymyr Zelensky met Monday in Kyiv with the commander of US armed forces in Europe, General Alexus Grynkewich, warning of possible new Russian strikes in the",
+     "summary": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia.Zelensky",
      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg"
     },
     {
@@ -196,19 +196,19 @@
      "image": ""
     },
     {
+     "title": "ANC: Family seeks repatriation of Flipino who died in Russia-Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUljMGs4aGpxVWZVZ1Y4VkVGWElVRlRWUG5IaVZ4Rk1Zb3B6OTVxWEVaQ3JzQzd4ZkNEYm1UU255bC1sbEJrNVpPc21kRGtWaWFtcjVxSk1LcV9kT3ZoOWxudDU5akJlWGNoU2s1akZOa3BwLVdVX1VjM0VST1FJM3RFUzRMQVZxelYzWXp4NlRoLU81Tk9PdGtPQ3FrenNYWU52V20yWjFkWFZ6aFd3Q0ZJZG1qc0pZUmc?oc=5",
+     "source": "ABS-CBN",
+     "published": "2026-12-01T02:16:05+00:00",
+     "summary": "ANC: Family seeks repatriation of Flipino who died in Russia-Ukraine war&nbsp;&nbsp;ABS-CBN",
+     "image": ""
+    },
+    {
      "title": "First Palestinian to face death penalty under new law",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-01T02:09:22+00:00",
      "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-     "image": ""
-    },
-    {
-     "title": "Ukraine war briefing: Russia seizing displaced Ukrainians\u2019 homes in \u2018mass confiscation\u2019, UN warns",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakRKZXpoT0UwOTZsM0lJTElxTWhxOGJfQlhiVWhjVzZpd296ZzQ5QXI4ckR2dUoyVHJZc3EtOUlTXzR3cjJldXlvcmF6aERzbUc3UDFlZnVhQkhPUnRyMk5ZQ1NyNGNuVzJoUEJHMmhsZ0xrYWRiWWFyWUg3M1RPajNoZDRwX2Jlekt2ZTBCQXBPUUc0NjRiUnB6WG53b1BIMThLbmFNeldsckcwTUJjb18zU3Qwc1hDekJEWTdzZjI1WVZqd3NmbUltZ1JpMmxOTTBBNw?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:44:00+00:00",
-     "summary": "Ukraine war briefing: Russia seizing displaced Ukrainians\u2019 homes in \u2018mass confiscation\u2019, UN warns&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -222,15 +222,31 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T04:07:07.129706+00:00",
+   "fetched_at": "2026-12-01T04:37:11.409274+00:00",
    "stale": false,
    "items": [
     {
      "title": "Opinion | Spain\u2019s free market opportunity",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWm9kRlBEMzdyTE5vNnR1R0NDTnFsN3N1d21WaUxHbzNuMUVtc2hoY1FaR1RuYzhHdEdycHRfdFpKYVgxdFczcTZtTnVXekV6NkNaaVJzZU1SZEttc2dpUkRlaFVFYmVqT3l1dXRpRlJCUm1tdUs3YTkxb21JUm04WXptdV91WEdZdFdEVURubjd2M1VDM2x4bTlBODVoYTg?oc=5",
      "source": "The Washington Post",
-     "published": "2026-12-01T03:02:05+00:00",
+     "published": "2026-12-01T04:32:05+00:00",
      "summary": "Opinion | Spain\u2019s free market opportunity&nbsp;&nbsp;The Washington Post",
+     "image": ""
+    },
+    {
+     "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+     "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+     "source": "The Guardian",
+     "published": "2026-12-01T04:22:29+00:00",
+     "summary": "\u2018Stop the Chop\u2019 protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 treesProtesters have mobilised in central Adelaide to oppose",
+     "image": "https://i.guim.co.uk/img/media/405e9375bd1dde0b92787afc8633159f2f6aa116/113_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=9f9f605a87722f63995dcf70176fadd7"
+    },
+    {
+     "title": "Spain\u2019s election opens door to rebuilding relations with Israel",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfNE1NcG9uT2UzSnVraUpTcE9lTUdIMl9XQ0NHcFlZRUFUV2ZmT3Qtc0RPVGl2WlFWSWdSNTE3MzBxWTU2RnFoUFNaYmExYjhCZU5aOUh3UQ?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-12-01T03:54:22+00:00",
+     "summary": "Spain\u2019s election opens door to rebuilding relations with Israel&nbsp;&nbsp;The Jerusalem Post",
      "image": ""
     },
     {
@@ -258,19 +274,19 @@
      "image": ""
     },
     {
+     "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+     "source": "The Guardian",
+     "published": "2026-12-01T02:48:04+00:00",
+     "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing governmentVictorian election results: live votes tracker, map and seat countsGet our d",
+     "image": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=140&quality=85&auto=format&fit=max&s=86b7a44c8eb2dc467f2411c2c166eb49"
+    },
+    {
      "title": "San Diego County Registrar of Voters certifies 2026 Midterm Election results",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVmlMUVJfYWdHblZZNGMxcklJYU14QmFsWV9GRm5YVGVvcjRtMFlPOXRMbjRoS3ZBQmVZR19nZFRyUlpIQnUyUW9vdVhMRWcxVmFabjFLNGNYbEpHSzZXdlNHcTBDTkdXd1hCQkdoRGQ2aUJHbENKZzZYYnZnYW40X1poY21JRllGVXdTeHZuam1zVjBXcnoza3BZb3pCLWRpeG0zQ3daaXV1UkxISzRHOVc3Ylc5RHdVc0pDVXJEa3NrSVNKdG0yc2FHVy1XSEpoekJiMDJ6QWNxUDZjZDZNZ3Q4cjhjV1VJX01r?oc=5",
      "source": "cbs8.com",
      "published": "2026-12-01T02:35:00+00:00",
      "summary": "San Diego County Registrar of Voters certifies 2026 Midterm Election results&nbsp;&nbsp;cbs8.com",
-     "image": ""
-    },
-    {
-     "title": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dqSVBmOFhhc1BmZXZEV3ZQakpYblVRMmh1THFqWk5wd1NpcXQza1FWby1OMjgwN3ZIUW03S09uUHlqN0kzdGJEU19tNkNKRTlwQ3ZiMVhqQTI0RTZHTDZpZjFodUZ0YmN2TkR0UDhTbUNPT2tjNFYzeXVxZGc3bDhSUWpxS2tkYkZtVFNEaXRxM3ZuUU5ZTnc4Um9sRmRsSnRXRFZGUk1jN2NLTkMw?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-01T02:30:00+00:00",
-     "summary": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe&nbsp;&nbsp;The Guardian",
      "image": ""
     },
     {
@@ -303,22 +319,6 @@
      "source": "Antioch Herald",
      "published": "2026-12-01T01:31:35+00:00",
      "summary": "Final election results show Motts wins Antioch Council race by 38 votes&nbsp;&nbsp;Antioch Herald",
-     "image": ""
-    },
-    {
-     "title": "Race to save chainsawed King Jarrah south of Perth could involve transplanting sapwood from another tree",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
-     "source": "The Guardian",
-     "published": "2026-12-01T01:29:58+00:00",
-     "summary": "WA government won\u2019t reveal its plan but experts say damaged trees \u2013 even those vandalised with a chainsaw \u2013 can survive if there\u2019s swift interventionGet our breaking news email, fr",
-     "image": "https://i.guim.co.uk/img/media/09264238266ba8f27f3da1dfd3318eccfd8ec164/0_331_848_678/master/848.jpg?width=140&quality=85&auto=format&fit=max&s=3ba8e840cdfb4a8fd367088696b12a0b"
-    },
-    {
-     "title": "Macron tells Trump 'not to interfere' in French presidential election",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZXZ2VsUk4zNl9Id01tNTlOdEhpdGlLZVVfWVJzallsenpmT0NveDRCRFFGWEs3VHNwYU5ncVY4eU5oZXB0SHl1dmgzTldpSjVEYTVSdElsaS1xbnpNOVYwcGQydTFrRnpESFQxMFYzWVloNXBvVUhqT25RVFZYVWl2S0J4SEczWWRyYzZ3?oc=5",
-     "source": "France 24",
-     "published": "2026-12-01T01:02:45+00:00",
-     "summary": "Macron tells Trump 'not to interfere' in French presidential election&nbsp;&nbsp;France 24",
      "image": ""
     }
    ]
