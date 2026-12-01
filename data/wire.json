@@ -1,17 +1,113 @@
 {
- "generated_at": "2026-12-01T18:09:30.059279+00:00",
+ "generated_at": "2026-12-01T18:39:33.454305+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-01T18:09:30.059247+00:00",
+   "fetched_at": "2026-12-01T18:39:33.454275+00:00",
    "stale": false,
    "items": [
     {
-     "title": "California braces for \u2018life-threatening\u2019 flash flooding as storm pummels Los Angeles area \u2013 live updates",
+     "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
+     "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:20:59+00:00",
+     "summary": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives.",
+     "image": ""
+    },
+    {
+     "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+     "source": "The Guardian",
+     "published": "2026-12-01T18:18:22+00:00",
+     "summary": "Following the vote, Schumer and challenger Chris Van Hollen held a press conference where they sought to downplay any party divisions US politics live \u2013 latest updatesDemocratic se",
+     "image": "https://i.guim.co.uk/img/media/b74eaa6232a4b494cf28f37764264cc79da50493/1677_688_4155_3325/master/4155.jpg?width=140&quality=85&auto=format&fit=max&s=68f7ec6fd55534801ed2d0c7c8775e60"
+    },
+    {
+     "title": "Pastor\u2019s defiant message after Israeli settlers attack his church",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:16:19+00:00",
+     "summary": "Israeli settler group \u2018Hilltop Youth\u2019 set fire to a Palestinian church. The pastor spoke to Al Jazeera about the attack.",
+     "image": ""
+    },
+    {
+     "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+     "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:12:01+00:00",
+     "summary": "Aviation agency&#039;s head says funding is needed for upgrades that are &#039;an urgent national security priority&#039;.",
+     "image": ""
+    },
+    {
+     "title": "At least six people reportedly stranded amid floodwaters as storms pummel southern California \u2013 live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T17:52:22+00:00",
+     "published": "2026-12-01T18:11:33+00:00",
      "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash floodingPowerful storm threatens \u2018significant flooding\u2019",
-     "image": "https://i.guim.co.uk/img/media/9cf0395a17fc09339868cbc861b62c6ea80144ab/444_0_5420_4336/master/5420.jpg?width=140&quality=85&auto=format&fit=max&s=facd77a6a5d10f561ba6ea6d3da5a5d4"
+     "image": "https://i.guim.co.uk/img/media/1ac26c82afbf60baabc2062bfc76da6158de42a1/575_0_4429_3543/master/4429.jpg?width=140&quality=85&auto=format&fit=max&s=684891c2321f729d2639f0ddad7da860"
+    },
+    {
+     "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:07:44+00:00",
+     "summary": "UK foreign secretary urges Israel to lift aid restrictions, citing &#039;avoidable&#039; humanitarian crisis in Gaza.",
+     "image": ""
+    },
+    {
+     "title": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
+     "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+     "source": "The Guardian",
+     "published": "2026-12-01T18:07:21+00:00",
+     "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcomeOpenAI\u2019s frontier model has cracked the most difficult cyber-challenge ever se",
+     "image": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=68647175eac1b8e3e7f94b0dbd27faa2"
+    },
+    {
+     "title": "\u2018A heavy responsibility\u2019: Chuck Schumer vows to fight \u2018dark cloud of Trump\u2019 after winning Senate majority leader \u2014 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+     "source": "The Guardian",
+     "published": "2026-12-01T18:06:28+00:00",
+     "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second timeDemocrats pick Schumer for Senate leader despite p",
+     "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
+    },
+    {
+     "title": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+     "source": "The Guardian",
+     "published": "2026-12-01T18:05:12+00:00",
+     "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the ch",
+     "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
+    },
+    {
+     "title": "Why is Modi expanding India\u2019s parliament?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/why-is-modi-expanding-indias-parliament?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:00:59+00:00",
+     "summary": "India is planning to redraw its electoral map by supersizing parliament, but some warn it could hurt India\u2019s democracy.",
+     "image": ""
+    },
+    {
+     "title": "Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/grand-theft-auto-dc-carjacking-thanksgiving",
+     "source": "The Guardian",
+     "published": "2026-12-01T17:59:08+00:00",
+     "summary": "Carjacking and burglary allegations follow police warnings against imitating the game\u2019s criminal mayhemA Thanksgiving morning crime spree in Washington DC involving a carjacking an",
+     "image": "https://i.guim.co.uk/img/media/989daab88bf7d3153cd4591d8b5ee03939fa26e6/1086_0_5517_4413/master/5517.jpg?width=140&quality=85&auto=format&fit=max&s=675876698ee0537a7a7bbcec9a1488ea"
+    },
+    {
+     "title": "Iran prepares for regional economic summit as it defies US siege",
+     "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T17:54:55+00:00",
+     "summary": "Tehran&#039;s top diplomat says holding summit despite pressure shows neighbours consider Iran to be a major partner.",
+     "image": ""
+    },
+    {
+     "title": "Can Duterte\u2019s ICC trial set precedent for international justice?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/1/can-dutertes-icc-trial-set-a-precedent-for-international-justice?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T17:51:00+00:00",
+     "summary": "Former Philippine president faces crimes against humanity charges at The Hague.",
+     "image": ""
     },
     {
      "title": "\ud83d\udd34 British Oscar-winning actor Michael Caine dies at 93",
@@ -20,217 +116,161 @@
      "published": "2026-12-01T17:49:43+00:00",
      "summary": "",
      "image": ""
-    },
-    {
-     "title": "\u2018It puts us back in the game\u2019: meat exporter says EU reset to save firm \u00a31.3m a year",
-     "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:47:03+00:00",
-     "summary": "Toby Ovens of Broughton Transport tells MPs new deal to cut paperwork from five hours to two minutesA British meat exporter has told MPs that Andy Burnham\u2019s EU reset deal will cut ",
-     "image": "https://i.guim.co.uk/img/media/8ca64de4e2cb17a6fb2348292ecbb46dd669331f/327_0_3754_3002/master/3754.jpg?width=140&quality=85&auto=format&fit=max&s=d697c4ca9db2f597da3eaeffa09f7585"
-    },
-    {
-     "title": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:46:55+00:00",
-     "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the ch",
-     "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
-    },
-    {
-     "title": "British actor and Oscar winner Michael Caine dies at 93",
-     "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
-     "source": "\u00a9 Vianney Le Caer, Invision/AP",
-     "published": "2026-12-01T17:45:50+00:00",
-     "summary": "British actor and Oscar winner Sir Michael Caine died on Tuesday at the age of 93. He was famous for his role as Alfred Pennyworth in Christopher Nolan's Batman trilogy and won two",
-     "image": "https://s.france24.com/media/display/e320b936-edad-11f1-a5d8-7f8fe5b7a3f8/w:1024/p:16x9/AP18295759923697.jpg"
-    },
-    {
-     "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, UK PM says \u2013 as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:43:22+00:00",
-     "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian citiesUK ambassador\u2019s Kyiv residence damaged amid Russian strikesRutte claims that Russia is \u201cnot doing well\u201d in i",
-     "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b"
-    },
-    {
-     "title": "\u2018A heavy responsibility\u2019: Chuck Schumer vows to fight \u2018dark cloud of Trump\u2019 after winning Senate majority leader \u2014 live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:41:03+00:00",
-     "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second timeDemocrats pick Schumer for Senate leader despite p",
-     "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
-    },
-    {
-     "title": "Al Jazeera visits Tehran market as currency hits record low",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:30:11+00:00",
-     "summary": "Iran&#039;s currency has hit a record low of 3 million against the US dollar.",
-     "image": ""
-    },
-    {
-     "title": "Chuck Schumer promised Democrats would remain \u201cunited\u201d to fight for the Ame",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-promised-democrats-would-remain-united-to-fight-for-the-ame?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:27:41+00:00",
-     "summary": "Chuck Schumer promised Democrats would remain \u201cunited\u201d to fight as he won his bid for US Senate Majority Leader.",
-     "image": ""
-    },
-    {
-     "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-01T17:24:49+00:00",
-     "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-     "title": "British actor Michael Caine dies at age 93",
-     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:23:23+00:00",
-     "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
-     "image": ""
-    },
-    {
-     "title": "\u2018Ghastly eyesore\u2019: S\u00e3o Paulo\u2019s Christmas decorations spark public outcry",
-     "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:18:09+00:00",
-     "summary": "Mayor forced to order removal of unslightly festive displays in Brazil\u2019s largest city as prosecutors investigatePublic prosecutors in S\u00e3o Paulo have launched an investigation after",
-     "image": "https://i.guim.co.uk/img/media/33a8365e0d8081f3d4f9c19ba8518cf670d4ea65/522_169_3289_2631/master/3289.jpg?width=140&quality=85&auto=format&fit=max&s=669ddb50586089f93d9758887595b28c"
-    },
-    {
-     "title": "Thames Water creditors put forward \u00a310bn \u2018final\u2019 rescue offer",
-     "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:12:19+00:00",
-     "summary": "Creditors pledge to write off \u00a36.4bn, about 40% of their debt, as well as offering government \u2018golden share\u2019Thames Water\u2019s creditors have revealed their final \u00a310bn rescue offer fo",
-     "image": "https://i.guim.co.uk/img/media/b3d078a6178895cfcd239ae81920aad6e2ad6b6e/2065_28_3401_2722/master/3401.jpg?width=140&quality=85&auto=format&fit=max&s=d5b8e597ce2067b522f23c4817ddae81"
-    },
-    {
-     "title": "Channel 4 board member resigns over Huw Edwards documentary",
-     "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:11:08+00:00",
-     "summary": "Alex Burford\u2019s departure follows mounting backlash over programme about presenter convicted over indecent images of children\u2022 UK politics live \u2013 latest updatesA member of Channel 4",
-     "image": "https://i.guim.co.uk/img/media/3d148d843bece7247bdc857043f18630c5412e74/520_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=bed00e88fb3c0fd1caa98f4695443ae9"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-01T18:09:30.059263+00:00",
+   "fetched_at": "2026-12-01T18:39:33.454290+00:00",
    "stale": false,
    "items": [
     {
-     "title": "California braces for \u2018life-threatening\u2019 flash flooding as storm pummels Los Angeles area \u2013 live updates",
+     "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
+     "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:20:59+00:00",
+     "summary": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives.",
+     "image": ""
+    },
+    {
+     "title": "Pastor\u2019s defiant message after Israeli settlers attack his church",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:16:19+00:00",
+     "summary": "Israeli settler group \u2018Hilltop Youth\u2019 set fire to a Palestinian church. The pastor spoke to Al Jazeera about the attack.",
+     "image": ""
+    },
+    {
+     "title": "At least six people reportedly stranded amid floodwaters as storms pummel southern California \u2013 live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T17:52:22+00:00",
+     "published": "2026-12-01T18:11:33+00:00",
      "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash floodingPowerful storm threatens \u2018significant flooding\u2019",
-     "image": "https://i.guim.co.uk/img/media/9cf0395a17fc09339868cbc861b62c6ea80144ab/444_0_5420_4336/master/5420.jpg?width=140&quality=85&auto=format&fit=max&s=facd77a6a5d10f561ba6ea6d3da5a5d4"
+     "image": "https://i.guim.co.uk/img/media/1ac26c82afbf60baabc2062bfc76da6158de42a1/575_0_4429_3543/master/4429.jpg?width=140&quality=85&auto=format&fit=max&s=684891c2321f729d2639f0ddad7da860"
     },
     {
-     "title": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:46:55+00:00",
-     "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the ch",
-     "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
+     "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:07:44+00:00",
+     "summary": "UK foreign secretary urges Israel to lift aid restrictions, citing &#039;avoidable&#039; humanitarian crisis in Gaza.",
+     "image": ""
     },
     {
-     "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, UK PM says \u2013 as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-     "source": "The Guardian",
-     "published": "2026-12-01T17:43:22+00:00",
-     "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian citiesUK ambassador\u2019s Kyiv residence damaged amid Russian strikesRutte claims that Russia is \u201cnot doing well\u201d in i",
-     "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b"
+     "title": "Trying to Escape Ukrainian Drones, Russian Soldiers Accidentally Lead Them to Their Own Positions",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjNrTDRyajVWMXRtbWVXVWxUcEN4N2FESWpvdzhuS29HcDM5MEk0WWtKT25rdVBhTmpNMDdqZG4zMGw3VjVWcm1MWUtSN3ZMUF9ONEg5NFFNSnBQYngyYlZlcTYweWhWd09sRm1mbURaMm5rTC1qTTBEQ2s3cUtnYUZNVFdfU0N5VW1RMmJlLUNVRnlBdlB1Y0xkNzJMeW1ZRGR6QlpoaGZreWVhbDZaM09MZkNPdF9maUdpV2lWamprZjdQZF9YM093Y2R5RXBIR0xOM1VJSWo4WU0?oc=5",
+     "source": "UNITED24 Media",
+     "published": "2026-12-01T18:06:29+00:00",
+     "summary": "Trying to Escape Ukrainian Drones, Russian Soldiers Accidentally Lead Them to Their Own Positions&nbsp;&nbsp;UNITED24 Media",
+     "image": ""
     },
     {
      "title": "\u2018A heavy responsibility\u2019: Chuck Schumer vows to fight \u2018dark cloud of Trump\u2019 after winning Senate majority leader \u2014 live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
      "source": "The Guardian",
-     "published": "2026-12-01T17:41:03+00:00",
+     "published": "2026-12-01T18:06:28+00:00",
      "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second timeDemocrats pick Schumer for Senate leader despite p",
      "image": "https://i.guim.co.uk/img/media/6a01b071e0633f7c3eadfe37a8c5fbeeef98aaa4/950_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=a0abdb60e672fff311359f1e29cbf37b"
     },
     {
-     "title": "Al Jazeera visits Tehran market as currency hits record low",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:30:11+00:00",
-     "summary": "Iran&#039;s currency has hit a record low of 3 million against the US dollar.",
-     "image": ""
-    },
-    {
-     "title": "Russian Drone and Missile Attacks Damage British Ambassador\u2019s Kyiv Residence, Burnham Says: 13 outlets compared",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV1lId0NteWFxOGFxRXVnQW5YYnUwWFhBcXBzUmVVM0R2QjhmMUtrMGZuVFhfQzdlQW5YeEtYMHBxSkJxcDh6WEt5OHJVWHJZU0ROdTNTaDRuSkNXMnF0bndEQmFDMTBqaEZNSDFvbF9CeUtqTk1YaHVEWE93dXlTUVdraXFsOWVsOWVJLVcxZWstUzB3ejJpdFlBUDlrb01DY21HZXJjb2I5THVkMFpYODhsVVZycGhNMk1mM2lzY0tYLW8xNldBNDJrTEI5S2tJcUpYNXVxVU0wOERQTktZMlZNVFNNcmtlQUE?oc=5",
-     "source": "NewsCord",
-     "published": "2026-12-01T17:28:35+00:00",
-     "summary": "Russian Drone and Missile Attacks Damage British Ambassador\u2019s Kyiv Residence, Burnham Says: 13 outlets compared&nbsp;&nbsp;NewsCord",
-     "image": ""
-    },
-    {
-     "title": "Russia\u2019s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkRCQkx3SzdPNnJTaFgyX2lLb0pHUm5JOXBodTRzd0xzODBuWHF6NndjNDhKS3BqXzBzRWQ1VWtxd0JxZzVzNGdDWWRKQ3NBMU9lMmE0RFZNMmo4T1BRMkR3UHhudl9nZ0dyLV94a29vOHY2TVJXdXdmaG5rWWxyS3J0NVQtbTYwdURUdEM3eUljM1JIYjVNYXRiRXo1VjF2S2RoQ3AzN0x3Mnk3dnVCcUs0OFVqTHBwNXBwNG0xU29pZw?oc=5",
-     "source": "ReliefWeb",
-     "published": "2026-12-01T17:17:28+00:00",
-     "summary": "Russia\u2019s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026&nbsp;&nbsp;ReliefWeb",
-     "image": ""
-    },
-    {
-     "title": "Thames Water creditors put forward \u00a310bn \u2018final\u2019 rescue offer",
-     "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+     "title": "Former Ofcom chief condemns \u2018pile-on\u2019 over Huw Edwards documentary by politicians who haven\u2019t seen it \u2013 as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
      "source": "The Guardian",
-     "published": "2026-12-01T17:12:19+00:00",
-     "summary": "Creditors pledge to write off \u00a36.4bn, about 40% of their debt, as well as offering government \u2018golden share\u2019Thames Water\u2019s creditors have revealed their final \u00a310bn rescue offer fo",
-     "image": "https://i.guim.co.uk/img/media/b3d078a6178895cfcd239ae81920aad6e2ad6b6e/2065_28_3401_2722/master/3401.jpg?width=140&quality=85&auto=format&fit=max&s=d5b8e597ce2067b522f23c4817ddae81"
+     "published": "2026-12-01T18:05:12+00:00",
+     "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in \u2018confronting [Edwards] with what he did\u2019Lisa Nandy, the culture secretary, did not get the ch",
+     "image": "https://i.guim.co.uk/img/media/edb6fc79fa57857d7f749d50e55491b9a34c8a0b/522_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=394a87d1edbfe8261287d8c4b88c087a"
     },
     {
-     "title": "Channel 4 board member resigns over Huw Edwards documentary",
-     "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
+     "title": "Why is Modi expanding India\u2019s parliament?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/why-is-modi-expanding-indias-parliament?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:00:59+00:00",
+     "summary": "India is planning to redraw its electoral map by supersizing parliament, but some warn it could hurt India\u2019s democracy.",
+     "image": ""
+    },
+    {
+     "title": "Ukraine is ready for a ceasefire. Is Russia keen to do that?",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnUxaVRta1NUS1NicExHQjdWdVZValFDeU5aakRKWDR0WlozcEZtRmM2T2FPOVVOWl9NQlB3YXZHNlZyaFExSUxHelFTeEVhemZWUUVVTGlzTlZyMjJ3TEZ2cnloMEZTbDJYMnZON051aFV0anRvMV9fWmFIbk9abDYyRTZlMW4wdGM5Y2FhaTdTVFk?oc=5",
+     "source": "Defence24.com",
+     "published": "2026-12-01T18:00:04+00:00",
+     "summary": "Ukraine is ready for a ceasefire. Is Russia keen to do that?&nbsp;&nbsp;Defence24.com",
+     "image": ""
+    },
+    {
+     "title": "Russian attacks kill six in Ukraine\u2019s Kyiv region, one in Zaporizhia",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0pFek1BOHl1SGw4dFBHSU1DSlVqcFVwamhvQ19tRXdDS0tUWEc1Mnk1Y0FLd0g1Z1NlV3BsZE5PV1FTdUwzLVJkWUJXU01ld2FsbXRoVUFjcnBaNkdkTEZSTFFhcWJ2S1BHVGZraGRrRVg1c3ViNy1JRlVpdlB5V0kzWjhyckpuMWhTMDZneTBXcE9wOFVHdUtGU1hCMkxBRGJ3MnpkYk84Z9IBrwFBVV95cUxQZ3VGbWI1R1dsQU9EMWJiMFlLSUtkeHM4dDFJZDRjcUZIc2VqSllGS0llVm11MFRMTHNKYUw1WTMxaXdyVXdiTFphSTZGZHdHXzVRT0k3SGs1MU9VejhuMmMtS0RMNTNOenNCNG9IMGxWYUlhUi1kaXIzblc1RjRhR3V2U2duQ0M5NFdIazZRMzhsV1phcVVqbzVrV2lsNUkwcXowa1E4Z1hsemJPM2tV?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:00:00+00:00",
+     "summary": "Russian attacks kill six in Ukraine\u2019s Kyiv region, one in Zaporizhia&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/grand-theft-auto-dc-carjacking-thanksgiving",
      "source": "The Guardian",
-     "published": "2026-12-01T17:11:08+00:00",
-     "summary": "Alex Burford\u2019s departure follows mounting backlash over programme about presenter convicted over indecent images of children\u2022 UK politics live \u2013 latest updatesA member of Channel 4",
-     "image": "https://i.guim.co.uk/img/media/3d148d843bece7247bdc857043f18630c5412e74/520_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=bed00e88fb3c0fd1caa98f4695443ae9"
+     "published": "2026-12-01T17:59:08+00:00",
+     "summary": "Carjacking and burglary allegations follow police warnings against imitating the game\u2019s criminal mayhemA Thanksgiving morning crime spree in Washington DC involving a carjacking an",
+     "image": "https://i.guim.co.uk/img/media/989daab88bf7d3153cd4591d8b5ee03939fa26e6/1086_0_5517_4413/master/5517.jpg?width=140&quality=85&auto=format&fit=max&s=675876698ee0537a7a7bbcec9a1488ea"
     },
     {
-     "title": "Jerusalem Daily: Israeli settler pogroms target Palestinian Christian sites",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jerusalem-daily-israeli-settler-pogroms-target-palestinian-christian-sites?traffic_source=rss",
+     "title": "Iran prepares for regional economic summit as it defies US siege",
+     "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-01T17:00:15+00:00",
-     "summary": "A wave of settler pogroms targeted three Palestinian Christian sites in the occupied West Bank.",
+     "published": "2026-12-01T17:54:55+00:00",
+     "summary": "Tehran&#039;s top diplomat says holding summit despite pressure shows neighbours consider Iran to be a major partner.",
      "image": ""
-    },
-    {
-     "title": "How do we achieve justice after atrocity?",
-     "url": "https://www.aljazeera.com/video/doha-debates/2026/12/1/how-do-we-achieve-justice-after-atrocity?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T16:59:13+00:00",
-     "summary": "What does it take to move forward after atrocity?",
-     "image": ""
-    },
-    {
-     "title": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
-     "url": "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
-     "source": "France 24",
-     "published": "2026-12-01T16:55:34+00:00",
-     "summary": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defence sector that the country's domestic intelligence service blamed on Russia, part of a",
-     "image": "https://s.france24.com/media/display/16cddfb0-eda5-11f1-a3ee-7f8fe5b7a3f8/w:1024/p:16x9/miniestonia.jpg"
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T18:09:30.059267+00:00",
+   "fetched_at": "2026-12-01T18:39:33.454294+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Trump reacts to Schumer re-election",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHR6ZFByWXJzRk9icWRoa21TVzZuVXdibWM3Y3pMSWRxWDRhc1ZlNnlxcWg4WXJpck5hSUM3VTdDdElzQ3JlRFNSNDhHLXNnVTZJYUdfTE5MZjM5Mlhha2MtejNkbmttNjBqNmN4MUZuYjlLaXlxTVVpVzNTM2xrOTc3cnN5c0Y3U2R5YmpR?oc=5",
-     "source": "NBC News",
-     "published": "2026-12-01T18:02:57+00:00",
-     "summary": "Trump reacts to Schumer re-election&nbsp;&nbsp;NBC News",
+     "title": "Appian Capital Hires Lobbyists to Advance Critical Minerals Policy",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRFJPai02XzY1eEtaMUFESW5YZEswZTBZeHpNOVpzeFB5QXFWcFVzQzNBOEZzbzB2LTB5cjFUNHJobVFYdURfamlSMGI5Z0FMN2ZSXzdFXzc2MTRyNE5iZk1pRFJGS09yV2dQdEpvYW9jYm8?oc=5",
+     "source": "Legis1",
+     "published": "2026-12-01T18:29:39+00:00",
+     "summary": "Appian Capital Hires Lobbyists to Advance Critical Minerals Policy&nbsp;&nbsp;Legis1",
+     "image": ""
+    },
+    {
+     "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzM3ZUVXcm5FRHVxSlBRYmQzNHV0QUdVeEFGbEtlMlN1S0hTZzZsZU5kakM3WXZDZVI5MDRVWjhlMGNhRFFOZmJuTGltRllzcWEtVmR5UWU3c3hfUWU1eUhPaWU1ZmxvMXNnamNhdXJZeVJxUi1EbXc3Rk1zZ09UZXZVcjBjaEpJcTNvRFBCSEMwcmFkOHlxczA5QldVQmtlMHhiUg?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-01T18:22:30+00:00",
+     "summary": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Meet the champion of welfare cuts who\u2019s the policy chief for Donalds\u2019 transition",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHdHS2kyOWlGbE44am82VzdqV2FWeEtpdElaalEtWnN3Mm93MFFHRktpdXM2dldEOUwtbEk2VklFaWNuclJueWRKTFhjVVJieG82VmY3TTV3bTBQMzYwYklGZ2VWMWpfYmhERlNzWXpRY0hXYTlzRFBrNVl4OXJPV1ptM0g3UlhtOGFiZm14TkxWSEtUN3RkWHhBcVFMUzBWUHJaUzV3b25YVjRkRkw0S0ZBMjU?oc=5",
+     "source": "The Florida Trib",
+     "published": "2026-12-01T18:19:26+00:00",
+     "summary": "Meet the champion of welfare cuts who\u2019s the policy chief for Donalds\u2019 transition&nbsp;&nbsp;The Florida Trib",
+     "image": ""
+    },
+    {
+     "title": "Voting rights group sues DOJ for records on prosecutor leading Trump\u2019s election denial probes",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTUZYaDlLYVFDRXRZUk9IaWlUX3pyNDB6U0FZWlRXSFpmUmdJbjJ1X2NHX2VRUmtRaWMwSzRFX3RWSWpRQTl5SXpxTktKNFZ0Ymh0VWhTT3JjRC04SlEtbnZqZVZ5RnR5NDRlNk1VcnliRmtXNkJTM2gxT09GcFM0NUJWQnRGUmVEcUY1TjAzaW1nT1hqQXQtRkMyVXNVTDBEZFpVNmZhNEZDYWY4dlpKM01iQ1pZUG4wVXpYTlE5VXZ1SzFvQWZJc0RZUUxPallKR0kw?oc=5",
+     "source": "Democracy Docket",
+     "published": "2026-12-01T18:17:34+00:00",
+     "summary": "Voting rights group sues DOJ for records on prosecutor leading Trump\u2019s election denial probes&nbsp;&nbsp;Democracy Docket",
+     "image": ""
+    },
+    {
+     "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+     "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-01T18:12:01+00:00",
+     "summary": "Aviation agency&#039;s head says funding is needed for upgrades that are &#039;an urgent national security priority&#039;.",
+     "image": ""
+    },
+    {
+     "title": "Israel's Eisenkot nears government deal that could oust Netanyahu",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-01T18:09:04+00:00",
+     "summary": "Israel's Eisenkot nears government deal that could oust Netanyahu&nbsp;&nbsp;Reuters",
      "image": ""
     },
     {
@@ -280,51 +320,11 @@
      "published": "2026-12-01T17:54:51+00:00",
      "summary": "American Policy Ventures Expands Lobbying on Permitting Reform&nbsp;&nbsp;Legis1",
      "image": ""
-    },
-    {
-     "title": "Hamilton votes against the grain in US Senate leadership election",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSERzVGItd0ZJQ1ZOZ0pRY2ZQdGFQSTg5VFo4QkpkRnRKMkdLVnNCZTRHTHQ1WURMekMyYnVsSjRpQ2VVYnVOeVUzd3pxLVl3QmpFSjBQcEpjWHI1MHdQaFlkV2lWTnlZSUZkRzZUdnk5c3JteHJRV1paUzgwODRhYjUtOWZ0c3ZkTjJydmZlazNpNVp1TzBMQmxwTUFzckFKNDlEdjhGQ0s?oc=5",
-     "source": "Kansas Reflector",
-     "published": "2026-12-01T17:45:20+00:00",
-     "summary": "Hamilton votes against the grain in US Senate leadership election&nbsp;&nbsp;Kansas Reflector",
-     "image": ""
-    },
-    {
-     "title": "Every Election is a New Conversation",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVVIdFdRZUZiVVIxODBMM1FiM3V4bjc4ZjFQY0R3anRsa3lmbkxGZDNodHlnMDJXTy1Hc0hUYTNDcnJLNWZvRm56WVlMU19EaE5YbTdpS09XbXFzRUZuTGk0cFNfRm1kLWN0c29wbG5MNjl6YmxWdThCRXlvMm9TUzg0VE1FUQ?oc=5",
-     "source": "Interfaith America",
-     "published": "2026-12-01T17:36:06+00:00",
-     "summary": "Every Election is a New Conversation&nbsp;&nbsp;Interfaith America",
-     "image": ""
-    },
-    {
-     "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1lnV3ROWFZHUUpGMXZFRUJ1bldXanRQSDROa19tUzZ1THd5RmhUZ01LdXI2VmtPY0NNUUpCU0VoTm9ITkZHUWVhdzlOcWxTMUhiTXNmTDJQLWM5OHZuR01tSXdZUlctQVVXV0VLT0JGTWVLQzVHMmVuUVRDb2xiRXZ1WEpLSU1uclVBaWYyUC15VzRzaTBRQ2hQMTl3M1Rka1Nz?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-01T17:34:02+00:00",
-     "summary": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen&nbsp;&nbsp;The New York Times",
-     "image": ""
-    },
-    {
-     "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVG1vRGpoRlR4ZXVzWE91SVhXQlN0RlZ2LWNXS1RLQmhRdVNkYV9yQmh3WURmM0Q2bk9QZ21mTVVGeFJqQldHRHBIY1RPSHNTUTdLOTJzWFZQdnlMVGxZSTR6VUhkQUc3QVJOSVJBUldvRHF0bUlpU0ZUQ2xwZXlfT0JUMFNudzlDQTBnM3Vua2tQUndwMG45UUdZbmNZM2lpcDFMTFhHcE9vdw?oc=5",
-     "source": "NPR",
-     "published": "2026-12-01T17:30:08+00:00",
-     "summary": "Senate Democrats pick Chuck Schumer to serve as majority leader&nbsp;&nbsp;NPR",
-     "image": ""
-    },
-    {
-     "title": "Chuck Schumer promised Democrats would remain \u201cunited\u201d to fight for the Ame",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-promised-democrats-would-remain-united-to-fight-for-the-ame?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-01T17:27:41+00:00",
-     "summary": "Chuck Schumer promised Democrats would remain \u201cunited\u201d to fight as he won his bid for US Senate Majority Leader.",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-01T18:09:30.059270+00:00",
+   "fetched_at": "2026-12-01T18:39:33.454296+00:00",
    "stale": false,
    "items": [
     {
