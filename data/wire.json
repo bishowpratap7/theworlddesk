@@ -1,10 +1,50 @@
 {
- "generated_at": "2026-12-02T11:12:40.810452+00:00",
+ "generated_at": "2026-12-02T11:42:45.337692+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-02T11:12:40.810419+00:00",
+   "fetched_at": "2026-12-02T11:42:45.337660+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T11:26:40+00:00",
+     "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
+    },
+    {
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T11:20:30+00:00",
+     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:15:58+00:00",
+     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUThe government has announced that it has opened a new operations cen",
+     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
+    },
+    {
+     "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China \u2013\u00a0US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:15:08+00:00",
+     "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of \u2018wilful blindness\u2019A consequential gun rights dispute reaches the supreme court on Wednesd",
+     "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873"
+    },
+    {
+     "title": "World remembers legendary investor Warren Buffett after his death at 96",
+     "url": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96",
+     "source": "France 24",
+     "published": "2026-12-02T11:12:00+00:00",
+     "summary": "Warren Buffett's death is drawing reaction from the business and philanthropy worlds, as well as friends and family from the Berkshire Hathaway legend's Nebraska hometown. He died ",
+     "image": "https://s.france24.com/media/display/21915190-ee34-11f1-a54d-2196f73d5710/w:1024/p:16x9/EN-20261202-100741-100906-CS.jpg"
+    },
     {
      "title": "China tested a new space-based weapon, Pentagon says",
      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
@@ -22,12 +62,36 @@
      "image": ""
     },
     {
+     "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:00:29+00:00",
+     "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022A consequential gun rights dispute reaches the supreme court on",
+     "image": "https://i.guim.co.uk/img/media/2649f31bad2b3186c1cc9f7a676b6850740f0681/347_436_4265_3412/master/4265.jpg?width=140&quality=85&auto=format&fit=max&s=5710ba2819af5e594638b28c361bd48f"
+    },
+    {
+     "title": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/abdul-el-sayed-gun-violence-prevention-agenda-washington",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:00:28+00:00",
+     "summary": "Michigan\u2019s new senator, a doctor and epidemiologist, sees gun violence as a public health issue. But competing demands could make it hard to move his ideas into policyThis story wa",
+     "image": "https://i.guim.co.uk/img/media/ba984b8badd1146a61957688fa160997acc12a0e/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b0c95da4b0ac1fc531d85f5d0f3a290e"
+    },
+    {
      "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T10:54:26+00:00",
+     "published": "2026-12-02T10:58:13+00:00",
      "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
      "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
+    },
+    {
+     "title": "Barcelona vs Atletico: La Liga \u2014 preview, team news, predictions",
+     "url": "https://www.aljazeera.com/sports/2026/12/2/barca-v-atletico-preview?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T10:57:01+00:00",
+     "summary": "The two sides lead La Liga standings and meet for a record seventh time this year.",
+     "image": ""
     },
     {
      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
@@ -46,83 +110,83 @@
      "image": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg"
     },
     {
-     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T10:48:04+00:00",
-     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:47:43+00:00",
-     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUNigel Farage, the Reform UK leader, has challenged Kemi Badenoch to ",
-     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
-    },
-    {
      "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
      "source": "The Guardian",
      "published": "2026-12-02T10:40:46+00:00",
      "summary": "Berlin\u2019s rejection of Polish idea comes as Nato members meet in Brussels amid rapidly escalating air war between Moscow and KyivEurope live \u2013 latest updatesGermany has rejected \u2060ca",
      "image": "https://i.guim.co.uk/img/media/25d9b1d9552b63c8086aca7f5f9dfc6575554edb/915_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3ce4797eba10523d44ee81a628ff310f"
-    },
-    {
-     "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:38:46+00:00",
-     "summary": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
-     "image": ""
-    },
-    {
-     "title": "Nvidia\u2019s Huang denies sharing secrets: Key takeaways from Congress hearing",
-     "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:36:24+00:00",
-     "summary": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
-     "image": ""
-    },
-    {
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-     "source": "NPR",
-     "published": "2026-12-02T10:22:26+00:00",
-     "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw",
-     "image": ""
-    },
-    {
-     "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T10:18:44+00:00",
-     "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-     "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T10:12:34+00:00",
-     "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
-    },
-    {
-     "title": "Winter storm exposes Gaza\u2019s fragile shelters, risks meningitis outbreak",
-     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:10:35+00:00",
-     "summary": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-02T11:12:40.810436+00:00",
+   "fetched_at": "2026-12-02T11:42:45.337676+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Marco Rubio Warns NATO Ministers in Brussels Ukraine War Could Spill Into Alliance Territory: 5 outlets compared",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLUNwNVRWejFQdVFQSzZWNlluRWtxOHJGWDRNc2o1NGh1XzZ4VnNCUlZkX0ZKTDM3R2xRZ1EzQTRVeEVkYlhaX0RMdTgwamFRUUF6bFBwX0xjX091UHVwWVB1UUFRcFQ5YjJIbUcyLV96a3IwaG1Vc0x2NE9WaDk5SWVZcDR6cGo2Vi1CcEhlb3F6cjlsdmNOUVBuYjhhdUZFQm9DVDF4RFJmWElSRVFNdUpRUlh2WTQ5cE5tOEtwNXhRU2pUVGgzenFzTU1fczZocFFFakJZZzRtbGh5bDZXUHhRREhQWk5fOEE?oc=5",
+     "source": "NewsCord",
+     "published": "2026-12-02T11:22:35+00:00",
+     "summary": "Marco Rubio Warns NATO Ministers in Brussels Ukraine War Could Spill Into Alliance Territory: 5 outlets compared&nbsp;&nbsp;NewsCord",
+     "image": ""
+    },
+    {
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T11:20:30+00:00",
+     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+     "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-02T11:19:46+00:00",
+     "summary": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers&nbsp;&nbsp;Reuters",
+     "image": ""
+    },
+    {
+     "title": "Rubio Warns NATO of Russia\u2011Ukraine War Spillover, Calls for Right to Shoot Down Threatening Missiles",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Id3hDVDdvWV92cG02ZlBkUUt3WEVGY0hER3pQaTE4THE5eEVpaHVlb3BtUW11YXd1WjRRZVNoM3c2enlhSk1sVjBpd1ZTRmNDNlp0TjdlcGU3Zll1RWZJMkVB?oc=5",
+     "source": "Forth.News",
+     "published": "2026-12-02T11:18:51+00:00",
+     "summary": "Rubio Warns NATO of Russia\u2011Ukraine War Spillover, Calls for Right to Shoot Down Threatening Missiles&nbsp;&nbsp;Forth.News",
+     "image": ""
+    },
+    {
+     "title": "US Warns Russia\u2019s War in Ukraine Is at Risk of Expanding",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3hDLVVpaE9UMnMxd3pjUVZXNndrZTJNQlNDNzA1clliRWVlWjdPdjRfUTd5UDJVWDBKTHU0U1VJUE5LRGJWVWFuMG1oN2RaZUpMZWdYRm92Mjk1NndCallWdWpQT2VNUkowczFKUnNLQXVIYm1WeEgtaktlblFIX1RabjZiby1hT2ZpNE81MFpoMVphVkpXR0h3UlBNeGNMNVIzWlhkLUdrM0U?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-02T11:18:44+00:00",
+     "summary": "US Warns Russia\u2019s War in Ukraine Is at Risk of Expanding&nbsp;&nbsp;Bloomberg.com",
+     "image": ""
+    },
+    {
+     "title": "Russia, Ukraine report casualties as strikes hit Kharkiv bus station and Melitopol bus lot",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVlUanpXVmJKVF9DZFl2N3daYmJJNHd3TUItN01LRHY4M0tUS28xbDBaZ2RZMkxNMmpweGFwZl9ITkJnUzJjcFE4a1R6WjltaWhyOUsxVXJqWWc3YkVJV0pNcGw4WFNQNEdBUUNKS1AwMW54TENCdXl1QWFXTHkzcS16THNiLVNNVVpQTzNMdGszeW92ZGJGdDFseTJ0Wk1sYUVNUnNUNzRwMjhzTzhsMUhDckdfSTg5RWxTNVFGRTdhSFFyRXlXdzh3?oc=5",
+     "source": "Anadolu Ajans\u0131",
+     "published": "2026-12-02T11:17:12+00:00",
+     "summary": "Russia, Ukraine report casualties as strikes hit Kharkiv bus station and Melitopol bus lot&nbsp;&nbsp;Anadolu Ajans\u0131",
+     "image": ""
+    },
+    {
+     "title": "Marco Rubio warns that the war in Ukraine could \"metastasize\" and \"start affecting\" other countries",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9STkxmYW9fRVJBeEk5cnJPYkNHYVdSaHV3cFE1U3FSY0pFYW9fWTQ1S1JjdE00T09iQlRRZVlObnctLUlWU3ctQmFydDg0QTAzSUhtX3VQRnNfX25LeEJwSjVpRnJpVHg4MlRXZ0p1Zi1SVGFxSkp4LTEyS2JMaVE?oc=5",
+     "source": "El Mundo America",
+     "published": "2026-12-02T11:14:08+00:00",
+     "summary": "Marco Rubio warns that the war in Ukraine could \"metastasize\" and \"start affecting\" other countries&nbsp;&nbsp;El Mundo America",
+     "image": ""
+    },
+    {
+     "title": "World remembers legendary investor Warren Buffett after his death at 96",
+     "url": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96",
+     "source": "France 24",
+     "published": "2026-12-02T11:12:00+00:00",
+     "summary": "Warren Buffett's death is drawing reaction from the business and philanthropy worlds, as well as friends and family from the Berkshire Hathaway legend's Nebraska hometown. He died ",
+     "image": "https://s.france24.com/media/display/21915190-ee34-11f1-a54d-2196f73d5710/w:1024/p:16x9/EN-20261202-100741-100906-CS.jpg"
+    },
     {
      "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
      "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
@@ -140,91 +204,59 @@
      "image": ""
     },
     {
+     "title": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/abdul-el-sayed-gun-violence-prevention-agenda-washington",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:00:28+00:00",
+     "summary": "Michigan\u2019s new senator, a doctor and epidemiologist, sees gun violence as a public health issue. But competing demands could make it hard to move his ideas into policyThis story wa",
+     "image": "https://i.guim.co.uk/img/media/ba984b8badd1146a61957688fa160997acc12a0e/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b0c95da4b0ac1fc531d85f5d0f3a290e"
+    },
+    {
      "title": "What JD Vance misunderstands about the Ukraine war",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYmVqeWFvS1Jackl2SE02c2ZlZE1KM0ptdFh5SnJEOWctaWlCbVY2aElkSHd6RUh4ZlhvajJTVkFYZ2JJTjBuT1NZR0RpdlNoN1lTTHZrY2xsUTRNT0U3SmltYUd1M2lYQ0lqRG16enFEa2hHaFQ0aUlzWXdXOVhuZHBNS25QVy1lM3JhM2RXNlhlRUJDNjVyQWktLThCN0VZdHBZdHBFVk9UYm9na1lEVUpaRVdaOEJCbW1r?oc=5",
      "source": "Washington Examiner",
      "published": "2026-12-02T11:00:00+00:00",
      "summary": "What JD Vance misunderstands about the Ukraine war&nbsp;&nbsp;Washington Examiner",
      "image": ""
-    },
-    {
-     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:54:26+00:00",
-     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
-     "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
-    },
-    {
-     "title": "NATO: Russia, Ukraine, US troop levels on agenda at summit",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHNFY09pWjBOQzNhdFZjZjdBMFZZeFFaRUlUSnh2cU5acDJJWW5HVkY4V0dPYmJmdGFkR1c3OGZsMFJac18xSXhTamtsOWc1OWp6NTlVWUNWNGRUdGlrYzN2LU9TTnFMTjdPZVJSTmtYSGNlSzBHV3BhaFFELWhVNi0xSkJXeThlOEVuQmF3eGI3ZWNpTFk4aGpqeE5IZmFrQ25zQk5WTnJzY2p2bW5DcmluR3dtdUdkaVdMSmJ0SF9NdmdSQ3I1YXVKQThhYTRDN2FiNg?oc=5",
-     "source": "DW.com",
-     "published": "2026-12-02T10:52:30+00:00",
-     "summary": "NATO: Russia, Ukraine, US troop levels on agenda at summit&nbsp;&nbsp;DW.com",
-     "image": ""
-    },
-    {
-     "title": "Ukraine war risks spreading to other countries, warns Rubio",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajhvMzN0Y29mMDE1ZWtZd3hialRBUHdPNVQyNVF3Ukl2aUl5TXNOVV9tb2pQVUsyMFN0eUZHdXBPQ09FMGVsODIzZ1JDb1pUVXU5MnVCdlQwZkZCamVOOTItNkFOUVBaSWFkbWlEaWNKMmpnaGNlY0hwYS01Ym9SR3p3SUYyWGtjSVZGWVNHVVlWT3VUb09qYXNzbHBzeTNHZTQ0eEstMVRPWDY3S3JpTF9QeXc?oc=5",
-     "source": "The National",
-     "published": "2026-12-02T10:49:35+00:00",
-     "summary": "Ukraine war risks spreading to other countries, warns Rubio&nbsp;&nbsp;The National",
-     "image": ""
-    },
-    {
-     "title": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3RNdVc1akNtbWM5SkYzb0ZIMTlwTGZ3VEJmRWRhUWpIWUNCVmtDR1Nhb09FbTI2WWVrSmM0dlYySWlMVzM1RE1BdzREZjAyTWJIRThScjZlMWZlc2oybkdFZzlvVDVEUEFPZzQ0MjNFc2N2U3N5SHhMZVIwYmVsYtIBhgFBVV95cUxPYjRRYTdxNXBSXzRSdEdGWW01d2RSdE9iMjItYWlOa1dXLXJ1aVExZkxiTVQ3dWpjYk9RTy1xX0lpQWRCVmRDQWkyZjg5MV94bHZ0czVnclRWT0NlX0xLblNaeF9aeFdvNGtnMzRaeWlsbG9LYVBVZy13SXhjZUtFenp2WHJiQQ?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-02T10:49:20+00:00",
-     "summary": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders&nbsp;&nbsp;CNBC",
-     "image": ""
-    },
-    {
-     "title": "Pentagon accuses China of testing a space-based weapon",
-     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
-     "source": "\u00a9 Julia Demaree Nikhinson, AP",
-     "published": "2026-12-02T10:48:10+00:00",
-     "summary": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in Septem",
-     "image": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg"
-    },
-    {
-     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T10:48:04+00:00",
-     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-     "title": "Rubio says he\u2019s concerned about Ukraine war spreading",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNmdlOGRVanRVd0ZpVWJZSnY1dzU2ZFRwekFJdDBnQkpQalhqTXQ2ZGwxNENKdTRQOURtTUlfS2lYUUZnVFpxbHhvSnJrWGRnUnJMTEUyeVE0SGY3MHg5STlJWFo3emF0d1RsNExJMEluWVFHNkRvanhTekJPUzdzVw?oc=5",
-     "source": "CNN",
-     "published": "2026-12-02T10:48:00+00:00",
-     "summary": "Rubio says he\u2019s concerned about Ukraine war spreading&nbsp;&nbsp;CNN",
-     "image": ""
-    },
-    {
-     "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:40:46+00:00",
-     "summary": "Berlin\u2019s rejection of Polish idea comes as Nato members meet in Brussels amid rapidly escalating air war between Moscow and KyivEurope live \u2013 latest updatesGermany has rejected \u2060ca",
-     "image": "https://i.guim.co.uk/img/media/25d9b1d9552b63c8086aca7f5f9dfc6575554edb/915_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3ce4797eba10523d44ee81a628ff310f"
-    },
-    {
-     "title": "Rubio warns of \u2018alarming\u2019 risk of Ukraine war spilling into other countries",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVJuM0xJcDlBdlFyX0VHWnEwMDAydTNWM1pUR2YzeWtxTGNmQzRxN1Vmd1VVSXMxRUljQ2IwOTN5M0JSdEVFc01uaHdjOGVzLUd0ZFl6ZDhheTdnazl5eDZISXoybTZGQUVQaExNMkRuTG8yWEJqMGVoNjM5a1U5WkNwUFBnTXl2MHpoeGRkVDhYOVpmSUF3TTdKdU9uRFNfLXZjaHh0U2N0RGdsM3FqYmxXRk1CeEpKVG1DMHhzQlRBdVhCNUtQaDlsM0R4bFROcDdleEpXd21SMzRW0gHiAUFVX3lxTE9IUTJuZHkyUEJNY3M3Z2ExODNvTlc1YVA1QVlTWmNGRjE3TkNyNGYwVDFoWG1SbmZRcVdjNE1YSGVYRS1yQ2d4MDBTcEJYQVE4NTVnUEVKUXlBS2wwZ19mUm1kVW5vMWl3Q201Z0I5cWRFOHR2ZFhwUXBWRjdKMVZobXZleWJ0UkVTZzRIR2piMTBwSURvcU4xbXh2SThsNzdyYlRSbld5RllrOHY3cDBwS2h3REFsYVhZQnUtSTJxejFyVksyenlDaHZQLTlkQWd4Rkc3empES3hUdXR4UzVfM0E?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-02T10:39:00+00:00",
-     "summary": "Rubio warns of \u2018alarming\u2019 risk of Ukraine war spilling into other countries&nbsp;&nbsp;The Times of India",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T11:12:40.810440+00:00",
+   "fetched_at": "2026-12-02T11:42:45.337680+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "EU: Protect the ICC from financial strangulation under US sanctions",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYXFsVEVOM1QwdmVGeXdKRHNSVzdXT250TFdMUWNKcThjWVFwNnpuNFZ1Q0RZSVhuUDJ1c1dUaTJPLU1WRUF2TDdhZU4tcFZodHRzWk02X0U1SHlnM0ZuU0ZMbVM0bmRoeFFsc2FFb3drRlhZR0F1RVJrOHR6NUEtcmp5dGxxbDBSbXhwTw?oc=5",
+     "source": "Amnesty International",
+     "published": "2026-12-02T11:37:47+00:00",
+     "summary": "EU: Protect the ICC from financial strangulation under US sanctions&nbsp;&nbsp;Amnesty International",
+     "image": ""
+    },
+    {
+     "title": "General Election candidates spent over $180,000 on print, digital, consultant marketing",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUHJSdG5ldlNuYm5EdWJyMmJzMzE5eHkwQ204UE82aEtBaDRzVW0xRnFaUG0wQjFrdTJaSjJqZkNoSVE1UThKS0NzZEx4LTFQSGhMSl9MZVc3dXVwZ01icGxPWTF3SU5TTXVHeGx5cGE0Zk0xbEhNd1NWR2JDMFFvdWJjV2lmWlQ2VDBaY3RwaTR2NFZYVXdPdzRpX1NlVVMxbDQ1NjJiVjZRY2QzUFZ1S2VDZko4ZWhhRTZubjJ4REtwbUNQZ1NsWW5Lc19MazA1REhmZzdackdFNzJERU1RLXJJazdtbjF3WkhmX1B4RWl3SXZOYkpSNURyX1hLX2I4Mlo2bVZqNWRBMDg?oc=5",
+     "source": "Jackson Hole News&Guide",
+     "published": "2026-12-02T11:30:00+00:00",
+     "summary": "General Election candidates spent over $180,000 on print, digital, consultant marketing&nbsp;&nbsp;Jackson Hole News&Guide",
+     "image": ""
+    },
+    {
+     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:15:58+00:00",
+     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUThe government has announced that it has opened a new operations cen",
+     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
+    },
+    {
+     "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China \u2013\u00a0US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:15:08+00:00",
+     "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of \u2018wilful blindness\u2019A consequential gun rights dispute reaches the supreme court on Wednesd",
+     "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873"
+    },
     {
      "title": "Election season, again. These seats are up for grabs in Brown County",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR3NxU1JxMC1fQkNjUVNYSjVpUXhoZWVSQ1FWbk9fcWVJRWo0V0tGYnQyaUJKWWFOUDVzcExqOVZBMnVubmtRUldocVVPcWt2Q1Y4eVNSSHFId18yV2NpVnhxR1FtRC1zeUxsLTJ0Y1J2N0UzRTRReDdHNU5CMHdKN2dBdkY5bU1hZ21keTFvdFVpcDZ1UlBjSTQ2X05ZVDI1aUJUWFZtV3I1WFlHbEs1TExyWkQ3em0wX0FRRlhJdDlxOHBDVjhZa3liVmpSeDJsczN5RElTOU5kM3JCZ21fcC1SREc1U1RVNE04Y3l3QQ?oc=5",
@@ -242,11 +274,27 @@
      "image": ""
     },
     {
+     "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+     "source": "The Guardian",
+     "published": "2026-12-02T11:00:29+00:00",
+     "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022A consequential gun rights dispute reaches the supreme court on",
+     "image": "https://i.guim.co.uk/img/media/2649f31bad2b3186c1cc9f7a676b6850740f0681/347_436_4265_3412/master/4265.jpg?width=140&quality=85&auto=format&fit=max&s=5710ba2819af5e594638b28c361bd48f"
+    },
+    {
      "title": "Daniel Eichenberger: Election results tell story beyond Trump",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjExUDBETlNGUms3RmgwNDJRUVZ5LWpKQVFQVEdFQkJ4RW40WHh1SU15TFJrOWhMRUhTeE5QLWJIUDd6OEVkNmN2TWxtWF9TQUZJcFNzbGgzQlV5SjBUSUpRU1ZxeHh1NVhhcmNWSmlORnBuUDhXQTZrRnczQk1kM3dMbzNtR2JORnhKM0Iyd1hzaTdNakZFQjJ3TU9TT3ZvcVBXdnkzbHNCWTA?oc=5",
      "source": "The Daily Reporter - Greenfield Indiana",
      "published": "2026-12-02T11:00:00+00:00",
      "summary": "Daniel Eichenberger: Election results tell story beyond Trump&nbsp;&nbsp;The Daily Reporter - Greenfield Indiana",
+     "image": ""
+    },
+    {
+     "title": "Final Kansas results for midterm election show turnout figures. Was it a record?",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01VHNLWTUxY0ZkWjh6UGZKTlNOU3F4MkNIUWU0ZDFNRmhKbTNUanB2M2NHS3Bmb2cwZ1dnU2h3bEh3ampPT0w5RmtleXQ4UFlHcnlvYWdjRG8zenBMLWd6clYtcmZadkFMQ0NmMmJ6cTNoR2tkWUdGQk9oWlRjUdIBfkFVX3lxTFBaWnFSR3BCcHhET09VTGhGWVd1MzdKRUpiSk1KQjZLLWg3blAyanB5Mk5QRldYX25JZnBvdnRhUlNiQTA5b2ZlVXMzMGMwSkJpZjRSOERfRlBwN0xUblhJREw5WGc1LXpuRFcycUFjWlBDcXVZXzNlaXZzOURNZw?oc=5",
+     "source": "Kansas City Star",
+     "published": "2026-12-02T11:00:00+00:00",
+     "summary": "Final Kansas results for midterm election show turnout figures. Was it a record?&nbsp;&nbsp;Kansas City Star",
      "image": ""
     },
     {
@@ -256,14 +304,6 @@
      "published": "2026-12-02T10:51:48+00:00",
      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
-    },
-    {
-     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:47:43+00:00",
-     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUNigel Farage, the Reform UK leader, has challenged Kemi Badenoch to ",
-     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
     },
     {
      "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
@@ -280,51 +320,11 @@
      "published": "2026-12-02T10:36:24+00:00",
      "summary": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
      "image": ""
-    },
-    {
-     "title": "Senate Democrats on Majority Leader Election",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmpId01xbldlNDBDZnBWWGF0WTN3ZHdRenFwNFh3VFBBQm1ScDg4d1hBZzZaVHhRWl9mRG9reTJsaVBPZGpiLWQwcjdNMHlWel9lQWVJei0tUGFqMGlYamVrVUNiZkt6aHE0eU1ySWMzR2ZuYTVkWDRhSFQ2X2tFRWllNy12QTJlaG5pbFhsRHJKZlROT1NuTTJldjZPTFE?oc=5",
-     "source": "C-SPAN",
-     "published": "2026-12-02T10:17:04+00:00",
-     "summary": "Senate Democrats on Majority Leader Election&nbsp;&nbsp;C-SPAN",
-     "image": ""
-    },
-    {
-     "title": "Election officials propose changes in Iowa\u2019s early voting law",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1Zxc1BTeUx3bDA2Q1l0Q3hWdk9wU1JmY2JDc2gxM2pFWXdISkUxVm1NRFU0V3BDTmY2UDBjbVo1LWdHZy1US1BUZU8za2xMdnhBVHZYdUJNUGdyaGwxNEdJUGhtUkJRU2JnZ2I3U0JfSnZJWTdRN2prLWY4MHdkUlAxZllSSWN5N2N5cUVaMWV4Rk9OLWZNWm10NzN0RzA?oc=5",
-     "source": "Radio Iowa",
-     "published": "2026-12-02T10:14:06+00:00",
-     "summary": "Election officials propose changes in Iowa\u2019s early voting law&nbsp;&nbsp;Radio Iowa",
-     "image": ""
-    },
-    {
-     "title": "Kansas sees most votes cast in gubernatorial election history",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xNzJVZHlIUjJrb29mNmV1M1dhOC1yZXk4U0Rfb1lGZFlDeHoxOWJ5MUhneXRDM2REVEVlemVuNXUtUjRlcldITzc2U1JTNEZZbWU2M3Vkb3JMdU56bnBkbEJDTzhPRExINXpiV0R3WHNHVE1a?oc=5",
-     "source": "Kansas City Star",
-     "published": "2026-12-02T10:08:00+00:00",
-     "summary": "Kansas sees most votes cast in gubernatorial election history&nbsp;&nbsp;Kansas City Star",
-     "image": ""
-    },
-    {
-     "title": "Nvidia\u2019s top lawyer helped shape US chip policy. Now lawmakers want answers",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlVRSThsdlAtSC13UF9nMndOOU5LVlpVZk9MeXhRUElJazJJbV9Gb1BfNVhZMDFVaGxwRzNHUDBpdHYwYU5ieEcySXAyY2V4cTl3X0NfMi1DZ0F3dk5ENVYyOHRIT1NWajlHTnN0MEZ4Zkc5U0JtMVVkSDNUWE9UQ3laUkp1d0VCTkZhOXF6elJjUQ?oc=5",
-     "source": "CNN",
-     "published": "2026-12-02T10:00:15+00:00",
-     "summary": "Nvidia\u2019s top lawyer helped shape US chip policy. Now lawmakers want answers&nbsp;&nbsp;CNN",
-     "image": ""
-    },
-    {
-     "title": "\u2018The election\u2019s over:\u2019 DeSantis calls for new rules after Amendment 3 passes",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2tGZzZ2T1FaSElmcFZrRWpTNG5uYm5xN21mMG5mRVhMM05tbmg5ZWU5TVdCX3dVREZQQlctNEtnckVmcXJzOVg0eEJrOEw4WVZvd2g2MWRvTUpLVEdYNUQxZ0c0WTdhUFVlV3pDTEJPZUF4YnptUmhIZi1TTU01ZjBwN0F6ZDRLbXpLd2UtZFl0emI2eFUtbWF2LUR3RnRweXdRWDlmMDZNNEt6M1FZVWM2ekVHaUFvWnVCU3BnZ1R4SF9Q?oc=5",
-     "source": "WKMG",
-     "published": "2026-12-02T10:00:01+00:00",
-     "summary": "\u2018The election\u2019s over:\u2019 DeSantis calls for new rules after Amendment 3 passes&nbsp;&nbsp;WKMG",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-02T11:12:40.810443+00:00",
+   "fetched_at": "2026-12-02T11:42:45.337683+00:00",
    "stale": false,
    "items": [
     {
@@ -333,14 +333,6 @@
      "source": "Al Jazeera",
      "published": "2026-12-02T06:02:06+00:00",
      "summary": "Iran&#039;s currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
-     "image": ""
-    },
-    {
-     "title": "Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal",
-     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T04:44:15+00:00",
-     "summary": "Iran&#039;s parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
      "image": ""
     }
    ]
