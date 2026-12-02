@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T04:41:21.159696+00:00",
+ "generated_at": "2026-12-02T04:41:35.625713+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-02T04:41:21.159664+00:00",
+   "fetched_at": "2026-12-02T04:41:35.625679+00:00",
    "stale": false,
    "items": [
     {
@@ -20,6 +20,14 @@
      "published": "2026-12-02T04:26:22+00:00",
      "summary": "A senior Republican lawmaker accused Nvidia CEO Jensen Huang of \u201cwillful blindness\u201d to national security risks on Tuesday after Huang denied disclosing secrets during an affair wit",
      "image": "https://s.france24.com/media/display/b01e1aa2-ee01-11f1-abf6-1991d4929b54/w:1024/p:16x9/AP26335490668594.jpg"
+    },
+    {
+     "title": "Tributes flow for Michael Caine, dead at 93",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T04:15:21+00:00",
+     "summary": "Tributes have been flowing in for British actor Michael Caine who died at age 93.",
+     "image": ""
     },
     {
      "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
@@ -108,19 +116,11 @@
      "published": "2026-12-02T02:52:13+00:00",
      "summary": "Pact will contribute to the Qatari-Saudi &#039;defence partnership and enhanced joint coordination&#039;, minister says.",
      "image": ""
-    },
-    {
-     "title": "US business leaders pay tribute to legendary investor Warren Buffett",
-     "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T02:30:39+00:00",
-     "summary": "Bill Gates and Tim Cook lead tributes to &#039;Oracle of Omaha&#039;.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-02T04:41:21.159681+00:00",
+   "fetched_at": "2026-12-02T04:41:35.625694+00:00",
    "stale": false,
    "items": [
     {
@@ -222,7 +222,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T04:41:21.159685+00:00",
+   "fetched_at": "2026-12-02T04:41:35.625698+00:00",
    "stale": false,
    "items": [
     {
@@ -232,6 +232,14 @@
      "published": "2026-12-02T04:40:45+00:00",
      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+     "title": "INSIGHT: French election pits nuclear expansion against a renewables-led transition (part 2)",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjlTOEs3bEs4aThNY1BlY3FkOEZRTFRpMUtuX2lkNi1pUGdfVXEzQ1Y1ZldoeGY0d2IzaDRvRlRHQXpUaUpLUmllaDVNNHV4VVJQQnUzRkhkTU1nVWZBamtNX1l2MzhlSkxlSDQ0aEx0QXFGZVlOQ01iM1pkVUVnTnpmZ1V0MHUyZVFjdWsxUkl6V3BTSUprRExnV2NEdmpvQWZJeWJFa0hwckpwaG9LblNtcm1NXzB1aHJCX3lubG9wekJYSjNldDl5M2hrWm1qSG9wd1NmR1FXdnJvSm9OTDNEVHktekRY?oc=5",
+     "source": "ICIS",
+     "published": "2026-12-02T04:28:34+00:00",
+     "summary": "INSIGHT: French election pits nuclear expansion against a renewables-led transition (part 2)&nbsp;&nbsp;ICIS",
+     "image": ""
     },
     {
      "title": "Papua New Guinea rejects Bougainville\u2019s bid for independence in \u2018defining moment\u2019 for Pacific nation",
@@ -311,14 +319,6 @@
      "source": "Dallas News",
      "published": "2026-12-02T02:52:18+00:00",
      "summary": "McKinney council calls May recall election on removal of four members&nbsp;&nbsp;Dallas News",
-     "image": ""
-    },
-    {
-     "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
-     "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T02:52:13+00:00",
-     "summary": "Pact will contribute to the Qatari-Saudi &#039;defence partnership and enhanced joint coordination&#039;, minister says.",
      "image": ""
     }
    ]
