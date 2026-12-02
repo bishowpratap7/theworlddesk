@@ -1,10 +1,42 @@
 {
- "generated_at": "2026-12-02T04:11:17.127464+00:00",
+ "generated_at": "2026-12-02T04:41:21.159696+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-02T04:11:17.127433+00:00",
+   "fetched_at": "2026-12-02T04:41:21.159664+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T04:40:45+00:00",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+     "title": "Nvidia chief accused of 'willful blindness' over US national security risks",
+     "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
+     "source": "\u00a9 Julia Demaree Nikhinson, AP",
+     "published": "2026-12-02T04:26:22+00:00",
+     "summary": "A senior Republican lawmaker accused Nvidia CEO Jensen Huang of \u201cwillful blindness\u201d to national security risks on Tuesday after Huang denied disclosing secrets during an affair wit",
+     "image": "https://s.france24.com/media/display/b01e1aa2-ee01-11f1-abf6-1991d4929b54/w:1024/p:16x9/AP26335490668594.jpg"
+    },
+    {
+     "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+     "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+     "source": "The Guardian",
+     "published": "2026-12-02T04:13:24+00:00",
+     "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chipsA top Republican lawmaker accused Nvidia chief Jensen Huang of \u201cwilful bl",
+     "image": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=140&quality=85&auto=format&fit=max&s=3b153dded54d289de30b7a79ecbcedde"
+    },
+    {
+     "title": "Papua New Guinea rejects Bougainville\u2019s bid for independence in \u2018defining moment\u2019 for Pacific nation",
+     "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+     "source": "The Guardian",
+     "published": "2026-12-02T04:11:43+00:00",
+     "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, ending a decades-long pursuit by Bougainville to secedePapua New Guinea\u2019s parliament has knocked back Bougainville\u2019s ",
+     "image": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=140&quality=85&auto=format&fit=max&s=fae709922797c44e5a291af318a34c2a"
+    },
     {
      "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
@@ -26,7 +58,7 @@
      "url": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
      "source": "The Guardian",
      "published": "2026-12-02T03:19:07+00:00",
-     "summary": "Police withdraw remaining charges after high-profile defendant pleads guilty to dangerous driving occasioning grievous bodily harm A high-profile Sydney Chinese woman has admitted ",
+     "summary": "Police withdraw remaining charges after high-profile defendant pleads guilty to dangerous driving occasioning grievous bodily harm A high-profile Sydney woman has admitted she was ",
      "image": "https://i.guim.co.uk/img/media/29d84847537150c3274e1d4c1805f04f15143664/786_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=42ac4ebf839553d6053e3656fd27dabc"
     },
     {
@@ -84,61 +116,13 @@
      "published": "2026-12-02T02:30:39+00:00",
      "summary": "Bill Gates and Tim Cook lead tributes to &#039;Oracle of Omaha&#039;.",
      "image": ""
-    },
-    {
-     "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-     "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T02:29:22+00:00",
-     "summary": "Officials have blamed &#039;malicious actors&#039; using AI-enabled tools, but further details have yet to be released.",
-     "image": ""
-    },
-    {
-     "title": "Lebanese soldier killed during Hezbollah protests",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T01:53:44+00:00",
-     "summary": "A Lebanese soldier was killed amid protests against the government\u2019s decision to prosecute 13 people.",
-     "image": ""
-    },
-    {
-     "title": "Two explosions rock Mexico\u2019s Zacatecas state amid cartel turf war",
-     "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T01:46:52+00:00",
-     "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
-     "image": ""
-    },
-    {
-     "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
-     "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-     "source": "The Guardian",
-     "published": "2026-12-02T01:35:43+00:00",
-     "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chipsA top Republican lawmaker accused Nvidia chief Jensen Huang of \u201cwilful bl",
-     "image": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=140&quality=85&auto=format&fit=max&s=3b153dded54d289de30b7a79ecbcedde"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-02T04:11:17.127450+00:00",
+   "fetched_at": "2026-12-02T04:41:21.159681+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "Ukraine-Russia war latest: UK summons diplomat after ambassador\u2019s residence hit in major daylight attack on Kyiv",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wVGo1VkF3YkxiV3RVMjk2eVVpNWxEc20yUkdqN2Q5MXFiLXVQTEpjSEhKM0tYdmswelVPSllnV3k2Y1I0dk0yX3d5emctY3YwZFlPc0tmMmJFUzRkdGJQM0w1YmZxT2lucElEb0dhYlZ0cURlaTVxWA?oc=5",
-     "source": "Yahoo News UK",
-     "published": "2026-12-02T03:55:00+00:00",
-     "summary": "Ukraine-Russia war latest: UK summons diplomat after ambassador\u2019s residence hit in major daylight attack on Kyiv&nbsp;&nbsp;Yahoo News UK",
-     "image": ""
-    },
-    {
-     "title": "Zelenskyy says Ukraine will expand long-range strikes to pressure Russia to end war",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0NjeWdHTGRmMVdJUkFFS3FCQmNlU1VVaWxIQjAzU2xyTXdmMTFFY1R6ZDd0TEc5OGQ1anJYTkxDOGZJRW9pU2h3M1VCM1FqQ0VtUTF5bnBiNHJ0ZGZIdTd1V0Vlc1Y2WGZzOXE1YlJSdk1jcXZPMExKdjY3a3pVaVZlVzRVTXpmdGE5N2VCSVY4RG1QeDJRSzNUMG9zUF9wQ3loMklLTG9TV0doQUwwU05QYUMzNGpVWjg5M0tmUXZRUQ?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "published": "2026-12-02T03:47:17+00:00",
-     "summary": "Zelenskyy says Ukraine will expand long-range strikes to pressure Russia to end war&nbsp;&nbsp;Anadolu Ajans\u0131",
-     "image": ""
-    },
     {
      "title": "Jared Kushner: Russia seeks way to end Ukraine war, senators told",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BX0JNS1lrMjB0cXJybzZXTHJZbzR1Uk9jXzhrMjduMXBzSzVGSUFPRGMwRU1DSU52YXZfN2ZhZDJPeDdTcHRtRm9lVHNNUC1VdGt6MUNkUElKRVQwSHBCeHpOZU1OS0RtekxKem13TmtRanVSRVRSUXBsVVp3dw?oc=5",
@@ -218,19 +202,83 @@
      "published": "2026-12-02T01:46:52+00:00",
      "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
      "image": ""
+    },
+    {
+     "title": "Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+     "source": "The Guardian",
+     "published": "2026-12-02T01:31:11+00:00",
+     "summary": "Billionaire investor gave shareholders his best business advice in his pithy annual letters \u2013 here\u2019s a pick of his sharpest tipsWarren Buffett, investor and philanthropist, dies ag",
+     "image": "https://i.guim.co.uk/img/media/a359eccb6c6949a0afa2bb03bf71d59994bcb389/50_0_2920_2336/master/2920.jpg?width=140&quality=85&auto=format&fit=max&s=06d33b3899a791af22f5986525410669"
+    },
+    {
+     "title": "Warren Buffett, legendary investor, dies at 96",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T01:21:28+00:00",
+     "summary": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T04:11:17.127453+00:00",
+   "fetched_at": "2026-12-02T04:41:21.159685+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T04:40:45+00:00",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+     "title": "Papua New Guinea rejects Bougainville\u2019s bid for independence in \u2018defining moment\u2019 for Pacific nation",
+     "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+     "source": "The Guardian",
+     "published": "2026-12-02T04:11:43+00:00",
+     "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, ending a decades-long pursuit by Bougainville to secedePapua New Guinea\u2019s parliament has knocked back Bougainville\u2019s ",
+     "image": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=140&quality=85&auto=format&fit=max&s=fae709922797c44e5a291af318a34c2a"
+    },
+    {
+     "title": "RSNA Gov. relations committee eyeing opportunities for shaping policy",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON0hxb1lZbmxHSDg4LWlYZ084SW96X01yRldLQVZhSi00SENZSTkyUUxLb2RXbVJLcmY3UzMxVkhhZU83TXVJTzFBRmhMaUVmRk9OV1pOOUFBaWpVaWtsSS1HV2N6NXRrNUJiZ1AzS0lEQVh5Z0FkaWZPdnVrM0oyNkFhZ3VXUUNEWkFmZ2hILV9VNGN2S2d6dzdrNnRaRi1PeFZNLVJGSWF2U21VWTluVE1yWFBsQ1N2LWlmN3FvaUZTT2Y1di1Nb0p2cXVxUTAzb09xMlFXQWFoOFE?oc=5",
+     "source": "AuntMinnie",
+     "published": "2026-12-02T04:07:30+00:00",
+     "summary": "RSNA Gov. relations committee eyeing opportunities for shaping policy&nbsp;&nbsp;AuntMinnie",
+     "image": ""
+    },
+    {
+     "title": "Researchers help to shape new AI publishing policy",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nRU9sQWFRUU1vOXQzZmo0M3l2ajdWQTVSazh5TWUzNVVUMVl3RmlwUlBZQXA1WU5NVEhmSU5EMmoyUTNuYnpGV2dGVjNNZWppWVZ1a1RpRFNOMGlURkI2YVltN3NTYURtLVVSNE53?oc=5",
+     "source": "Tech Xplore",
+     "published": "2026-12-02T04:00:04+00:00",
+     "summary": "Researchers help to shape new AI publishing policy&nbsp;&nbsp;Tech Xplore",
+     "image": ""
+    },
+    {
+     "title": "Runoff election results roundup for Northwest Arkansas",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXZRbjZhTlVudEwyNGZaUHEyMVZobHBIVHpaYmVQV194N0ZxRFhYZ2lPNzNiWUVLa2luNGVXTG9FU2RvMEVlT3BaZEpObGhFcGhXRnRQZVZHdkltbmpfeFVDRjdHbDMwOXh4UWM3Q2VVLThjbUFqZktZMEtEMEJROGxLYWdXZ1AweVB5Z2dBTHVxcGs?oc=5",
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "published": "2026-12-02T04:00:00+00:00",
+     "summary": "Runoff election results roundup for Northwest Arkansas&nbsp;&nbsp;Northwest Arkansas Democrat-Gazette",
+     "image": ""
+    },
     {
      "title": "Gwen Agho wins Hinds County DA runoff election",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWJwNVJTbXYtMHhHeGZfWDM3MkxRdGxEeDEybnBMdFBoTlJjSUxxTkh6cUVHeUlKbm9mN0pIYV82X3lRdHR4WW15MU5SVjJpb0dVblBkTXBtLWR2UTRLR29pTVZqNU81N0xGU3JWcHdZZFdiTU9yMGVxSzJIZnVPdG9PYjB2MGRwTlHSAY8BQVVfeXFMTUFfSm5kWGRmWVVOMlJVbzRrckNDTzBjclhVRDh6dklrMFU4S3hyOF91NGJWaVE4RDdfaHZaamk0T1I3d292MHpvbzduZ1lySENHUHlYY3U0MDhXeDZaZTlQbmZUY3NmSVlURHA3bzBWRVpNTFVOUHNDb2l3YVUxNnZBSUd1ZG5kTEN0VkZ6UWs?oc=5",
      "source": "WJTV",
      "published": "2026-12-02T03:53:17+00:00",
      "summary": "Gwen Agho wins Hinds County DA runoff election&nbsp;&nbsp;WJTV",
+     "image": ""
+    },
+    {
+     "title": "State AGs Rob Bonta and Derek Brown on enforcing tech policy",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjJWS1hkNE5icWVLUFJ3eHNEN0JKOFJIQ3FKMkU4ZzFrUm4zX2Ewd1FUbHNSbWhSRFYtUDZrVHRPdG1QUzRZZUdXemVPSUloU19VdEQ5cUp1Rlk5RWc4MDYwakxnT1dnVUgwQmVBUV9jT0QtN0xUQ19lZjNPLWpZanRZUTR1c3ZTMzdobUd4UzJYY3F3SFhJV05QMll6OTBtWC1DQUphY2ZHS3B1ZWR3?oc=5",
+     "source": "Politico",
+     "published": "2026-12-02T03:46:02+00:00",
+     "summary": "State AGs Rob Bonta and Derek Brown on enforcing tech policy&nbsp;&nbsp;Politico",
      "image": ""
     },
     {
@@ -258,67 +306,19 @@
      "image": ""
     },
     {
+     "title": "McKinney council calls May recall election on removal of four members",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXJLRHZvNlJMVkhzRV8yeklRS1pONTlVRkF4SXVfRS00NFVtYmVhaHlhVVVMdkdFN29jVUF3Uy12OEtkM3dFN0EzeGtYZHVVdHJ6LUtkeGo4Tkh1S1ljZFgtRzFIMm55R1hqQUZTUVdiSlY4ejRzR2VHSEZmV1lrQ0lURC1WeTd3VnZ6QmoyTjVaSFkwc0hoQzV6MVdDUnRudjF1OXZUSDE?oc=5",
+     "source": "Dallas News",
+     "published": "2026-12-02T02:52:18+00:00",
+     "summary": "McKinney council calls May recall election on removal of four members&nbsp;&nbsp;Dallas News",
+     "image": ""
+    },
+    {
      "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
      "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-02T02:52:13+00:00",
      "summary": "Pact will contribute to the Qatari-Saudi &#039;defence partnership and enhanced joint coordination&#039;, minister says.",
-     "image": ""
-    },
-    {
-     "title": "Spain\u2019s election: A victory for the right or a defeat for the establishment?",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1IxV19MUjhPZWpROHAxek03R3lYSkJXM2ttM05qLTN1RDhVN2c2a0haZ241LVBqdGRIVzV2UkdqOFFoWnlRX09OMUFWZC1YTC1COHNZT2ctdGRyS2J2SmltbGZodi1Yb2hCSDE4S0FqbXdHQS1XaFNoR3FpdGhwaFZlbF9ZTTZnLWlCQWVyQ0JJenhFTmE0UmtQaVpHUmhKcWxMRlJZMFA?oc=5",
-     "source": "EPC, European Policy Centre",
-     "published": "2026-12-02T02:47:05+00:00",
-     "summary": "Spain\u2019s election: A victory for the right or a defeat for the establishment?&nbsp;&nbsp;EPC, European Policy Centre",
-     "image": ""
-    },
-    {
-     "title": "Firing of top Lucas County election officials expected; state team to arrive Wednesday for oversight",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNV2FvemN4cUxmYVFmb1ZXMlZzbFFnM1F1aWxfVWxSNXJ4U2NlMjFlOWM4WEQ0Tkh6bmhGdmtWOVFNUnoteUZ4QjVHemN5NThpdDNJZTdpV2QyZGFaUmFjVXNqYVAxMW1hakN0OW9RSGljNGJURlhyUkw3ZWNCckQ2Vm5tTTY0TXlDRW5WV2lkNm03UzZxdFN5ZWJEc0w3N0xuWU1KTXhPMDdtZUI2NHR3X0xldGFjUExfUGNDaGt5M2FkYUFPcW9OSFhSb3BYa1JxM0JKek9sdE5naDB0Z3RNMmI5Z19LTXkzd2MwZjl3SjlKSHd3WHVhdEsydFpFeXc5dnZiRjlfcw?oc=5",
-     "source": "wtol.com",
-     "published": "2026-12-02T02:43:00+00:00",
-     "summary": "Firing of top Lucas County election officials expected; state team to arrive Wednesday for oversight&nbsp;&nbsp;wtol.com",
-     "image": ""
-    },
-    {
-     "title": "RESULTS: Arkansas 2026 runoff elections",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT01sNnRjbUlVVzNEelhIQ3VJWTRKc0NuQVJWRG8yeVVldXVXSlhFcEsxbDhvcXRnRXN0Y0l0Z3BiUW1XSjV0Mm84Nmlfanl2Q2NlOUFra1EtWmlGdHp5LVNkRGY2MHdsbi03b180bThSMnFKQ3dtVlR2UTU1eXJDLUZaRQ?oc=5",
-     "source": "khbs",
-     "published": "2026-12-02T02:31:12+00:00",
-     "summary": "RESULTS: Arkansas 2026 runoff elections&nbsp;&nbsp;khbs",
-     "image": ""
-    },
-    {
-     "title": "At 91, Shaktoolik Election Judge Encourages Young Alaskans to Vote",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmRoY3NkTzAzMUg3a1pESXl6WFJ0REQyRHRyNGN2dVlkZ3hHRUhhM2hwMFVYd3ZEOTE3SFJESExKMmRGLWh5ZDJRejBRdGoxd2MxVnJwZERGU0VPUDd4eUU5NHRGc1RxNTZNTGpyLWZ3Rk5US3NrVzhKOW5nUXJ0QWFjLUVINFByTlp3VFl2dzlqZlRTdWVpU1ZB?oc=5",
-     "source": "KNOM Radio Mission",
-     "published": "2026-12-02T02:27:39+00:00",
-     "summary": "At 91, Shaktoolik Election Judge Encourages Young Alaskans to Vote&nbsp;&nbsp;KNOM Radio Mission",
-     "image": ""
-    },
-    {
-     "title": "Recount upholds Alaska state Rep. Garret Nelson\u2019s election by three votes",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaldqYWZXMVFnb0ZzOFB2dnVkVHloY1ZoTzg5X3dYTWJXdW1GeWxOZW5BYl8tNERCajZwQzNKSTNUMDhablRGR1hFalBfeGgxTE5xUkdEQ0w2OTVYdmo4elpDajR6TUZuNnFhelh2eE5tamU0MTdOeDhSaUtkQ1lTLTdEMEtmd3FreEhCeWFUOUxNdTN1NGdNb2l6YThaTDQzaGlsVkhKcnJKUmc2?oc=5",
-     "source": "Alaska Beacon",
-     "published": "2026-12-02T02:12:49+00:00",
-     "summary": "Recount upholds Alaska state Rep. Garret Nelson\u2019s election by three votes&nbsp;&nbsp;Alaska Beacon",
-     "image": ""
-    },
-    {
-     "title": "Ohio county finds hundreds of missing ballots that appear to change an election result",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjkxTnpUR181bDNCSG5ONGRXTnRia1hXVFBTandjTjdwSDdJS2N4VVRtenRGUEo4TWdsUldFQjkzVmE0cnpXaEdNOXJIeGRjMnVUSDN6alBReWpYd21Jb1FXellkTXJoTTJ1M3NLLWcteDJKMFBGdGdhUlkxTWZ4V043c05GOGJhWDUzY09lVnRpb19zc3FEM3Btc3lxNVprYmt2c3dXcm0zV2tKM1F6bnptT19hc05KeEsyLS10S3JibE0?oc=5",
-     "source": "NBC News",
-     "published": "2026-12-02T02:09:00+00:00",
-     "summary": "Ohio county finds hundreds of missing ballots that appear to change an election result&nbsp;&nbsp;NBC News",
-     "image": ""
-    },
-    {
-     "title": "Thomas County elects Otis Boyd as District 6 Commissioner in runoff election",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1ZtQzgxQnQ4aGN0U29OUVVwU2FDUC1ERjdhby1GTy1nd1hycEJfTGdCNkh1ZFJaN2hQbkpVdVk1VEZqMDg5cEE0SGd4U3RtbGI1UGhmbFNJS2Y2bDg1M1dEalo4TVktSlZ1SGgwR28zRXRnZmY4MkVrZDEtOF9LY0Qxa3pKWTdxdlRBdWk5VE1LWFB6UzBZR3RmbW9HNWpkUVMtMtIBuAFBVV95cUxNcHVvQmR1M0Z5eVRQX01uX2RMblA3LXVDMzM0cTcyZHY5ajZEUVZsOEhFcFU4VjNYb2p1S1ZseXc5QUlfamVqWGg1NzV2WHlQQzBlU0EwRXZUSnZRcnVNUHJFdjZVOHhMc1hvMnlaQmtlZnpyd1hKWFJqS2c2ZkFIcEtwMElxOFB6azQzNkpzV0ZkeEp0ZnAwaTdodHFCTFpqaTRqZnZDUEd4R1VRd3NkWGI3TlJMODV4?oc=5",
-     "source": "WCTV",
-     "published": "2026-12-02T01:57:00+00:00",
-     "summary": "Thomas County elects Otis Boyd as District 6 Commissioner in runoff election&nbsp;&nbsp;WCTV",
      "image": ""
     }
    ]
