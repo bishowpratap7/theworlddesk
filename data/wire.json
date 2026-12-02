@@ -1,230 +1,294 @@
 {
- "generated_at": "2026-12-02T15:13:30.123372+00:00",
+ "generated_at": "2026-12-02T15:43:33.818940+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-02T15:13:30.123339+00:00",
+   "fetched_at": "2026-12-02T15:43:33.818912+00:00",
    "stale": false,
    "items": [
     {
-     "title": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
-     "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
-     "source": "\u00a9 Maria Ximena, AP",
-     "published": "2026-12-02T15:04:31+00:00",
-     "summary": "A boat carrying migrants from Senegal to Europe capsized off Mauritania, \u200bkilling at least 100 people, the International Organisation for Migration (IOM) reported on Wednesday. A S",
-     "image": "https://s.france24.com/media/display/54ab8f8a-ee5e-11f1-ad41-f9cf020caef6/w:1024/p:16x9/AP24232424807145.jpg"
-    },
-    {
-     "title": "South Africa police investigate after 122 bodies found in Cape Town",
-     "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T14:53:53+00:00",
-     "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
-    },
-    {
-     "title": "Baby dies of measles, marking fourth deadly case in Wisconsin this year",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:47:06+00:00",
-     "summary": "The death is the US state\u2019s first reported fatality in decades from congenital measles, passed to infants before birthAn infant in Wisconsin has died from congenital measles, marki",
-     "image": "https://i.guim.co.uk/img/media/36ce7f09204a4780bba37a4a5dbd8e0bc2ce91dc/455_0_6551_5240/master/6551.jpg?width=140&quality=85&auto=format&fit=max&s=0301b6c0742818bd61f34607f3063a48"
-    },
-    {
-     "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-     "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
+     "title": "What\u2019s behind Netanyahu\u2019s call for protests against Eisenkot\u2019s coalition?",
+     "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-02T14:45:00+00:00",
-     "summary": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
+     "published": "2026-12-02T15:26:09+00:00",
+     "summary": "Netanyahu calls for &#039;Zionist unity&#039; as opponents warn against violence.",
      "image": ""
     },
     {
-     "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China \u2013\u00a0live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:43:50+00:00",
-     "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of \u2018wilful blindness\u2019Sign up for the Breaking News US emailHoward Lutnick, the US commerce s",
-     "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873"
+     "title": "FRANCE 24's 20th anniversary: Reporting from Rome and the Vatican with Seema Gupta",
+     "url": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-from-rome-and-the-vatican-with-seema-gupta",
+     "source": "France 24",
+     "published": "2026-12-02T15:24:57+00:00",
+     "summary": "As France 24 marks its 20th anniversary on December 6, we look back at two decades of international news reporting through the eyes of our 200 correspondents around the world. From",
+     "image": "https://s.france24.com/media/display/85f14f4a-ee62-11f1-b8e8-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-153204-153326-CS.jpg"
     },
     {
-     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
+     "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T15:24:09+00:00",
+     "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, is suspected of money laundering, which she denies.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+    },
+    {
+     "title": "Russian drone strikes near entrance to German embassy in Kyiv, Ukraine says \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T14:41:55+00:00",
-     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
-     "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
+     "published": "2026-12-02T15:23:35+00:00",
+     "summary": "The incident this afternoon comes a day after a Russian drone damaged the residence of the UK ambassador in KyivOh \u2013 interesting.US secretary of state Marco Rubio is now speaking a",
+     "image": "https://i.guim.co.uk/img/media/755601fd4fe60da55e4a7ff7742b775db37248c9/453_0_4530_3624/master/4530.jpg?width=140&quality=85&auto=format&fit=max&s=0464178ab856450235bd99570937e42c"
+    },
+    {
+     "title": "2027 French presidential race: Lisnard makes unexpected breakthrough in new poll",
+     "url": "https://www.france24.com/en/video/20261202-2027-french-presidential-race-lisnard-makes-unexpected-breakthrough-in-new-poll",
+     "source": "France 24",
+     "published": "2026-12-02T15:22:46+00:00",
+     "summary": "A new opinion poll has shaken up the race for France's 2027 presidential election, putting a previously less prominent figure in the spotlight. David Lisnard, the mayor of Cannes, ",
+     "image": "https://s.france24.com/media/display/665e4a64-ee5a-11f1-82d0-1991d4929b54/w:1024/p:16x9/EN-20261202-141129-141546-CS.jpg"
+    },
+    {
+     "title": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
+     "url": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
+     "source": "France 24",
+     "published": "2026-12-02T15:21:12+00:00",
+     "summary": "On December 6, FRANCE 24 will celebrate 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mar",
+     "image": "https://s.france24.com/media/display/727c9ac4-ee5c-11f1-9940-f9cf020caef6/w:1024/p:16x9/EN-20261202-141632-141804-CS.jpg"
+    },
+    {
+     "title": "How parents can use AI to their advantage",
+     "url": "https://www.france24.com/en/tv-shows/entre-nous/20261202-how-parents-can-use-ai-to-their-advantage",
+     "source": "France 24",
+     "published": "2026-12-02T15:19:55+00:00",
+     "summary": "Parents are bombarded with talk of AI \u2013 whether in the form of discussion on AI chatbots, the use of AI in schools, how AI can be used for homework and more. One thing is clear: AI",
+     "image": "https://s.france24.com/media/display/55beb9bc-ee61-11f1-ba81-f9cf020caef6/w:1024/p:16x9/capture-ad341b6c.jpg"
     },
     {
      "title": "Burnham accuses Badenoch of ranting, after she claims Labour\u2019s education reforms \u2018evil\u2019 \u2013 UK politics live",
      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T14:38:22+00:00",
+     "published": "2026-12-02T15:19:48+00:00",
      "summary": "PM accuses the Conservatives of building a system \u2018for some schools and some children, not all\u2019Ed Miliband, the foreign secretary, has announced that Britain will be the first Nato",
      "image": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=25dee397917587800258c3921a493bcb"
     },
     {
-     "title": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns at NATO",
-     "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
-     "source": "\u00a9 Nicolas Tucat, AFP",
-     "published": "2026-12-02T14:37:04+00:00",
-     "summary": "US Secretary of State Marco Rubio said Wednesday that the Ukraine war could spread beyond its borders as Poland urged its NATO allies to consider allowing it to intercept Russian m",
-     "image": "https://s.france24.com/media/display/f30c0f80-ee48-11f1-ae79-1991d4929b54/w:1024/p:16x9/dd4a60d84313245617540fdd69f99eca8a90a9c1.jpg"
-    },
-    {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T14:36:57+00:00",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
-    },
-    {
-     "title": "Remains found in Michigan home identified as 4 women who vanished about a decade ago",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/missing-michigan-women-found",
+     "title": "Top Nvidia lawyer faces lawmakers as Lutnick reverses course and agrees to Senate hearing \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T14:16:18+00:00",
-     "summary": "\u2018We hope this brings a measure of peace and the certainty\u2019 they are not forgotten, police say of the homicide victimsFour bodies found in a house in Michigan were women who disappe",
-     "image": "https://i.guim.co.uk/img/media/7b622ffcb234a598413a9655105e3d4b72f0cff8/529_70_1000_801/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=2c20f49de7248fef64f6e0ee0c240a09"
+     "published": "2026-12-02T15:18:57+00:00",
+     "summary": "Tim Teter, Nvidia general counsel, answers questions day after Jensen Huang; Trump\u2019s commerce secretary agrees to testimony after subpoena threatSign up for the Breaking News US em",
+     "image": "https://i.guim.co.uk/img/media/09b5d5061e305c7b68032d2541cd9eed1513e958/503_0_3649_2921/master/3649.jpg?width=140&quality=85&auto=format&fit=max&s=22f6872976b70b87b1b6f14739341cd5"
     },
     {
-     "title": "Albania uses Israeli drones to curb protests",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+     "title": "Haiti presidential candidate Martine Mo\u00efse in 'fight for justice' for her slain husband",
+     "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261202-haiti-presidential-candidate-martine-mo%C3%AFse-in-fight-for-justice-for-her-slain-husband",
+     "source": "France 24",
+     "published": "2026-12-02T15:16:31+00:00",
+     "summary": "In an interview with FRANCE 24, Haitian presidential candidate Martine Mo\u00efse said she would continue her \"fight for justice\" for her husband, former president Jovenel Mo\u00efse, who wa",
+     "image": "https://s.france24.com/media/display/70a24b7a-ed96-11f1-8d9a-f9cf020caef6/w:1024/p:16x9/ENTRETIEN-MARTINE-MOISE-POUR-MIX.jpg"
+    },
+    {
+     "title": "Russia says detained Japanese reporter was not operating as a journalist",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-02T14:11:00+00:00",
-     "summary": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend.",
+     "published": "2026-12-02T15:16:28+00:00",
+     "summary": "Foreign Ministry accuses Yuki Imai of acting &#039;counter to the stated objectives of journalistic work&#039;.",
      "image": ""
     },
     {
-     "title": "CAF Awards 2026 live: Winners, reactions and latest news",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T14:05:19+00:00",
-     "summary": "Follow our news and the winners&#039; announcement from the 2026 CAF Awards ceremony in Lagos, Nigeria, at 18:00 GMT.",
-     "image": ""
+     "title": "From Bordeaux to Bollywood: French wine producers look to uncork Indian market",
+     "url": "https://www.france24.com/en/video/20261202-from-bordeaux-to-bollywood-french-wine-producers-look-to-uncork-indian-market",
+     "source": "France 24",
+     "published": "2026-12-02T15:16:22+00:00",
+     "summary": "Top French wine producers are hoping to uncork India's vast but largely untapped market, as a planned EU-India trade deal promises to slash import tariffs and make French wines mor",
+     "image": "https://s.france24.com/media/display/20da40e4-ee5d-11f1-a958-1991d4929b54/w:1024/p:16x9/EN-20261202-141823-142002-CS.jpg"
     },
     {
-     "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:00:35+00:00",
-     "summary": "Multi-buy offers might offer customers \u2018illusion of saving\u2019 when in fact they are spending more than when individual items on special, one expert saysGet our breaking news email, f",
-     "image": "https://i.guim.co.uk/img/media/f2ed389fe545b2cff9bf082f8401c5f2e0acd39d/283_869_2372_1898/master/2372.jpg?width=140&quality=85&auto=format&fit=max&s=3f13e0e997ed9eaa9c425eae7027468d"
+     "title": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
+     "url": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
+     "source": "France 24",
+     "published": "2026-12-02T15:14:47+00:00",
+     "summary": "NATO chief Mark Rutte said on Tuesday that a \"desperate\" Russia \u200bwas pursuing a \"reckless campaign of aggression\" against the alliance but would not succeed as its members were str",
+     "image": "https://s.france24.com/media/display/4dfb4c6a-ee5f-11f1-bba4-f9cf020caef6/w:1024/p:16x9/EN-20261202-150148-150325-CS.jpg"
     },
     {
-     "title": "Olivia was raped by fellow soldiers. A new inquiry will examine why military sexual violence is \u2018systemic\u2019",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/olivia-was-raped-by-fellow-soldiers-a-new-inquiry-will-examine-why-military-sexual-violence-is-systemic-ntwnfb",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:00:34+00:00",
-     "summary": "Use of technology to perpetrate violence in the defence force will feature in inquiry led by former senator Natasha Stott DespojaGet our daily political email, free app or daily ne",
-     "image": "https://i.guim.co.uk/img/media/3c2d9104a9a019cf58f820448749d146222d725a/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=e34c67e698268db5160ddfea363700fb"
+     "title": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
+     "url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china",
+     "source": "France 24",
+     "published": "2026-12-02T15:12:14+00:00",
+     "summary": "Nvidia CEO Jensen Huang's grilling at a closed-door Congressional committee hearing Tuesday is shining further light on how the company's high-end technology has been smuggled into",
+     "image": "https://s.france24.com/media/display/a6cce5be-ee60-11f1-92fe-1991d4929b54/w:1024/p:16x9/EN-20261202-151859-152046-CS.jpg"
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-02T15:13:30.123355+00:00",
+   "fetched_at": "2026-12-02T15:43:33.818926+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Rubio Warns Of Russia-Ukraine War Spreading",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFBvR3hEa2VnTm1IQkRyMjNSODdCdUF5NHpzSl9FUkxaRHpoc0lIU2pQWUNsWXQxdVJMVzNhczhLdERFZ3VZeFBwNXJFWGlQd2dwZWZBeUpSNWR5SDQ2NnBSejYtbDdiV0JjdUpNdVg4TVpwbG9zb2Nqb2JRUGxkYURPUE1feExzYnpNWGJmYw?oc=5",
-     "source": "102.5 WDVE - Home of the Pittsburgh Steelers",
-     "published": "2026-12-02T15:00:27+00:00",
-     "summary": "Rubio Warns Of Russia-Ukraine War Spreading&nbsp;&nbsp;102.5 WDVE - Home of the Pittsburgh Steelers",
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TNU1LX0s3aVZqZ3dIYk5MVXpOeTZHYU03aVotLUZyMGZyRGM3V1N0X3NheXN0TmRubDdNV2J5VG5laDhucFg2bnBlRkc4eHR0c3VVci1QbVhlQUE?oc=5",
+     "source": "BBC",
+     "published": "2026-12-02T15:39:51+00:00",
+     "summary": "Rubio warns Ukraine war risks spreading into other countries&nbsp;&nbsp;BBC",
      "image": ""
     },
     {
-     "title": "Risk of Ukraine war spillover with 'unimaginable dangers'",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XZ1VqVEtIUWFyQlRoY0E1ejlLdHBibVdaMHhnbGxNQVpjZ2k2eG5oSVM3bGlxaTRKWHZqandUbk5jeFczd3phaHJ3S0U1YUlsaXY2RjlqNHpBVThJV1Rvd0VndEVTeUFVMUR0cGFhcDRIUHZPLVE?oc=5",
-     "source": "RTE.ie",
-     "published": "2026-12-02T15:00:00+00:00",
-     "summary": "Risk of Ukraine war spillover with 'unimaginable dangers'&nbsp;&nbsp;RTE.ie",
+     "title": "Russia summons Albanian, Libyan envoys over Ukrainian strikes on vessels in Libya",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDlvc0lua3MzbkhHdEZMeHZTSGdSaGxFa3NJd0VTM0NaeVhtZUpYV01GczVfSW93SkVFVXBzT0JLYzFVem5helZ5WEpHTEtKWklMUTkxLVg5RjBjUGtnYnNoM2xFMFRhREJPV1VCOWVwbUxWcDctRnpOXy1TTTA4STRXVDUzOEtuM0pqSFhRbGpfY1pKLVdYeUJSQ3dSZjZYSE93YXQ5SU9wdTlTNFBHdVNkMnNSdGgz?oc=5",
+     "source": "Anadolu Ajans\u0131",
+     "published": "2026-12-02T15:38:45+00:00",
+     "summary": "Russia summons Albanian, Libyan envoys over Ukrainian strikes on vessels in Libya&nbsp;&nbsp;Anadolu Ajans\u0131",
      "image": ""
     },
     {
-     "title": "Rubio warns of \u2018unimaginable\u2019 dangers of Ukraine war spreading",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGFhVkRaYWtaeS00MlAzUkd6bHRGb0YtMnNsakFZdzdRUWVGSURTOEFCMmVtQ2pLQThzSXc3XzJXZmUyY28zbUpTTGY1bHNlVDRfYkFUR3hwbWhNeVI5OG5YWUhCWENQOGZVMTFZQ3NYeDJRR2FYVVl4NlFud0xvRW42YnQ?oc=5",
-     "source": "CNN",
-     "published": "2026-12-02T14:58:13+00:00",
-     "summary": "Rubio warns of \u2018unimaginable\u2019 dangers of Ukraine war spreading&nbsp;&nbsp;CNN",
+     "title": "\u2018Most successful year\u2019: Ukraine gains momentum as Russian casualties mount",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWxjLVZBSy10dm10NWk4T3RLOFJsZXhFcENhVGo4RG41RjNtTVQ3QUZNRENHbGRmTXlGWldWcE5BZUN4aW5rM2w4N2lvdTV3a0VDRzBRcDNwNnBaX2FNYUpfTTYzLUlVVkt3dXBlX0FrRXNhdVE2d2M5Ni16X0tvSmFZdHp4OWtQekp5eXRsZWlGanNNTXFma3dEcVduR3RuVEdSSDk2Mm9yXzc3?oc=5",
+     "source": "TVP World",
+     "published": "2026-12-02T15:33:00+00:00",
+     "summary": "\u2018Most successful year\u2019: Ukraine gains momentum as Russian casualties mount&nbsp;&nbsp;TVP World",
      "image": ""
+    },
+    {
+     "title": "What\u2019s behind Netanyahu\u2019s call for protests against Eisenkot\u2019s coalition?",
+     "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T15:26:09+00:00",
+     "summary": "Netanyahu calls for &#039;Zionist unity&#039; as opponents warn against violence.",
+     "image": ""
+    },
+    {
+     "title": "Russian drone strikes near entrance to German embassy in Kyiv, Ukraine says \u2013 Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T15:23:35+00:00",
+     "summary": "The incident this afternoon comes a day after a Russian drone damaged the residence of the UK ambassador in KyivOh \u2013 interesting.US secretary of state Marco Rubio is now speaking a",
+     "image": "https://i.guim.co.uk/img/media/755601fd4fe60da55e4a7ff7742b775db37248c9/453_0_4530_3624/master/4530.jpg?width=140&quality=85&auto=format&fit=max&s=0464178ab856450235bd99570937e42c"
     },
     {
      "title": "Rubio warns of a growing risk of war in Ukraine spreading to other countries",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
      "source": "The Washington Post",
-     "published": "2026-12-02T14:48:43+00:00",
+     "published": "2026-12-02T15:21:42+00:00",
      "summary": "Rubio warns of a growing risk of war in Ukraine spreading to other countries&nbsp;&nbsp;The Washington Post",
      "image": ""
     },
     {
-     "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-     "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T14:45:00+00:00",
-     "summary": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
-     "image": ""
-    },
-    {
-     "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China \u2013\u00a0live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:43:50+00:00",
-     "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of \u2018wilful blindness\u2019Sign up for the Breaking News US emailHoward Lutnick, the US commerce s",
-     "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873"
-    },
-    {
-     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T14:41:55+00:00",
-     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
-     "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
+     "title": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
+     "url": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
+     "source": "France 24",
+     "published": "2026-12-02T15:21:12+00:00",
+     "summary": "On December 6, FRANCE 24 will celebrate 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mar",
+     "image": "https://s.france24.com/media/display/727c9ac4-ee5c-11f1-9940-f9cf020caef6/w:1024/p:16x9/EN-20261202-141632-141804-CS.jpg"
     },
     {
      "title": "Burnham accuses Badenoch of ranting, after she claims Labour\u2019s education reforms \u2018evil\u2019 \u2013 UK politics live",
      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T14:38:22+00:00",
+     "published": "2026-12-02T15:19:48+00:00",
      "summary": "PM accuses the Conservatives of building a system \u2018for some schools and some children, not all\u2019Ed Miliband, the foreign secretary, has announced that Britain will be the first Nato",
      "image": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=25dee397917587800258c3921a493bcb"
     },
     {
-     "title": "Rubio flags danger of Ukraine war spreading to other countries",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajhvMzN0Y29mMDE1ZWtZd3hialRBUHdPNVQyNVF3Ukl2aUl5TXNOVV9tb2pQVUsyMFN0eUZHdXBPQ09FMGVsODIzZ1JDb1pUVXU5MnVCdlQwZkZCamVOOTItNkFOUVBaSWFkbWlEaWNKMmpnaGNlY0hwYS01Ym9SR3p3SUYyWGtjSVZGWVNHVVlWT3VUb09qYXNzbHBzeTNHZTQ0eEstMVRPWDY3S3JpTF9QeXc?oc=5",
-     "source": "The National",
-     "published": "2026-12-02T14:37:30+00:00",
-     "summary": "Rubio flags danger of Ukraine war spreading to other countries&nbsp;&nbsp;The National",
+     "title": "APTOPIX Russia Ukraine War",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlZVSjRRS2lVSGsydUFjbzZrZE82cHBxVTk2QnVUdXlWVlhoSUs0eUxQRFZLWGRxZ2pvRXZZZUttTGstdURtMmRGLVJjUEFGWkNQM0M1NkstTFpydXJkYjRhdE44eUM4VG0tSDhWbnZxOUp2WVZySmRHaGpwenl0OEFRZTFaYUMxSzl5RFU0MGFyLVVUMXBfTndsbHFhSkJnSlNJMEpicHlTVlFLZU1TNEg0UQ?oc=5",
+     "source": "Idaho State Journal",
+     "published": "2026-12-02T15:16:53+00:00",
+     "summary": "APTOPIX Russia Ukraine War&nbsp;&nbsp;Idaho State Journal",
      "image": ""
     },
     {
-     "title": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns at NATO",
-     "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
-     "source": "\u00a9 Nicolas Tucat, AFP",
-     "published": "2026-12-02T14:37:04+00:00",
-     "summary": "US Secretary of State Marco Rubio said Wednesday that the Ukraine war could spread beyond its borders as Poland urged its NATO allies to consider allowing it to intercept Russian m",
-     "image": "https://s.france24.com/media/display/f30c0f80-ee48-11f1-ae79-1991d4929b54/w:1024/p:16x9/dd4a60d84313245617540fdd69f99eca8a90a9c1.jpg"
-    },
-    {
-     "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVNQR3JVbXdEdTZZODZIMmw0SnhJUHBxd1dMRE93RXloZTVRandFbDB1cWFTYWRiR1dmQ1NscThEMUI3QmJDMEU4NW9QMGUzMHI2MHFCZlFRUFRWcENIdS1MclljYnltQ2dZQUpCb09UcFNubnlwWjNQN0I5RTJOd3k5cmd6cTB0VVJaMG82dFhUTjd6aHFtX0dwNHE?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-02T14:28:57+00:00",
-     "summary": "Ukraine Women Raped by Russian Soldiers Seek Justice&nbsp;&nbsp;The New York Times",
+     "title": "Russia says detained Japanese reporter was not operating as a journalist",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T15:16:28+00:00",
+     "summary": "Foreign Ministry accuses Yuki Imai of acting &#039;counter to the stated objectives of journalistic work&#039;.",
      "image": ""
     },
     {
-     "title": "Is the Ukraine war spreading to NATO countries? What Rubio warned in Brussels, and why allies are worried",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3ZLSEluUWN1eXI1NVNiNzZaNndXMTRPTzZDbF85bjZHVUJ2empJNlFnd2NpZ1RMc0FBSGFFQm9aX0JLRzFZaHNhZ3NYNm1BQi1CRG5teDZFbjNwLXhveW5WRmRlalpRc3RJWVJ0a0t2V0d5YjhyYVMzb1ZNd2NfM2JKQUstU3ZUYjZfS0RBenRHaGxlV0RyWGQyQ2pQQ2M0TlhqRTZzcUlhYnl1Q3c?oc=5",
-     "source": "Nacionale",
-     "published": "2026-12-02T14:27:38+00:00",
-     "summary": "Is the Ukraine war spreading to NATO countries? What Rubio warned in Brussels, and why allies are worried&nbsp;&nbsp;Nacionale",
+     "title": "Several people killed in Russian strike on Ukraine bus station",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG0ta2Y5ZXhhRmVhZ1ltTUlfM04wOG83T1BmdUltTE40TDlnNm5mT2l3aWxmWXBkc1JJTGdVUzhhZlpNRWExbjlEbC02TzYyeVNTdGdYTWI4eFBCa0tSOFZQUXdURFNLcG5nYTNIYm1sNnVVRlFsWHo2UXFjSVV5QngzdHROT1ZfaFJVYkltXzEtaER0bTR0TGlXdDZ5REROUExYaXZsNks4Y2hSY3RtVGxKWdIBuAFBVV95cUxNM01WSTFYVGRuU0lnZV9ydXI1RVEwZHhzLWZOaWJLaFRVVHFYZDU2UGppaWItNmJmYkViYml0Tm9sWVBjR1d1V3FmMzZFTUVkX3RvMm52Wng3Rlh1MHpVUExwVVVuYVo4Yl9Beko0M2tsZkdlbXdBNkhvbTY4TVpOWDZCckZ2TEg4YUk5c2t0TkV5WHdMSkdxbmR3ejZVSjd1Z0hRQmZsbldZdy03aFN3WWk2OFkzaWR4?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T15:15:15+00:00",
+     "summary": "Several people killed in Russian strike on Ukraine bus station&nbsp;&nbsp;Al Jazeera",
+     "image": ""
+    },
+    {
+     "title": "Russia would gain foothold in Estonia in military attack, war simulation finds",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbi1wYjd5U2ZkTXNJRFd1NzJTOXJWYlhMZWRzTE5wZl81THZqUzYwVm1xekJHbHB0LVF3SGlJbnplTXVfUi02NjFELWgteEo4NkxRZHQtUG9nVXRfVExhWmhWb3N0QjNTd0E4QVRpS3Nxa0pjcmJFYzU4aHBxSkF6MzhHUWo2SVU?oc=5",
+     "source": "The Guardian",
+     "published": "2026-12-02T15:15:00+00:00",
+     "summary": "Russia would gain foothold in Estonia in military attack, war simulation finds&nbsp;&nbsp;The Guardian",
      "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T15:13:30.123359+00:00",
+   "fetched_at": "2026-12-02T15:43:33.818929+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "After Spain\u2019s Election, \u2018Uncertain Moment\u2019 for Clean Energy Boom",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00UWZNWDZacmZBdDJQdXE0Z3I1SFRsSklJZHB5aHdIWWxYd05yMWZlWW1MWDRlbk5VenNIQTVsOWRHWVJ4S1BKN1ZuNmpBQWJTaGdlMUVTUERZZ3RzaHM1X2lxc25MaG1velFna3FhakZCakFKVnZBcDFKYWZfR2M?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-02T15:35:29+00:00",
+     "summary": "After Spain\u2019s Election, \u2018Uncertain Moment\u2019 for Clean Energy Boom&nbsp;&nbsp;The New York Times",
+     "image": ""
+    },
+    {
+     "title": "Arrival Statement: African Union Election Observation Mission to the 5 December 2026 Presidential Election in The Republic of The Gambia -African Union - Peace and Security Department",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGRUV2hSU0FPWENoNnNOTVhESFBtUzdsa2NqbHVaZWZ6Tk9qLWxCOTZvSnh5VjlTNDlKcjd5RW1IQklXWFZ0SnJrRm1lYXRtQ1NGVHJMbTNjT3RrMk5FZXpFdmxjUGRYb1FSVGhDb1VMa3B0eWVVV3ZKN0pvQVljRlRfTFU1WHhDckU2X1NRSVFOWjUyWjhwY1phWmhWcFZzTUJQRTRmR0k4elZ2ZGZFQ2lYUE9PQWN2ZlJqell3UXlIZWNySnBFN2VqcmdObldJR3dVcjcyejZSZWVLWHFRc1pOb1RUNjBhVHhQQmRkZ1dCaUlKRUFrS1hBd2ZEMnM?oc=5",
+     "source": "African Union,Peace and Security Department",
+     "published": "2026-12-02T15:33:56+00:00",
+     "summary": "Arrival Statement: African Union Election Observation Mission to the 5 December 2026 Presidential Election in The Republic of The Gambia -African Union - Peace and Security Departm",
+     "image": ""
+    },
+    {
+     "title": "A Post-Election \u201cVote Run Lead\u201d Conversation With Peggy Flanagan",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTdfbmdOdVlpUnQ5dzIxZmRvbWdPS3lxSVI2MUlYeXBVT1hwSjN3R2c3Rjg5cDVaNFgyTklCdnREMkdMNTF2Mjl3NG1QcnNxb2VLankwRC1xOGt4d2s2WEVmcEJOWWowYWhIelZLYU5NMmRLZnhBamFQaDhmQmRfalNydm9EVDU3S3pWNllPY244Y0VSWVE?oc=5",
+     "source": "Minnesota Women's Press",
+     "published": "2026-12-02T15:29:08+00:00",
+     "summary": "A Post-Election \u201cVote Run Lead\u201d Conversation With Peggy Flanagan&nbsp;&nbsp;Minnesota Women's Press",
+     "image": ""
+    },
+    {
+     "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T15:24:09+00:00",
+     "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, is suspected of money laundering, which she denies.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+    },
+    {
+     "title": "2027 French presidential race: Lisnard makes unexpected breakthrough in new poll",
+     "url": "https://www.france24.com/en/video/20261202-2027-french-presidential-race-lisnard-makes-unexpected-breakthrough-in-new-poll",
+     "source": "France 24",
+     "published": "2026-12-02T15:22:46+00:00",
+     "summary": "A new opinion poll has shaken up the race for France's 2027 presidential election, putting a previously less prominent figure in the spotlight. David Lisnard, the mayor of Cannes, ",
+     "image": "https://s.france24.com/media/display/665e4a64-ee5a-11f1-82d0-1991d4929b54/w:1024/p:16x9/EN-20261202-141129-141546-CS.jpg"
+    },
+    {
+     "title": "Top Nvidia lawyer faces lawmakers as Lutnick reverses course and agrees to Senate hearing \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T15:18:57+00:00",
+     "summary": "Tim Teter, Nvidia general counsel, answers questions day after Jensen Huang; Trump\u2019s commerce secretary agrees to testimony after subpoena threatSign up for the Breaking News US em",
+     "image": "https://i.guim.co.uk/img/media/09b5d5061e305c7b68032d2541cd9eed1513e958/503_0_3649_2921/master/3649.jpg?width=140&quality=85&auto=format&fit=max&s=22f6872976b70b87b1b6f14739341cd5"
+    },
+    {
+     "title": "Haiti presidential candidate Martine Mo\u00efse in 'fight for justice' for her slain husband",
+     "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261202-haiti-presidential-candidate-martine-mo%C3%AFse-in-fight-for-justice-for-her-slain-husband",
+     "source": "France 24",
+     "published": "2026-12-02T15:16:31+00:00",
+     "summary": "In an interview with FRANCE 24, Haitian presidential candidate Martine Mo\u00efse said she would continue her \"fight for justice\" for her husband, former president Jovenel Mo\u00efse, who wa",
+     "image": "https://s.france24.com/media/display/70a24b7a-ed96-11f1-8d9a-f9cf020caef6/w:1024/p:16x9/ENTRETIEN-MARTINE-MOISE-POUR-MIX.jpg"
+    },
+    {
+     "title": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
+     "url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china",
+     "source": "France 24",
+     "published": "2026-12-02T15:12:14+00:00",
+     "summary": "Nvidia CEO Jensen Huang's grilling at a closed-door Congressional committee hearing Tuesday is shining further light on how the company's high-end technology has been smuggled into",
+     "image": "https://s.france24.com/media/display/a6cce5be-ee60-11f1-92fe-1991d4929b54/w:1024/p:16x9/EN-20261202-151859-152046-CS.jpg"
+    },
     {
      "title": "Business Sentiments Survey 2026 Quarter 3 results",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdE5xVEpNZG5LeHpBLVlvWmJ6cGZPUzlRTXk1UlJpMENfYmt1VVl6T0tBamc3bVp1a3NJek9MSXNkWFFtOVlvYzU2cWlvU0JYQUM5N0tVU09FNkVRNTVtN1MwR1gyWm5NWkpDaWUwUlJmaVM1TGQzNDNwLUg3RXRGanZabFBDNUgtOXFfS1dzclhtVDBhdzRJa3ZB?oc=5",
@@ -245,7 +309,7 @@
      "title": "Life lessons and international affairs: Gordon Duguid \u201978 brings world-class diplomacy to political science classroom at Illinois State",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX1VJRGpsLUs1TlE4NWpJdFFOTTVLTDhkRWp3ZWEtazZhRWZqdXRVSm9Fc05rLUh5bWhSbnVrYmFPTGNzY2ZWUnBTWTI1QzVQSFJFYkY0TXZ4V3hfSi1DclBNTUFWX1M1SU5scDRfZ3I2T09GckRuTzMtZF84MFFHVnEySUpyejdpdUtrZUM2bjVYNlZQTG52b1lZdGRuUUVYaWljOG5NaGRyUXh6Z1JmdEVOaV81VDN2SGREYlRRZFJ2cWoxQ2FnWEpxM1FDZllFNjlVTmlzVl9fWHpITEJjcmxPVXB4V3BycDFKM1BmYXFTWjBCN3VwamVGREF4SUs5TGN3?oc=5",
      "source": "Illinois State University News",
-     "published": "2026-12-02T15:04:15+00:00",
+     "published": "2026-12-02T15:03:51+00:00",
      "summary": "Life lessons and international affairs: Gordon Duguid \u201978 brings world-class diplomacy to political science classroom at Illinois State&nbsp;&nbsp;Illinois State University News",
      "image": ""
     },
@@ -256,84 +320,20 @@
      "published": "2026-12-02T15:01:49+00:00",
      "summary": "Shadow of US sanctions looms over new ICC judges&nbsp;&nbsp;Courthouse News",
      "image": ""
-    },
-    {
-     "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vR3A1WUpuWUV1SUt0cUN2dDRtU1hNNXBIUXZodXVSbmVPUm4wUjZOX0w1QzdaSUpWdF96Rmgta2JpSzREVU5tX0lJb2xBNzQ3YXlOYnhxMFBkQkFYMk1ScnR4QWZQYXVqazhDdm82d1F5dm9LejY4enNHYTlzdw?oc=5",
-     "source": "The Jerusalem Post",
-     "published": "2026-12-02T14:58:01+00:00",
-     "summary": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government&nbsp;&nbsp;The Jerusalem Post",
-     "image": ""
-    },
-    {
-     "title": "Will India's election map reform tilt the political playing field?",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUJIUnBvemlXTFJmcnhUckxzX09NWkxGNVo3QnFRSmpkWDRCdHRIek45LXYtal9sWllEbzBHdGhJTDVrbFdKalVzZ0g3X0RiWm83aW1pRDIzWUVzV25OSjY3ZGJ5SmdWdUdUZDgteDlpcDA1RW1NYzVndXlabEVIMm5YZ3NsYkJXNGdjR0RZY0c2SkRlNXRpaEQyQ3I1UdIBngFBVV95cUxQRTgzQjVZdHRMRDFNSDgtN0lxWU1waDNPWVFEOGlXVnNjeERpX3BKRkNuZkR6bFJqVXZ3MWw2eVBjY25Mbmp0RFNuMkxqcmd6OVdVdExEbXBZa3QteHZRRmFSMEQ3OGxHMTNNbVpUQURuMzRQd3NxNkZRc1A3eVBVUERXT2hVaXRJbm9DMEJaNVhyUGRqWGlfUGxLX2c2dw?oc=5",
-     "source": "DW.com",
-     "published": "2026-12-02T14:53:03+00:00",
-     "summary": "Will India's election map reform tilt the political playing field?&nbsp;&nbsp;DW.com",
-     "image": ""
-    },
-    {
-     "title": "Lucas County certified incomplete election results, declaring wrong winner in House race",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWRBNXBLNFlheFE5bTRPamdHNGVnN240cW83MGNicGxfZUpwaUxpc0RKU1N2OUk2clJtXzdpeHlxZzR0ZzA4TkxKNWhzMzFvcktqWHNVQUZjRndnNGJWTldQZ2JZYTFRMExFZUxTT2RWY2ZOZ184QUhBN2ticmdGbGxRSDluTzZmTk0zTF8wbHB0V3puQ3lnOVZHSWNXRlB0a3JCMkFkc1NobjY3eHI4V1pFWU1vQnktUDVYdXdwZWt3UjVvU2dReDY5Yw?oc=5",
-     "source": "Cleveland.com",
-     "published": "2026-12-02T14:40:00+00:00",
-     "summary": "Lucas County certified incomplete election results, declaring wrong winner in House race&nbsp;&nbsp;Cleveland.com",
-     "image": ""
-    },
-    {
-     "title": "Early voting wraps up in Laredo\u2019s District VIII special election",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWJxc29Yb0tsZmZURDdUY3pPckhJeEpRaG5yYklnZlNjak5yUktrTE1zRDEwU1JlOUhkc0xDRHBNVVI2VjZsdEZBZWtKa3ZQdnZNMjB2bnA3a2d3S1N6b2tlQ3RGOEhPclpBRllEVGxiOHFzemhGbmU3SzV3LWVEWG1wanNhcU9pT3hfQ1RTMS00QlpSQXN3UWtWcWQzS0FmOTNtdWJB?oc=5",
-     "source": "Laredo Morning Times",
-     "published": "2026-12-02T14:39:28+00:00",
-     "summary": "Early voting wraps up in Laredo\u2019s District VIII special election&nbsp;&nbsp;Laredo Morning Times",
-     "image": ""
-    },
-    {
-     "title": "Future of Manx election process under scrutiny",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkt0Vi02R2dFSGhpREdEWnZGZkpzRkdYYUJSMUtIbGZ4cFdVSHNyY3MzeHByQ1FYb1NkbEdaNXJBejhfU21DVzVHWWFWdWZpSHBpR1JQTDN6VHg2dTlUQVBEQXpNTk9GUnVxSzBKNUdVbGFNN01wUjdQZ1RtMEdqZnJGN1pVYkJMNWx4OUNzTUtEbjhPWHc?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-02T14:37:23+00:00",
-     "summary": "Future of Manx election process under scrutiny&nbsp;&nbsp;Yahoo",
-     "image": ""
-    },
-    {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-02T14:36:57+00:00",
-     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
-    },
-    {
-     "title": "What Spain\u2019s election means for its LGBTQ+ asylum seekers and migrants",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXBOQjRCVzhiZktZX3YtX2dCRl8tdEZxbEx2SElXTFdlZmJkaHFndTlmeGNDNzBDSGZpRlVlU19UODE0QnZFX0dFU1kyclVVSzlaR0xJdXhlbGl6a0dvY1FxN2E4WTM2NTBKTHczbGVNaG1vdHR2UlBfQ21MNVZkWUpLeXVqbVIxU1dTWk13MVlyUEJUcmw3WU93Rm9BV05aSU1UVFZR?oc=5",
-     "source": "The Conversation",
-     "published": "2026-12-02T14:27:16+00:00",
-     "summary": "What Spain\u2019s election means for its LGBTQ+ asylum seekers and migrants&nbsp;&nbsp;The Conversation",
-     "image": ""
-    },
-    {
-     "title": "What the election of a right-wing coalition in Spain will mean for relations with the US and Nato",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUHFIZWo0WFhjWlp5akNkUklIRjZUTVlCUFRZdWZUb3hIQmMwRDJocnVXNmduWWlnU1NPTUR6YXE3eXdzQmJUMHZTT2ViSkRnQnNqendjZzVESzVxQjU3NGFYYmtKVkgwS3RyUnVsUnlJRExEYzNDbVQ0MlN2VlZwV2NpcmNYOTZHeVNGWkVzVG9VMDJPb2J5MlBOTmxZdDYtTGtMOEJxZXBUX2wzLS1UZnFERHI0MmtYNVF0clFMUnFEeVdfX1o2YzlOekg?oc=5",
-     "source": "The Conversation",
-     "published": "2026-12-02T14:26:54+00:00",
-     "summary": "What the election of a right-wing coalition in Spain will mean for relations with the US and Nato&nbsp;&nbsp;The Conversation",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-02T12:12:49.791177+00:00",
-   "stale": true,
+   "fetched_at": "2026-12-02T15:43:33.818932+00:00",
+   "stale": false,
    "items": [
     {
-     "title": "Trump\u2019s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-     "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T06:02:06+00:00",
-     "summary": "Iran&#039;s currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
-     "image": ""
+     "title": "From Bordeaux to Bollywood: French wine producers look to uncork Indian market",
+     "url": "https://www.france24.com/en/video/20261202-from-bordeaux-to-bollywood-french-wine-producers-look-to-uncork-indian-market",
+     "source": "France 24",
+     "published": "2026-12-02T15:16:22+00:00",
+     "summary": "Top French wine producers are hoping to uncork India's vast but largely untapped market, as a planned EU-India trade deal promises to slash import tariffs and make French wines mor",
+     "image": "https://s.france24.com/media/display/20da40e4-ee5d-11f1-a958-1991d4929b54/w:1024/p:16x9/EN-20261202-141823-142002-CS.jpg"
     }
    ]
   }
