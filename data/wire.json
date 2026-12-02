@@ -1,10 +1,90 @@
 {
- "generated_at": "2026-12-02T10:42:36.357044+00:00",
+ "generated_at": "2026-12-02T11:12:40.810452+00:00",
  "sections": {
   "top_world": {
-   "fetched_at": "2026-12-02T10:42:36.357008+00:00",
+   "fetched_at": "2026-12-02T11:12:40.810419+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "China tested a new space-based weapon, Pentagon says",
+     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T11:10:28+00:00",
+     "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+    },
+    {
+     "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
+     "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
+     "source": "France 24",
+     "published": "2026-12-02T11:06:23+00:00",
+     "summary": "Lebanon\u2019s cabinet on Tuesday referred the seizure of Hezbollah explosives to a special judicial body, prompting protests by the Iran-backed group\u2019s supporters who blocked roads aro",
+     "image": ""
+    },
+    {
+     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T10:54:26+00:00",
+     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
+     "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
+    },
+    {
+     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T10:51:48+00:00",
+     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
+    },
+    {
+     "title": "Pentagon accuses China of testing a space-based weapon",
+     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+     "source": "\u00a9 Julia Demaree Nikhinson, AP",
+     "published": "2026-12-02T10:48:10+00:00",
+     "summary": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in Septem",
+     "image": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg"
+    },
+    {
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T10:48:04+00:00",
+     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T10:47:43+00:00",
+     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUNigel Farage, the Reform UK leader, has challenged Kemi Badenoch to ",
+     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
+    },
+    {
+     "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+     "source": "The Guardian",
+     "published": "2026-12-02T10:40:46+00:00",
+     "summary": "Berlin\u2019s rejection of Polish idea comes as Nato members meet in Brussels amid rapidly escalating air war between Moscow and KyivEurope live \u2013 latest updatesGermany has rejected \u2060ca",
+     "image": "https://i.guim.co.uk/img/media/25d9b1d9552b63c8086aca7f5f9dfc6575554edb/915_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3ce4797eba10523d44ee81a628ff310f"
+    },
+    {
+     "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T10:38:46+00:00",
+     "summary": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
+     "image": ""
+    },
+    {
+     "title": "Nvidia\u2019s Huang denies sharing secrets: Key takeaways from Congress hearing",
+     "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T10:36:24+00:00",
+     "summary": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
+     "image": ""
+    },
     {
      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
@@ -36,195 +116,171 @@
      "published": "2026-12-02T10:10:35+00:00",
      "summary": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
      "image": ""
-    },
-    {
-     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:07:44+00:00",
-     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUChannel 4\u2019s decision to withdraw a documentary about Huw Edwards has",
-     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
-    },
-    {
-     "title": "Greek students solve housing problems by becoming \u2018refugees\u2019",
-     "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:02:28+00:00",
-     "summary": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
-     "image": ""
-    },
-    {
-     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:02:14+00:00",
-     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019French foreign minister Jean-No\u00ebl Barrot slammed a",
-     "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
-    },
-    {
-     "title": "Victims\u2019 commissioner welcomes move not to air Huw Edwards documentary",
-     "url": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:02:01+00:00",
-     "summary": "Claire Waxman says Channel 4\u2019s decision took too long and \u2018caused further upset and distress to victims and survivors\u2019 Channel 4\u2019s decision to withdraw a documentary about the disg",
-     "image": "https://i.guim.co.uk/img/media/8c7450b10ef6dffea55a4ffda753cf94d36f0dc4/176_0_1736_1389/master/1736.jpg?width=140&quality=85&auto=format&fit=max&s=f9a4e699df717ca264c411cd0bec27ce"
-    },
-    {
-     "title": "NAZA: how and where to watch the Guardian\u2019s acclaimed Gaza documentary",
-     "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:00:58+00:00",
-     "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civiliansGaza documentary NAZA to stream on the Guardian for free on 7 ",
-     "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=47da2cd68030383d1af907acab212c4a"
-    },
-    {
-     "title": "The resurgence of Bangladesh\u2019s Jamaat-e-Islami",
-     "url": "https://www.aljazeera.com/video/the-india-report/2026/12/2/the-resurgence-of-bangladeshs-jamaat-e-islami?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:00:34+00:00",
-     "summary": "Sreenivasan Jain challenges the leader of Bangladesh&#039;s Jamaat-e-Islami on the party\u2019s past and vision for the future.",
-     "image": ""
-    },
-    {
-     "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-     "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:00:29+00:00",
-     "summary": "Award-winning film about technological systems behind Israel\u2019s killing of Palestinian civilians in Gaza to be released for free to all global audiencesNAZA: how and where to watch ",
-     "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=140&quality=85&auto=format&fit=max&s=98a17230aa94f1039abe7c935c3f6d65"
-    },
-    {
-     "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
-     "url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
-     "source": "France 24",
-     "published": "2026-12-02T09:49:39+00:00",
-     "summary": "US Secretary of State Marco Rubio will face \u200btough questions when he meets allies in Brussels on Wednesday amid frustration over Washington's handling of the nearly five-year-old U",
-     "image": "https://s.france24.com/media/display/b3bfc4b2-ee33-11f1-9be4-1991d4929b54/w:1024/p:16x9/EN-20261202-100222-100702-CS.jpg"
-    },
-    {
-     "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-     "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
-     "source": "France 24",
-     "published": "2026-12-02T09:48:18+00:00",
-     "summary": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China. Huang faced questions from lawmakers on Capi",
-     "image": "https://s.france24.com/media/display/ec86f2b0-ee34-11f1-bb07-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-100941-101143-CS.jpg"
-    },
-    {
-     "title": "What happens to Warren Buffett\u2019s $160bn fortune after his death?",
-     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T09:41:06+00:00",
-     "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
-     "image": ""
     }
    ]
   },
   "wars": {
-   "fetched_at": "2026-12-02T10:42:36.357027+00:00",
+   "fetched_at": "2026-12-02T11:12:40.810436+00:00",
    "stale": false,
    "items": [
     {
-     "title": "US \u2018seeing signs Ukraine war threat has grown\u2019 \u2013 Marco Rubio",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTnJQV2tzMGNabVc1U1prTUFBUFNWVjZscE9ZNlNIVVJnMm1JdXVfR2pGM2Q4V1hxQVlJLTB6MVhaUDJ3VWJyQUlQdEhzQlJob0V0Zjlkd0pLb3dwQlpOc05sRUlPandZd0d1a1JLVG95dVlxbUJ3bmI5N19aS252dnFpaDVtNVBoMzUwQkctRkxyR0E2aUVpQg?oc=5",
-     "source": "The Independent",
-     "published": "2026-12-02T10:29:00+00:00",
-     "summary": "US \u2018seeing signs Ukraine war threat has grown\u2019 \u2013 Marco Rubio&nbsp;&nbsp;The Independent",
+     "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
+     "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
+     "source": "France 24",
+     "published": "2026-12-02T11:06:23+00:00",
+     "summary": "Lebanon\u2019s cabinet on Tuesday referred the seizure of Hezbollah explosives to a special judicial body, prompting protests by the Iran-backed group\u2019s supporters who blocked roads aro",
      "image": ""
     },
     {
-     "title": "Rubio faces European concerns over Ukraine war at NATO talks",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hYXVjYzlkMzJGTVpQdDNsQVJCMmxZVW1ZclRvcm9Cb24wQzl0eFZUNy14QU9FeXd0LV9xVGk5NmRLdlJaNVBvYV9qWmF2VGF2T2ZB?oc=5",
-     "source": "\u0633\u0627\u0646\u0627",
-     "published": "2026-12-02T10:16:23+00:00",
-     "summary": "Rubio faces European concerns over Ukraine war at NATO talks&nbsp;&nbsp;\u0633\u0627\u0646\u0627",
+     "title": "shownews - Ukraine War: Kyiv's forces counterattack, but Moscow's campaign takes its toll",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNS1XRzBZQ0dTb0YxVVBfQVYzZFUzUWNyNm9JYlBEX01PbzVBSnVMc19SM29ReFUxWWg1aUsxbHVaT2U0UmtqZW03Y19NSU9qVDNLZHhud0l3T1VPWDJWdy10Y19NVjBVdDRPRl9PSTYzdVgtMTA3N1NkV3VTcEt6TC1OZVNmM3FYYm9rWS1vRUs4OVQydUlGVXo1LXgxYXJPRmltbXZiVm9XSFlVaXRzRXF4NA?oc=5",
+     "source": "FW-MAG Future Warfare Magazine",
+     "published": "2026-12-02T11:00:35+00:00",
+     "summary": "shownews - Ukraine War: Kyiv's forces counterattack, but Moscow's campaign takes its toll&nbsp;&nbsp;FW-MAG Future Warfare Magazine",
      "image": ""
     },
     {
-     "title": "Winter storm exposes Gaza\u2019s fragile shelters, risks meningitis outbreak",
-     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-02T10:10:35+00:00",
-     "summary": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
-     "image": ""
-    },
-    {
-     "title": "T\u00fcrkiye warns against spreading the war beyond the Black Sea after Ukraine sinks a Russian warship in Libya. Fourth country pushes back in nine days",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYXFpN1A0WnY2TjVCNEc4OEdnVGUyNUg3UDBPYzlFM3M5cmJ1cDBiby1WRVNqWThGYlJXZnRyQmRLdVdHd1FrTjFzbXhoa3dQVEgzdi1SWG9nVnNzV29DTEVPaTRzdS1nWHZsUTg1LUU4c2VqcHRDMHdhVWZUb1k0dEp4dWdYVGljNldMekF5QU5sRmVUbUJadFpUbk5uNGtlRG1pSHc1WW1DSUpjMEpkLWlaRC1aRVJxd3M2cGtiajVJdDgwaDgyY3BtVXlXcUJUREhQcXZrZEllQmVRRTJhR2pOUmZiSmlrN0k1RnZ1aGN2SzNPeWN4a2ZSWFlRTDNtVkRLSFhBSFlOYTd4STNvZjBMb1h4dw?oc=5",
-     "source": "Euromaidan Press",
-     "published": "2026-12-02T10:08:57+00:00",
-     "summary": "T\u00fcrkiye warns against spreading the war beyond the Black Sea after Ukraine sinks a Russian warship in Libya. Fourth country pushes back in nine days&nbsp;&nbsp;Euromaidan Press",
-     "image": ""
-    },
-    {
-     "title": "Rubio warns of growing threat of Ukraine war spilling over",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzNSTVVGaXdyTEFfZGx4aVI2aE12S3Jpekp4TGppLWJVTmtGandwVWo0ZHc0OUlQYWozaDVKTnJsdEJMZUxRNDNDTkt1UHpNOFJYUHh5YjY0OHZtX19XNGRwd1JnSm8tc3gzbGVGbkRBSGZDbURFUkpEQlEtcDVPYndWV3dwWWtDal9SeHlEcjdDcURWUDdhUFVfSWVfaFhz0gGmAUFVX3lxTE5QNmU2dEg4aERiVXo4bE9GY3NTYWhCVU1TV1A0UnoyUWNCZ1FlemdhQkhZdkkxeVZyaVZUV3h3cVNwN0xIQnBMZWY4YWRzTGJ3TGN3a1JQLWt3THdYNFVQTHA5N3gtVlIzdG9UNFo3cFpuTmQ4eVNxYlB5TzhLSUluYm9CNl9vc2w0dzhTQ3RYbGVoVElWT2ZDMFAycE9GTTRUdmZzY2c?oc=5",
-     "source": "Inquirer.net",
-     "published": "2026-12-02T10:08:00+00:00",
-     "summary": "Rubio warns of growing threat of Ukraine war spilling over&nbsp;&nbsp;Inquirer.net",
-     "image": ""
-    },
-    {
-     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:07:44+00:00",
-     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUChannel 4\u2019s decision to withdraw a documentary about Huw Edwards has",
-     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
-    },
-    {
-     "title": "Cambodia investigates viral plea from man forced to fight in Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHNPaEZrLXJJWkpZaVVfLU5uYXJPazEtbWhVOWtSUmRub2FSMEpRRVFEdXl4QWJYMlUzbkUtNXd1a0xKN0Jzc0htUXlyR25aSWNVdnVJdVVZLXlLdnNoaGRLOW5lVE5nX3NzWFliUDFQdldiS3BXY3Ita251aFVqOGR3WW1ZNU9wU0lYeWJ0MFY3N1RqdUptTjJkVXZFVFBxWXd1d0tCdnVxRXY2ZGZnMGJtd21BSEhtOFVJQURDRU7SAcABQVVfeXFMTnV1MHNOVnNianhKOF9hb2FIaXYwMG1UeWZJMmFxZHZfM1dyQVRVZl9oR1JGZDZzQm9BZHQ4S1RaU3dvQlZ3cWt6NWpUcHl3eTAtY0VkNHNjLUJaS013dmpPOWJtR00xTzRic080VVJwVld6UXFpdFZFRTRnZEh5LVFmOVhLSHBwdllhX3JaZWxadGJjaXE4VUJsVS1XcE44ajd5dW1mR1BoZlEwaHMzMGFzWXo3RWlFbTVVcFVFcVhY?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-12-02T10:03:39+00:00",
-     "summary": "Cambodia investigates viral plea from man forced to fight in Ukraine war&nbsp;&nbsp;South China Morning Post",
+     "title": "What JD Vance misunderstands about the Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYmVqeWFvS1Jackl2SE02c2ZlZE1KM0ptdFh5SnJEOWctaWlCbVY2aElkSHd6RUh4ZlhvajJTVkFYZ2JJTjBuT1NZR0RpdlNoN1lTTHZrY2xsUTRNT0U3SmltYUd1M2lYQ0lqRG16enFEa2hHaFQ0aUlzWXdXOVhuZHBNS25QVy1lM3JhM2RXNlhlRUJDNjVyQWktLThCN0VZdHBZdHBFVk9UYm9na1lEVUpaRVdaOEJCbW1r?oc=5",
+     "source": "Washington Examiner",
+     "published": "2026-12-02T11:00:00+00:00",
+     "summary": "What JD Vance misunderstands about the Ukraine war&nbsp;&nbsp;Washington Examiner",
      "image": ""
     },
     {
      "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says \u2013 Europe live",
      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
      "source": "The Guardian",
-     "published": "2026-12-02T10:02:14+00:00",
-     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019French foreign minister Jean-No\u00ebl Barrot slammed a",
+     "published": "2026-12-02T10:54:26+00:00",
+     "summary": "Nato\u2019s Rutte opens meeting of foreign ministers by urging countries to do \u2018all they can\u2019 to help Ukraine during \u2018difficult winter\u2019Oh \u2013 interesting.US secretary of state Marco Rubio",
      "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09"
     },
     {
-     "title": "Strength in Numbers: A Ukrainian\u2019s Quest for Justice Over Russian Sexual Violence",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVNQR3JVbXdEdTZZODZIMmw0SnhJUHBxd1dMRE93RXloZTVRandFbDB1cWFTYWRiR1dmQ1NscThEMUI3QmJDMEU4NW9QMGUzMHI2MHFCZlFRUFRWcENIdS1MclljYnltQ2dZQUpCb09UcFNubnlwWjNQN0I5RTJOd3k5cmd6cTB0VVJaMG82dFhUTjd6aHFtX0dwNHE?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-02T10:02:07+00:00",
-     "summary": "Strength in Numbers: A Ukrainian\u2019s Quest for Justice Over Russian Sexual Violence&nbsp;&nbsp;The New York Times",
+     "title": "NATO: Russia, Ukraine, US troop levels on agenda at summit",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHNFY09pWjBOQzNhdFZjZjdBMFZZeFFaRUlUSnh2cU5acDJJWW5HVkY4V0dPYmJmdGFkR1c3OGZsMFJac18xSXhTamtsOWc1OWp6NTlVWUNWNGRUdGlrYzN2LU9TTnFMTjdPZVJSTmtYSGNlSzBHV3BhaFFELWhVNi0xSkJXeThlOEVuQmF3eGI3ZWNpTFk4aGpqeE5IZmFrQ25zQk5WTnJzY2p2bW5DcmluR3dtdUdkaVdMSmJ0SF9NdmdSQ3I1YXVKQThhYTRDN2FiNg?oc=5",
+     "source": "DW.com",
+     "published": "2026-12-02T10:52:30+00:00",
+     "summary": "NATO: Russia, Ukraine, US troop levels on agenda at summit&nbsp;&nbsp;DW.com",
      "image": ""
     },
     {
-     "title": "Victims\u2019 commissioner welcomes move not to air Huw Edwards documentary",
-     "url": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:02:01+00:00",
-     "summary": "Claire Waxman says Channel 4\u2019s decision took too long and \u2018caused further upset and distress to victims and survivors\u2019 Channel 4\u2019s decision to withdraw a documentary about the disg",
-     "image": "https://i.guim.co.uk/img/media/8c7450b10ef6dffea55a4ffda753cf94d36f0dc4/176_0_1736_1389/master/1736.jpg?width=140&quality=85&auto=format&fit=max&s=f9a4e699df717ca264c411cd0bec27ce"
+     "title": "Ukraine war risks spreading to other countries, warns Rubio",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajhvMzN0Y29mMDE1ZWtZd3hialRBUHdPNVQyNVF3Ukl2aUl5TXNOVV9tb2pQVUsyMFN0eUZHdXBPQ09FMGVsODIzZ1JDb1pUVXU5MnVCdlQwZkZCamVOOTItNkFOUVBaSWFkbWlEaWNKMmpnaGNlY0hwYS01Ym9SR3p3SUYyWGtjSVZGWVNHVVlWT3VUb09qYXNzbHBzeTNHZTQ0eEstMVRPWDY3S3JpTF9QeXc?oc=5",
+     "source": "The National",
+     "published": "2026-12-02T10:49:35+00:00",
+     "summary": "Ukraine war risks spreading to other countries, warns Rubio&nbsp;&nbsp;The National",
+     "image": ""
     },
     {
-     "title": "NAZA: how and where to watch the Guardian\u2019s acclaimed Gaza documentary",
-     "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-     "source": "The Guardian",
-     "published": "2026-12-02T10:00:58+00:00",
-     "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civiliansGaza documentary NAZA to stream on the Guardian for free on 7 ",
-     "image": "https://i.guim.co.uk/img/media/957f6dec1a8ee34b1e924a5c925bf2a53729185c/649_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=47da2cd68030383d1af907acab212c4a"
+     "title": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3RNdVc1akNtbWM5SkYzb0ZIMTlwTGZ3VEJmRWRhUWpIWUNCVmtDR1Nhb09FbTI2WWVrSmM0dlYySWlMVzM1RE1BdzREZjAyTWJIRThScjZlMWZlc2oybkdFZzlvVDVEUEFPZzQ0MjNFc2N2U3N5SHhMZVIwYmVsYtIBhgFBVV95cUxPYjRRYTdxNXBSXzRSdEdGWW01d2RSdE9iMjItYWlOa1dXLXJ1aVExZkxiTVQ3dWpjYk9RTy1xX0lpQWRCVmRDQWkyZjg5MV94bHZ0czVnclRWT0NlX0xLblNaeF9aeFdvNGtnMzRaeWlsbG9LYVBVZy13SXhjZUtFenp2WHJiQQ?oc=5",
+     "source": "CNBC",
+     "published": "2026-12-02T10:49:20+00:00",
+     "summary": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders&nbsp;&nbsp;CNBC",
+     "image": ""
     },
     {
-     "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-     "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+     "title": "Pentagon accuses China of testing a space-based weapon",
+     "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+     "source": "\u00a9 Julia Demaree Nikhinson, AP",
+     "published": "2026-12-02T10:48:10+00:00",
+     "summary": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in Septem",
+     "image": "https://s.france24.com/media/display/29627092-ee3a-11f1-be16-2196f73d5710/w:1024/p:16x9/AP26332627323085.jpg"
+    },
+    {
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T10:48:04+00:00",
+     "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+     "title": "Rubio says he\u2019s concerned about Ukraine war spreading",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNmdlOGRVanRVd0ZpVWJZSnY1dzU2ZFRwekFJdDBnQkpQalhqTXQ2ZGwxNENKdTRQOURtTUlfS2lYUUZnVFpxbHhvSnJrWGRnUnJMTEUyeVE0SGY3MHg5STlJWFo3emF0d1RsNExJMEluWVFHNkRvanhTekJPUzdzVw?oc=5",
+     "source": "CNN",
+     "published": "2026-12-02T10:48:00+00:00",
+     "summary": "Rubio says he\u2019s concerned about Ukraine war spreading&nbsp;&nbsp;CNN",
+     "image": ""
+    },
+    {
+     "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
      "source": "The Guardian",
-     "published": "2026-12-02T10:00:29+00:00",
-     "summary": "Award-winning film about technological systems behind Israel\u2019s killing of Palestinian civilians in Gaza to be released for free to all global audiencesNAZA: how and where to watch ",
-     "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=140&quality=85&auto=format&fit=max&s=98a17230aa94f1039abe7c935c3f6d65"
+     "published": "2026-12-02T10:40:46+00:00",
+     "summary": "Berlin\u2019s rejection of Polish idea comes as Nato members meet in Brussels amid rapidly escalating air war between Moscow and KyivEurope live \u2013 latest updatesGermany has rejected \u2060ca",
+     "image": "https://i.guim.co.uk/img/media/25d9b1d9552b63c8086aca7f5f9dfc6575554edb/915_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3ce4797eba10523d44ee81a628ff310f"
+    },
+    {
+     "title": "Rubio warns of \u2018alarming\u2019 risk of Ukraine war spilling into other countries",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVJuM0xJcDlBdlFyX0VHWnEwMDAydTNWM1pUR2YzeWtxTGNmQzRxN1Vmd1VVSXMxRUljQ2IwOTN5M0JSdEVFc01uaHdjOGVzLUd0ZFl6ZDhheTdnazl5eDZISXoybTZGQUVQaExNMkRuTG8yWEJqMGVoNjM5a1U5WkNwUFBnTXl2MHpoeGRkVDhYOVpmSUF3TTdKdU9uRFNfLXZjaHh0U2N0RGdsM3FqYmxXRk1CeEpKVG1DMHhzQlRBdVhCNUtQaDlsM0R4bFROcDdleEpXd21SMzRW0gHiAUFVX3lxTE9IUTJuZHkyUEJNY3M3Z2ExODNvTlc1YVA1QVlTWmNGRjE3TkNyNGYwVDFoWG1SbmZRcVdjNE1YSGVYRS1yQ2d4MDBTcEJYQVE4NTVnUEVKUXlBS2wwZ19mUm1kVW5vMWl3Q201Z0I5cWRFOHR2ZFhwUXBWRjdKMVZobXZleWJ0UkVTZzRIR2piMTBwSURvcU4xbXh2SThsNzdyYlRSbld5RllrOHY3cDBwS2h3REFsYVhZQnUtSTJxejFyVksyenlDaHZQLTlkQWd4Rkc3empES3hUdXR4UzVfM0E?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-02T10:39:00+00:00",
+     "summary": "Rubio warns of \u2018alarming\u2019 risk of Ukraine war spilling into other countries&nbsp;&nbsp;The Times of India",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T10:42:36.357031+00:00",
+   "fetched_at": "2026-12-02T11:12:40.810440+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Election season, again. These seats are up for grabs in Brown County",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR3NxU1JxMC1fQkNjUVNYSjVpUXhoZWVSQ1FWbk9fcWVJRWo0V0tGYnQyaUJKWWFOUDVzcExqOVZBMnVubmtRUldocVVPcWt2Q1Y4eVNSSHFId18yV2NpVnhxR1FtRC1zeUxsLTJ0Y1J2N0UzRTRReDdHNU5CMHdKN2dBdkY5bU1hZ21keTFvdFVpcDZ1UlBjSTQ2X05ZVDI1aUJUWFZtV3I1WFlHbEs1TExyWkQ3em0wX0FRRlhJdDlxOHBDVjhZa3liVmpSeDJsczN5RElTOU5kM3JCZ21fcC1SREc1U1RVNE04Y3l3QQ?oc=5",
+     "source": "Green Bay Press-Gazette",
+     "published": "2026-12-02T11:06:00+00:00",
+     "summary": "Election season, again. These seats are up for grabs in Brown County&nbsp;&nbsp;Green Bay Press-Gazette",
+     "image": ""
+    },
+    {
+     "title": "Leave Texas? No way. I want to see how Gina Hinojosa does | Opinion",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXB2SDNyRDFIVTA5XzZZVVJBOWlJY2FWdDR5OFkySHRKZ2xBWjdHU1BiNmxjNElhME5ucmdGUUtNTE5NOWdWd1o4ME94MzdmSVNzVzluZC1MbXFwcWtjdjBBRGRTQmotMVNCWmxhdFRJMUJYeUJ4TV9HVzRzWk1PalljQnQ5SDhoNE1oX0Jyc290R1FxTnNNdHV0U3V3TnJpTlBieWpqRkFiMUR5bF9v?oc=5",
+     "source": "USA Today",
+     "published": "2026-12-02T11:04:00+00:00",
+     "summary": "Leave Texas? No way. I want to see how Gina Hinojosa does | Opinion&nbsp;&nbsp;USA Today",
+     "image": ""
+    },
+    {
+     "title": "Daniel Eichenberger: Election results tell story beyond Trump",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjExUDBETlNGUms3RmgwNDJRUVZ5LWpKQVFQVEdFQkJ4RW40WHh1SU15TFJrOWhMRUhTeE5QLWJIUDd6OEVkNmN2TWxtWF9TQUZJcFNzbGgzQlV5SjBUSUpRU1ZxeHh1NVhhcmNWSmlORnBuUDhXQTZrRnczQk1kM3dMbzNtR2JORnhKM0Iyd1hzaTdNakZFQjJ3TU9TT3ZvcVBXdnkzbHNCWTA?oc=5",
+     "source": "The Daily Reporter - Greenfield Indiana",
+     "published": "2026-12-02T11:00:00+00:00",
+     "summary": "Daniel Eichenberger: Election results tell story beyond Trump&nbsp;&nbsp;The Daily Reporter - Greenfield Indiana",
+     "image": ""
+    },
+    {
+     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-02T10:51:48+00:00",
+     "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
+    },
+    {
+     "title": "Badenoch suspends MP selection process over concerns the \u2018wrong candidates\u2019 are getting through \u2013 UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+     "source": "The Guardian",
+     "published": "2026-12-02T10:47:43+00:00",
+     "summary": "The party announced a covenant that required candidates to sign up to leaving the ECHR and staying out of the EUNigel Farage, the Reform UK leader, has challenged Kemi Badenoch to ",
+     "image": "https://i.guim.co.uk/img/media/d09cf0dd790036c4248ca1a7a3d1d19deda2bcbb/408_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82f2953019e8075863ab248392713e36"
+    },
+    {
+     "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T10:38:46+00:00",
+     "summary": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
+     "image": ""
+    },
+    {
+     "title": "Nvidia\u2019s Huang denies sharing secrets: Key takeaways from Congress hearing",
+     "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-02T10:36:24+00:00",
+     "summary": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
+     "image": ""
+    },
     {
      "title": "Senate Democrats on Majority Leader Election",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmpId01xbldlNDBDZnBWWGF0WTN3ZHdRenFwNFh3VFBBQm1ScDg4d1hBZzZaVHhRWl9mRG9reTJsaVBPZGpiLWQwcjdNMHlWel9lQWVJei0tUGFqMGlYamVrVUNiZkt6aHE0eU1ySWMzR2ZuYTVkWDRhSFQ2X2tFRWllNy12QTJlaG5pbFhsRHJKZlROT1NuTTJldjZPTFE?oc=5",
@@ -264,67 +320,11 @@
      "published": "2026-12-02T10:00:01+00:00",
      "summary": "\u2018The election\u2019s over:\u2019 DeSantis calls for new rules after Amendment 3 passes&nbsp;&nbsp;WKMG",
      "image": ""
-    },
-    {
-     "title": "Feds approve policy allowing Oklahoma families on childcare subsidies to be charged more",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXdoUXU5cTNoQ0xGX013T1RUSTJ5c3kzNXRBbjUxbm92NkkwRV96YXNPMTByX3pEX0MydDMyYjZDT2g4TThRVFNtc1F4VThITTh5NFdVc3dSYjlPRVdoSUF0c2tmZE4tOEFBZjQwZGRkelRGT1E5c2hBdjBkb2xRZnhvSjlrcVlLMWZ5VFVKWGxlMUhKSHZhOV9jUlJYVjNLTVFIVFhiWjlDWDlMdWYxYmZZdVN4akFHdUdIbnFYNzl5VkxwS2I0amt4RQ?oc=5",
-     "source": "KOSU",
-     "published": "2026-12-02T09:58:46+00:00",
-     "summary": "Feds approve policy allowing Oklahoma families on childcare subsidies to be charged more&nbsp;&nbsp;KOSU",
-     "image": ""
-    },
-    {
-     "title": "Council leaning toward 2 ballot questions about election dat...",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHQ3ZlRDQ3N6d19Kd0wzeXR2N0JnM0tJSDhXcUNlVEptcHM0OUtlZlh1MzQ3ZWxoeUJMSXZ5Ry1BM1NnTG9Vc2U1MkJ6ektsTkZVNHRfd3VUQW1ZY1hpRGFQQ3dHdUtjLW5jd1huUXVEdE0zY1BMQkY1SHl4UUtBeUQ3ckVGM1pJcllZblJJRGhVNko0QTBzY0E5ZUcxOUhOWVFJOWU5MC1MQ3dfMFozSnlUbw?oc=5",
-     "source": "Aspen Daily News",
-     "published": "2026-12-02T09:54:42+00:00",
-     "summary": "Council leaning toward 2 ballot questions about election dat...&nbsp;&nbsp;Aspen Daily News",
-     "image": ""
-    },
-    {
-     "title": "U.K. Sanctions Developer of Russian Starlink Rival",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmJxTWg2Z3NEZzVTaTA5c092aWpsTlZPR19KNGpaZ1dBTUkzc1hBNHd3Y0hLNlE4U2ZOSWtLYURGOUxwZkhqbGFrLVp4elBleWFuZklhdGgzQk9VdWI5X3U1Rk4wVVpTUEd3ZWg1aVhPLTV5X05jOE4zc09lSnVUWVBXd29RdjFrOGJ2RTUzSjVjOGh0ajhndFFWV1VkWktk?oc=5",
-     "source": "The Moscow Times",
-     "published": "2026-12-02T09:48:22+00:00",
-     "summary": "U.K. Sanctions Developer of Russian Starlink Rival&nbsp;&nbsp;The Moscow Times",
-     "image": ""
-    },
-    {
-     "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-     "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
-     "source": "France 24",
-     "published": "2026-12-02T09:48:18+00:00",
-     "summary": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China. Huang faced questions from lawmakers on Capi",
-     "image": "https://s.france24.com/media/display/ec86f2b0-ee34-11f1-bb07-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-100941-101143-CS.jpg"
-    },
-    {
-     "title": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRFo3clhzMFEwWDVuQVYxUWEwSGZCa3h0T2RydDNvUkVsUDBhdTBZbWJDeEhGZ2FLQlFfejQ2SFhFRjNYUWdpYkYzZkF2ZVdPanppdkgyYTNTNVQ5N1FhWUxZcVo3Y2RTNWVIRzFDT2hEM2JmMW9YUzVoMlRFZUtubHhtemVqcHM2SlZzTUwtbFZSTnQ4Nkc0b0dPTG10V1l4a2dkSmQ5NUhtX1VKbGVVUWRDNFpqR1lXd2I0?oc=5",
-     "source": "NPR",
-     "published": "2026-12-02T09:42:54+00:00",
-     "summary": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill&nbsp;&nbsp;NPR",
-     "image": ""
-    },
-    {
-     "title": "Commentary: The government shouldn't send checks during election season",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWVVtaG5hcFdaSDZUX2tVX3N1TDR1WTI3ekRCTkxVM1g0V215ZVRpR3FVdF9lcUFBOTBYd3lSNkQzT1pfSEpXaWRObjlLNDVRRGVKZVBqN1MzOW53TmJYLWZvQy1jdnVJcjI1Zzc5ZFRtV2RyOW9rY3dsbW1xSUNzbnRyWmVUNzZ6dEwxRGVOOXhFLTk2ZnN5ODVpTW12RnVlOHpMa3ZB?oc=5",
-     "source": "Times Union",
-     "published": "2026-12-02T09:22:57+00:00",
-     "summary": "Commentary: The government shouldn't send checks during election season&nbsp;&nbsp;Times Union",
-     "image": ""
-    },
-    {
-     "title": "Why selective counterterrorism undermines Taliban diplomacy",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkxwdjB1SUp5dnd2NTVmSXBtYkdVVnk0eEVxTmhkYUVILWcwajRnMVRwZmdDLWhvQ3ZVQWZxYzBjcUZLUm9VYWdhbTU5c3FGM1hveHBwSU9hVno1MmloTDlLQlJ3VEFCMF9VeEtMUVBZZjYxbm9McTRNMmczNHRQanJxaTlrZXJLczNQag?oc=5",
-     "source": "European Consortium for Political Research",
-     "published": "2026-12-02T09:22:19+00:00",
-     "summary": "Why selective counterterrorism undermines Taliban diplomacy&nbsp;&nbsp;European Consortium for Political Research",
-     "image": ""
     }
    ]
   },
   "economy": {
-   "fetched_at": "2026-12-02T10:42:36.357034+00:00",
+   "fetched_at": "2026-12-02T11:12:40.810443+00:00",
    "stale": false,
    "items": [
     {
